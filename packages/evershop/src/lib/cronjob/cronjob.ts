@@ -35,7 +35,7 @@ async function start() {
   jobs.forEach((job) => {
     const schedule = spreadSchedule(job.schedule, randomSecond());
     debug(`Job ${job.name} is scheduled as "${schedule}"`);
-    cron.schedule(schedule, () => runJob(job));
+    cron.schedule(schedule, () => runJob(job), { noOverlap: true });
   });
 }
 

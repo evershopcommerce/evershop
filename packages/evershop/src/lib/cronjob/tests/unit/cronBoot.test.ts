@@ -14,7 +14,15 @@ import { jest, describe, it, expect } from '@jest/globals';
  */
 const calls: string[] = [];
 const contexts: unknown[] = [];
-const scheduled: Array<{ schedule: string; run: () => unknown }> = [];
+const scheduled: Array<{
+  schedule: string;
+  run: () => unknown;
+  options: unknown;
+}> = [];
+let finishJob!: () => void;
+const slowJob = new Promise<void>((resolve) => {
+  finishJob = resolve;
+});
 const ran: unknown[] = [];
 
 const coreModule = { name: 'core', path: '/core' };
@@ -77,13 +85,14 @@ jest.unstable_mockModule('../../jobManager.js', () => ({
 jest.unstable_mockModule('../../runJob.js', () => ({
   runJob: (j: unknown) => {
     ran.push(j);
+    return slowJob;
   }
 }));
 jest.unstable_mockModule('node-cron', () => ({
   default: {
-    schedule: (schedule: string, run: () => unknown) => {
+    schedule: (schedule: string, run: () => unknown, options: unknown) => {
       calls.push(`schedule ${schedule}`);
-      scheduled.push({ schedule, run });
+      scheduled.push({ schedule, run, options });
     }
   }
 }));
@@ -126,8 +135,12 @@ describe('cron process start-up', () => {
     expect(calls).not.toContain('refreshSetting');
   });
 
-  it('a scheduled tick runs the job through runJob', async () => {
-    await scheduled[0].run();
+  it('prevents overlapping ticks until runJob finishes', async () => {
+    expect(scheduled[0].options).toMatchObject({ noOverlap: true });
+    const running = scheduled[0].run();
+    expect(running).toBe(slowJob);
+    finishJob();
+    await running;
     expect(ran).toEqual([job]);
     expect(exitSpy).not.toHaveBeenCalled();
   });
