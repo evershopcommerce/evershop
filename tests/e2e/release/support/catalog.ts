@@ -112,6 +112,23 @@ export async function storefrontGraphql(
   return json.data;
 }
 
+/** An admin GraphQL query with the admin session of `page` (set-up data only). */
+export async function adminGraphql(
+  page: Page,
+  query: string,
+  variables: Record<string, unknown> = {}
+): Promise<any> {
+  const res = await page.request.post('/api/admin/graphql', {
+    data: { query, variables }
+  });
+  const json = await res.json();
+  expect(
+    res.ok() && !json.errors,
+    `admin GraphQL → ${res.status()}: ${JSON.stringify(json.errors)}`
+  ).toBeTruthy();
+  return json.data;
+}
+
 // ---------------------------------------------------------------- PNG
 const CRC_TABLE = Array.from({ length: 256 }, (_, n) => {
   let c = n;

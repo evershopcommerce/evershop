@@ -14,6 +14,7 @@ import {
 } from '../../../../lib/util/registry.js';
 import { sanitizeRawHtml } from '../../../../lib/util/sanitizeHtml.js';
 import type { CmsPageRow, CmsPageDescriptionRow } from '../../../../types/db/index.js';
+import { emptyStringsToDefaults } from '../../../base/services/emptyStringsToDefaults.js';
 import { getAjv } from '../../../base/services/getAjv.js';
 import { recordRedirect } from '../../../base/services/recordRedirect.js';
 import pageDataSchema from './pageDataSchema.json' with { type: 'json' };
@@ -30,6 +31,8 @@ function validatePageDataBeforeInsert(data): any {
   pageDataSchema.required = ['status'];
   const jsonSchema = getValueSync('updatePageDataJsonSchema', pageDataSchema, {});
   const validate = ajv.compile(jsonSchema);
+  // A field sent as "" (an empty form field) still means its default.
+  emptyStringsToDefaults(jsonSchema, data);
   const valid = validate(data);
   if (valid) {
     return data;

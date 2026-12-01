@@ -75,7 +75,6 @@ const ProductCategory: React.FC<{
   onChange: () => void;
   onUnassign: () => void;
 }> = ({ categoryId, onChange, onUnassign }) => {
-  const { register } = useFormContext();
   const [result] = useQuery({
     query: CategoryQuery,
     variables: {
@@ -123,7 +122,6 @@ const ProductCategory: React.FC<{
           {_('Unassign')}
         </a>
       </span>
-      <input type="hidden" {...register('category_id')} value={categoryId} />
     </div>
   );
 };
@@ -139,7 +137,7 @@ const CategorySelect: React.FC<{
       }
     | undefined;
 }> = ({ product }) => {
-  const { setValue } = useFormContext();
+  const { setValue, register } = useFormContext();
   const [category, setCategory] = React.useState(
     product ? product.category : null
   );
@@ -157,6 +155,15 @@ const CategorySelect: React.FC<{
     <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
       <div className="space-y-3">
         <Label>{_('Category')}</Label>
+        {/* Always mounted: the form unregisters a field whose input unmounts
+            (`shouldUnregister`), so an input inside the assigned-category view
+            vanished on Unassign and the save left the old category in place.
+            Empty means no category (the update service reads "" as null). */}
+        <input
+          type="hidden"
+          {...register('category_id')}
+          value={category?.categoryId ?? ''}
+        />
         {category && (
           <div className="border rounded border-border p-2">
             <ProductCategory

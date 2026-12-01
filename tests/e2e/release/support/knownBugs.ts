@@ -10,7 +10,9 @@ export const KNOWN_BUGS = {
    * Seen in catalog/pages/admin/productEdit+productNew/Shipping.tsx
    * ("+ New package"), cms/pages/admin/widgetGrid/NewWidgetButton.tsx,
    * oms/pages/admin/orderEdit/CancelButton.tsx (the admin order page),
-   * catalog/pages/admin/categoryEdit/Products.tsx ("Add Products") and
+   * catalog/pages/admin/categoryEdit/Products.tsx ("Add Products"),
+   * catalog/pages/admin/collectionEdit/Products.tsx ("Add Products", found by
+   * R-EDT-11) and
    * catalog/pages/admin/productEdit/variants/CreateVariant.tsx ("Add Variant").
    */
   nestedButtonHydration: {

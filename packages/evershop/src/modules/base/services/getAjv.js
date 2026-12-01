@@ -9,7 +9,9 @@ import addFormats from 'ajv-formats';
  *   `'empty'`, is right for a create: a missing field gets its default. It is
  *   wrong for an update that may carry only the fields to change: every omitted
  *   field that has a `default` would be written back as that default and reset.
- *   Update validators pass `{ useDefaults: false }`.
+ *   Update validators pass `{ useDefaults: false }`, and call
+ *   `emptyStringsToDefaults()` first: `'empty'` also turned a field SENT as ""
+ *   (an empty form field) into its default, and the admin forms rely on that.
  */
 export function getAjv({ useDefaults = 'empty' } = {}) {
   // Initialize the ajv instance

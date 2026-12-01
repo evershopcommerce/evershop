@@ -112,6 +112,16 @@ describe('updateProduct with a partial payload (#1103)', () => {
     expect(productWrite.given).toEqual({ category_id: null });
   });
 
+  it('saves an unassigned category from the edit form, which sends category_id ""', async () => {
+    // "Unassign" sets the form's category_id to "". 2.4.0 rejected the save:
+    // "Category ID must be a valid numeric ID".
+    await updateProduct('p-1', { category_id: '' } as any, {});
+
+    const [productWrite] = db.writesTo('product');
+    expect(productWrite.given).toEqual({ category_id: null });
+    expect(db.transaction).toEqual(['start', 'commit']);
+  });
+
   it('still rejects an invalid value, and writes nothing', async () => {
     await expect(
       updateProduct('p-1', { price: '-1' } as any, {})
@@ -242,6 +252,31 @@ describe('updateCategory with a partial payload (#1103)', () => {
 
     const [categoryWrite] = db.writesTo('category');
     expect(categoryWrite.given).toEqual({ parent_id: null });
+  });
+
+  it('saves a top-level category from the edit form, which sends parent_id ""', async () => {
+    // The form's hidden parent_id field is "" for a top-level category and
+    // after "Unlink". 2.4.0 rejected every such save with "Parent ID must be a
+    // valid numeric ID" (and with it the Related products rules card).
+    await updateCategory(
+      'c-1',
+      {
+        name: 'Bags',
+        parent_id: '',
+        url_key: 'bags',
+        meta_title: 'Bags',
+        meta_description: 'Bags',
+        image: '',
+        status: 1,
+        show_products: 1,
+        related_products_rules: null
+      } as any,
+      {}
+    );
+
+    const [categoryWrite] = db.writesTo('category');
+    expect(categoryWrite.given).toMatchObject({ parent_id: null });
+    expect(db.transaction).toEqual(['start', 'commit']);
   });
 });
 
