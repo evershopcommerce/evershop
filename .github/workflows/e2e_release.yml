@@ -1,0 +1,104 @@
+name: Release check
+
+# The release check (tests/e2e/release, see wiki/release-check.md) on a pull
+# request: it packs the pull request's code the way a release does, installs
+# the package into a fresh scratch store (evershop install, production build,
+# start) and runs the release specs against it in Chromium.
+#
+# - The Stripe and PayPal specs need secret keys, which pull requests from forks
+#   do not get, and the upgrade scenarios take two to three times longer: both
+#   run by hand before a release (`node tests/e2e/release/run.mjs`).
+# - A check marked test.fail() for a known bug keeps the run green while the
+#   bug is there and fails it once the bug is fixed, until the fix removes the
+#   marker (wiki/quality-workflow.md).
+# - It runs when code changes (anything under packages/) or the release check
+#   itself; a pull request that only changes docs, translations or other CI
+#   files skips it.
+
+on:
+  pull_request:
+    paths:
+      - 'packages/**'
+      - 'tests/e2e/release/**'
+      - 'tests/e2e/package.json'
+      - 'tests/e2e/package-lock.json'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/e2e_release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A new push to the same pull request cancels the run that is still going.
+concurrency:
+  group: release-check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  release-check:
+    name: Release check (fresh install)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      # The runner's PostgreSQL login (run.mjs reads PG*); it creates and drops
+      # its own evershop_rehearsal_* databases.
+      PGHOST: localhost
+      PGPORT: '5432'
+      PGUSER: postgres
+      PGPASSWORD: postgres
+    # The run folder is "$RUNNER_TEMP/release-check" (the `runner` context is
+    # not available in a job's `env`, only in its steps).
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install -g npm@9
+      - run: npm install
+      # The query builder's type declarations, which the package's `prepack`
+      # (tsc) needs when run.mjs packs the candidate.
+      - run: npm run compile:db
+      - name: Install the browser and the specs' dependencies
+        working-directory: tests/e2e
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+      - name: Run the release check
+        run: >-
+          node tests/e2e/release/run.mjs
+          --scenarios fresh
+          --spec 01,02,03,04,05,08
+          --run-dir "$RUNNER_TEMP/release-check"
+      - name: Put the report on the summary page
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/release-check/report.md" ]; then
+            cat "$RUNNER_TEMP/release-check/report.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No report: the run stopped before the specs (see the log above)." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Keep the report, the logs and the Playwright pages
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-check
+          path: |
+            ${{ runner.temp }}/release-check
+            !${{ runner.temp }}/release-check/*.tgz
+            !${{ runner.temp }}/release-check/*/state
+          retention-days: 14
+          if-no-files-found: ignore
