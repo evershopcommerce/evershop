@@ -23,6 +23,7 @@ import {
 } from '../support/checkout';
 import { KNOWN_BUGS } from '../support/knownBugs';
 import { waitForMail } from '../support/mail';
+import { adminCapture, adminRefundAll } from '../support/payments';
 import { expect, test } from '../support/test';
 
 // The admin order page of a cancelable order fails hydration with React
@@ -305,4 +306,22 @@ test('R-ORD-05 A canceled order cannot be canceled again (no second restock)', a
       'the stock is given back once'
     ).toBe(10);
   });
+});
+
+test('R-ORD-06 The admin refunds a paid COD order in full from the order page: the order is refunded', async ({
+  adminPage
+}) => {
+  // Added 2026-12-01. Since #1251 the Refund dialog crashed the admin order
+  // page in production builds (the alert's immer store froze the dialog's
+  // react-hook-form object), and only the Stripe and PayPal checks, which
+  // need secret keys, ever refunded an order. COD records the refund
+  // offline, so this one needs no payment account. Capture: R-ORD-02.
+  const order = await placeCodOrder(world, [
+    { product: world.product, qty: 1 }
+  ]);
+  await adminCapture(adminPage, order.uuid);
+  await adminRefundAll(adminPage, order.uuid);
+  // The page reloads with the new state.
+  await expect(adminPage.getByText(`Refunded - ${COD_NAME}`)).toBeVisible();
+  await expect(orderStatus(adminPage, 'Closed')).toBeVisible();
 });
