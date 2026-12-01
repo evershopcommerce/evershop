@@ -35,10 +35,13 @@ export const ADMIN = {
 
 export function storeEnv(store, extra = {}) {
   const env = { ...process.env };
-  // Never leak the caller's database or port into the store's commands;
-  // only what `extra` sets on purpose reaches them.
+  // Never leak the caller's database, port or payment test accounts (in CI
+  // they are environment variables) into the store's commands; only what
+  // `extra` sets on purpose reaches them. The specs save the payment keys in
+  // the store's settings, as a merchant does.
   for (const k of Object.keys(env)) {
-    if (/^(DB_|PG|NODE_ENV$|PORT$|NODE_CONFIG|npm_)/.test(k)) delete env[k];
+    if (/^(DB_|PG|NODE_ENV$|PORT$|NODE_CONFIG|npm_|STRIPE_|PAYPAL_)/.test(k))
+      delete env[k];
   }
   Object.assign(env, extra);
   if (store.nodeBin) env.PATH = `${store.nodeBin}:${env.PATH}`;
