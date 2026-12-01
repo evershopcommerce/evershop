@@ -60,7 +60,8 @@ jobs:
       PGPORT: '5432'
       PGUSER: postgres
       PGPASSWORD: postgres
-      RUN_DIR: ${{ runner.temp }}/release-check
+    # The run folder is "$RUNNER_TEMP/release-check" (the `runner` context is
+    # not available in a job's `env`, only in its steps).
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -81,12 +82,12 @@ jobs:
           node tests/e2e/release/run.mjs
           --scenarios fresh
           --spec 01,02,03,04,05,08
-          --run-dir "$RUN_DIR"
+          --run-dir "$RUNNER_TEMP/release-check"
       - name: Put the report on the summary page
         if: always()
         run: |
-          if [ -f "$RUN_DIR/report.md" ]; then
-            cat "$RUN_DIR/report.md" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f "$RUNNER_TEMP/release-check/report.md" ]; then
+            cat "$RUNNER_TEMP/release-check/report.md" >> "$GITHUB_STEP_SUMMARY"
           else
             echo "No report: the run stopped before the specs (see the log above)." >> "$GITHUB_STEP_SUMMARY"
           fi
