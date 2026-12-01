@@ -1,7 +1,5 @@
 import { Button } from '@components/common/ui/Button.js';
 import { useAsyncAction } from '@components/common/ui/hooks/useAsyncAction.js';
-import { assign } from '@evershop/evershop/lib/util/assign';
-import { produce } from 'immer';
 import PropTypes from 'prop-types';
 import React, { useReducer } from 'react';
 import ReactDOM from 'react-dom';
@@ -31,20 +29,60 @@ function reducer(state, action) {
   }
 }
 
-const alertReducer = produce((draff, action) => {
+const isPlainObject = (value) =>
+  value !== null &&
+  typeof value === 'object' &&
+  !React.isValidElement(value) &&
+  (Object.getPrototypeOf(value) === Object.prototype ||
+    Object.getPrototypeOf(value) === null);
+
+/**
+ * Merges `data` into `target` the way `assign` (lib/util/assign) did for the
+ * `update` action, without touching either: arrays are joined, plain objects
+ * are merged key by key into new objects, anything else (a React element, a
+ * class instance such as a react-hook-form `form`) replaces the old value.
+ */
+function merge(target, data) {
+  const result = { ...target };
+  Object.keys(data).forEach((key) => {
+    const current = target[key];
+    const next = data[key];
+    if (Array.isArray(current) && Array.isArray(next)) {
+      result[key] = current.concat(next);
+    } else if (isPlainObject(current) && isPlainObject(next)) {
+      result[key] = merge(current, next);
+    } else {
+      result[key] = next;
+    }
+  });
+  return result;
+}
+
+/**
+ * What the dialog shows. It is its callers': React elements, click handlers
+ * and whatever those elements hold, such as RefundButton's react-hook-form
+ * `form`, which react-hook-form keeps changing. The alert keeps references and
+ * never freezes, copies deeply or changes them.
+ *
+ * It used to run them through immer, which freezes what it stores. React's
+ * development build freezes elements itself, and immer stops at a frozen
+ * object; the production build does not, so immer froze the form through the
+ * element's props and opening the Refund dialog (and the attribute group
+ * dialog, 2.4 issue list #41) threw "object is not extensible": a blank page.
+ * Contract: components/common/modal/tests/unit/alert.test.tsx.
+ */
+function alertReducer(state, action) {
   switch (action.type) {
     case 'open':
-      draff = { ...action.payload };
-      return draff;
+      return { ...action.payload };
     case 'remove':
       return {};
     case 'update':
-      assign(draff, action.payload);
-      return draff;
+      return merge(state, action.payload);
     default:
       throw new Error();
   }
-});
+}
 
 /**
  * A footer button of the alert. When its `onAction` returns a promise (a
