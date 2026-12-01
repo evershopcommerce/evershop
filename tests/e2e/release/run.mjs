@@ -606,12 +606,16 @@ async function main() {
     );
   const nodeBin = nodeBinFor(opts.node);
   const releaseEnv = readReleaseEnv();
-  const runId = new Date()
+  // The time alone is not unique: two runs started in the same second (for
+  // example a store with a fix and one without, side by side) got the same
+  // database name, the second `evershop install` failed on it, and that run's
+  // `--stop` would have dropped the other run's database.
+  const runId = `${new Date()
     .toISOString()
     .replace(/[-:]/g, '')
     .replace('T', '_')
     .slice(0, 15)
-    .toLowerCase();
+    .toLowerCase()}_${Math.random().toString(36).slice(2, 6)}`;
   const runDir = path.resolve(
     opts['run-dir'] || path.join(os.tmpdir(), 'evershop-release-check', runId)
   );
