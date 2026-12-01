@@ -17,7 +17,7 @@ export const KNOWN_BUGS = {
    */
   nestedButtonHydration: {
     message: /Minified React error #418/,
-    caughtBy: 'R-SMK-02 (visits /admin/products/new and /admin/widgets)'
+    caughtBy: 'R-SMK-06 (visits /admin/products/new and /admin/widgets)'
   },
   /**
    * components/common/form/Editor.tsx seeds its first row with uuidv4() ids
