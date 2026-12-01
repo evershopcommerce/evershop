@@ -266,6 +266,12 @@ test('R-ORD-04 The admin cancels an order: it is canceled and its stock comes ba
 test('R-ORD-05 A canceled order cannot be canceled again (no second restock)', async ({
   adminPage
 }) => {
+  // Known bug, 2.4 issue list #86: the `canceled` payment status has
+  // isCancelable: true (oms/bootstrap.ts), so the button stays, a second
+  // cancel is accepted and the stock comes back twice. test.fail() keeps the
+  // run green while the bug is there and turns it red once the bug is fixed:
+  // the fix removes this line. The first cancel is checked by R-ORD-04.
+  test.fail(true, 'Known bug 86: a canceled order can be canceled again');
   const product = await withAdminApi((api) =>
     createProduct(api, world, { price: 15, qty: 10, label: 'Recancel' })
   );
@@ -278,12 +284,10 @@ test('R-ORD-05 A canceled order cannot be canceled again (no second restock)', a
 
   await adminPage.goto(`/admin/order/edit/${order.uuid}`);
   await expect(adminPage.getByText(`Canceled - ${COD_NAME}`)).toBeVisible();
-  await expect
-    .soft(
-      adminPage.getByRole('button', { name: 'Cancel Order' }),
-      'a canceled order offers no Cancel Order'
-    )
-    .toHaveCount(0);
+  await expect(
+    adminPage.getByRole('button', { name: 'Cancel Order' }),
+    'a canceled order offers no Cancel Order'
+  ).toHaveCount(0);
 
   await withAdminApi(async (api) => {
     const again = await api.post(`/api/orders/${order.uuid}/cancel`, {
@@ -291,12 +295,10 @@ test('R-ORD-05 A canceled order cannot be canceled again (no second restock)', a
     });
     // Refused = not a success. (The route answers every refusal with a 500
     // today, e.g. canceling a paid order; the code is not what this checks.)
-    expect
-      .soft(
-        again.ok(),
-        `a second cancel is refused (answered ${again.status()}: ${await again.text()})`
-      )
-      .toBe(false);
+    expect(
+      again.ok(),
+      `a second cancel is refused (answered ${again.status()}: ${await again.text()})`
+    ).toBe(false);
     // 10 = given back once (R-ORD-04 checks that); 12 = given back twice.
     expect(
       (await adminOrderAndStock(api, order.uuid, product.id)).stock,
