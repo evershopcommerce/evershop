@@ -54,6 +54,16 @@ describe('updateCoupon with a partial payload (#1103)', () => {
     expect(couponWrite.given).toEqual({ end_date: null });
   });
 
+  it('saves cleared dates from the edit form, which sends ""', async () => {
+    // The schema accepts "", so in 2.4.0 it reached the database, and
+    // PostgreSQL rejects '' for the timestamp columns.
+    await updateCoupon('k-1', { start_date: '', end_date: '' } as any, {});
+
+    const [couponWrite] = db.writesTo('coupon');
+    expect(couponWrite.given).toEqual({ start_date: null, end_date: null });
+    expect(db.transaction).toEqual(['start', 'commit']);
+  });
+
   it('still rejects an invalid value, and writes nothing', async () => {
     await expect(
       updateCoupon('k-1', { discount_amount: 'abc' } as any, {})

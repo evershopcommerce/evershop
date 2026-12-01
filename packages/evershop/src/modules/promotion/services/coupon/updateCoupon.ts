@@ -13,6 +13,7 @@ import {
   getValueSync
 } from '../../../../lib/util/registry.js';
 import type { CouponRow } from '../../../../types/db/index.js';
+import { emptyStringsToDefaults } from '../../../base/services/emptyStringsToDefaults.js';
 import { getAjv } from '../../../base/services/getAjv.js';
 import couponDataSchema from './couponDataSchema.json' with { type: 'json' };
 import type { CouponData } from './createCoupon.js';
@@ -29,6 +30,8 @@ function validateCouponDataBeforeUpdate(data: Partial<CouponData>): Partial<Coup
     {}
   );
   const validate = ajv.compile(jsonSchema);
+  // A field sent as "" (an empty form field) still means its default.
+  emptyStringsToDefaults(jsonSchema, data);
   const valid = validate(data);
   if (valid) {
     return data;

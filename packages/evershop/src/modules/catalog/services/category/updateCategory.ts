@@ -14,6 +14,7 @@ import {
 } from '../../../../lib/util/registry.js';
 import { sanitizeRawHtml } from '../../../../lib/util/sanitizeHtml.js';
 import type { CategoryDescriptionRow, CategoryRow } from '../../../../types/db/index.js';
+import { emptyStringsToDefaults } from '../../../base/services/emptyStringsToDefaults.js';
 import { getAjv } from '../../../base/services/getAjv.js';
 import { recordRedirectsBatch } from '../../../base/services/recordRedirect.js';
 import { buildEntityPath, planSubtreeRedirects } from '../redirect/pathRemap.js';
@@ -34,6 +35,8 @@ function validateCategoryDataBeforeInsert(data: CategoryData): CategoryData {
     {}
   );
   const validate = ajv.compile(jsonSchema);
+  // A field sent as "" (an empty form field) still means its default.
+  emptyStringsToDefaults(jsonSchema, data);
   const valid = validate(data);
   if (valid) {
     return data;

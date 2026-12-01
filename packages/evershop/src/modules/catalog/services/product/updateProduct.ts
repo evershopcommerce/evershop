@@ -21,6 +21,7 @@ import {
 } from '../../../../lib/util/registry.js';
 import { sanitizeRawHtml } from '../../../../lib/util/sanitizeHtml.js';
 import type { ProductDescriptionRow, ProductRow } from '../../../../types/db/index.js';
+import { emptyStringsToDefaults } from '../../../base/services/emptyStringsToDefaults.js';
 import { getAjv } from '../../../base/services/getAjv.js';
 import {
   recordRedirect,
@@ -43,6 +44,8 @@ function validateProductDataBeforeUpdate(data: ProductData): ProductData {
     {}
   );
   const validate = ajv.compile(jsonSchema);
+  // A field sent as "" (an empty form field) still means its default.
+  emptyStringsToDefaults(jsonSchema, data);
   const valid = validate(data);
   if (valid) {
     return data;

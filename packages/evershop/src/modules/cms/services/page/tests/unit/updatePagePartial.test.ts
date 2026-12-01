@@ -56,6 +56,13 @@ describe('updatePage with a partial payload (#1103)', () => {
     expect(descriptionWrite.given).toEqual({ status: 1, content: [] });
   });
 
+  it('reads a content sent as "" as no content, as before 2.4.0', async () => {
+    await updatePage('pg-1', { status: 1, content: '' } as any, {});
+
+    const [descriptionWrite] = db.writesTo('cms_page_description');
+    expect(descriptionWrite.given).toEqual({ status: 1, content: [] });
+  });
+
   it('still rejects an invalid value, and writes nothing', async () => {
     await expect(updatePage('pg-1', { status: 5 }, {})).rejects.toThrow();
     expect(db.writes).toEqual([]);
