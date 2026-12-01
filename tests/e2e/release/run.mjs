@@ -63,11 +63,27 @@ const pg = {
 };
 const log = (msg) => console.log(`[release-check] ${msg}`);
 
-/** Secrets for the payment specs, from the gitignored tests/e2e/.env.release. */
+/** The test accounts the payment specs need (support/payments.ts). */
+const PAYMENT_KEYS = [
+  'STRIPE_PUBLISHABLE_KEY',
+  'STRIPE_SECRET_KEY',
+  'PAYPAL_CLIENT_ID',
+  'PAYPAL_CLIENT_SECRET',
+  'PAYPAL_BUYER_EMAIL',
+  'PAYPAL_BUYER_PASSWORD'
+];
+
+/**
+ * Secrets for the payment specs: from the environment (CI, where they are
+ * GitHub secrets, see e2e_release_full.yml) and from the gitignored
+ * tests/e2e/.env.release (a local run), which wins for a key in both. They go
+ * to Playwright only, never to the store's processes (storeEnv, startEnv).
+ */
 function readReleaseEnv() {
-  const file = path.join(E2E_ROOT, '.env.release');
-  if (!fs.existsSync(file)) return {};
   const env = {};
+  for (const k of PAYMENT_KEYS) if (process.env[k]) env[k] = process.env[k];
+  const file = path.join(E2E_ROOT, '.env.release');
+  if (!fs.existsSync(file)) return env;
   for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
     const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);
     if (m) env[m[1]] = m[2].replace(/^(['"])(.*)\1$/, '$2');

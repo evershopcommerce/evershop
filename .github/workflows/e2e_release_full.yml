@@ -1,0 +1,133 @@
+name: Release check (full)
+
+# The whole release check (tests/e2e/release, see wiki/release-check.md) after
+# every merge into dev that changes code, and on demand (Actions → Release
+# check (full) → Run workflow): a fresh install and upgrades from the last two
+# releases, every spec, Stripe and PayPal included. Pull requests run the fast
+# part only (e2e_release.yml).
+#
+# Why after a merge and not on the pull request: the payment test accounts are
+# secrets of the `payment-tests` environment, which only dev may use. A pull
+# request runs its own, not yet reviewed code, which could send the keys
+# anywhere; a merge into dev has been reviewed. Running after each merge also
+# names the merge that broke a check.
+#
+# The secrets: STRIPE_PUBLISHABLE_KEY, STRIPE_SECRET_KEY (test mode),
+# PAYPAL_CLIENT_ID, PAYPAL_CLIENT_SECRET (a sandbox REST app),
+# PAYPAL_BUYER_EMAIL and PAYPAL_BUYER_PASSWORD (its sandbox buyer). run.mjs
+# gives them to Playwright only; the specs save the keys in the store's
+# settings, as a merchant does.
+
+on:
+  push:
+    branches: [dev]
+    # The same folders as the pull-request check (e2e_release.yml).
+    paths:
+      - 'packages/**'
+      - 'tests/e2e/release/**'
+      - 'tests/e2e/package.json'
+      - 'tests/e2e/package-lock.json'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/e2e_release_full.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never two at once: `stripe listen` receives every event of the test account.
+# A merge that comes while a run is going waits; when several wait, GitHub
+# keeps only the newest of them.
+concurrency:
+  group: release-check-full
+  cancel-in-progress: false
+
+jobs:
+  release-check:
+    name: Release check (all scenarios, with payments)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    environment: payment-tests
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      PGHOST: localhost
+      PGPORT: '5432'
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      STRIPE_CLI_VERSION: '1.45.1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install -g npm@9
+      - run: npm install
+      # The query builder's type declarations, which the package's `prepack`
+      # (tsc) needs when run.mjs packs the candidate.
+      - run: npm run compile:db
+      - name: Install the browser and the specs' dependencies
+        working-directory: tests/e2e
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+      # `stripe listen` forwards the test account's webhooks to the scratch
+      # store (step R-STR-00). A pinned release, checked against its checksum.
+      - name: Install the Stripe CLI
+        run: |
+          cd "$RUNNER_TEMP"
+          base="https://github.com/stripe/stripe-cli/releases/download/v${STRIPE_CLI_VERSION}"
+          tarball="stripe_${STRIPE_CLI_VERSION}_linux_x86_64.tar.gz"
+          curl -fsSLO "$base/$tarball"
+          curl -fsSLO "$base/stripe-linux-checksums.txt"
+          grep " $tarball\$" stripe-linux-checksums.txt | sha256sum --check
+          mkdir -p stripe-cli
+          tar -xzf "$tarball" -C stripe-cli
+          echo "$RUNNER_TEMP/stripe-cli" >> "$GITHUB_PATH"
+          ./stripe-cli/stripe version
+      - name: Run the release check
+        env:
+          STRIPE_PUBLISHABLE_KEY: ${{ secrets.STRIPE_PUBLISHABLE_KEY }}
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+          PAYPAL_CLIENT_ID: ${{ secrets.PAYPAL_CLIENT_ID }}
+          PAYPAL_CLIENT_SECRET: ${{ secrets.PAYPAL_CLIENT_SECRET }}
+          PAYPAL_BUYER_EMAIL: ${{ secrets.PAYPAL_BUYER_EMAIL }}
+          PAYPAL_BUYER_PASSWORD: ${{ secrets.PAYPAL_BUYER_PASSWORD }}
+        # The default scenarios: fresh and upgrades from the last two releases.
+        run: node tests/e2e/release/run.mjs --run-dir "$RUNNER_TEMP/release-check"
+      - name: Put the report on the summary page
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/release-check/report.md" ]; then
+            cat "$RUNNER_TEMP/release-check/report.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No report: the run stopped before the specs (see the log above)." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      # The report and the text logs only. GitHub masks secrets in the job log,
+      # not in artifacts, and anyone can download the artifacts of a public
+      # repository: the Playwright pages of a failed test (trace, video,
+      # screenshots) would show the keys typed into the payment settings and
+      # the PayPal buyer's password. To debug such a failure, run the pass by
+      # hand: node tests/e2e/release/run.mjs --scenarios fresh --spec 06-stripe
+      - name: Keep the report and the logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-check-full
+          path: |
+            ${{ runner.temp }}/release-check/report.md
+            ${{ runner.temp }}/release-check/run.json
+            ${{ runner.temp }}/release-check/*/*.log
+          retention-days: 14
+          if-no-files-found: ignore
