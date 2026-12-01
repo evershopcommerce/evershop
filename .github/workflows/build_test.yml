@@ -44,6 +44,9 @@ jobs:
       - run: npm install
       - run: npm run compile
       - run: npm run compile:db
+      # swc (npm run compile) does not check types: a type error would reach dev.
+      # After compile:db, which builds the query builder's type declarations.
+      - run: npm run typecheck
       # The two scratch databases of the import tests: the schema of a store and nothing
       # else (the import creates its own tables in a schema of its own).
       - name: Create the scratch databases

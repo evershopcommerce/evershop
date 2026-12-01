@@ -587,6 +587,9 @@ test.describe.serial('R-CAT catalog', () => {
     }) => {
       // VariantModal.tsx builds the variant's url_key as `<url_key>-<sku>`
       // without lower-casing it, and the product schema only takes lower case.
+      // Known bug, 2.4 issue list #35: the fix removes this line (and the
+      // "Bug B1" entry in lib/serverLog.mjs).
+      test.fail(true, 'Known bug 35: Add Variant refuses an upper-case SKU');
       await openForm(adminPage, `/admin/products/edit/${product.uuid}`);
       await addVariant(adminPage, 'Satin', `${product.sku}-S`);
     });
@@ -642,6 +645,8 @@ async function addVariant(
 test('R-CAT-10 The new-attribute form offers options as soon as Select is chosen', async ({
   adminPage: page
 }) => {
+  // Known bug, 2.4 issue list #39: the fix removes this line.
+  test.fail(true, 'Known bug 39: no options section until the first save');
   await openForm(page, '/admin/attributes/new');
   await checkRadio(page, 'type', 'select');
   // attributeEdit+attributeNew/General.tsx keeps `type` in a useState that is
@@ -655,6 +660,9 @@ test('R-CAT-10 The new-attribute form offers options as soon as Select is chosen
 test('R-CAT-11 The description editor of the new-category form starts', async ({
   adminPage: page
 }) => {
+  // Known bug, 2.4 issue list #47: the fix removes this line (and the
+  // editorHolderMissing entry in support/knownBugs.ts).
+  test.fail(true, 'Known bug 47: the description editor never starts');
   await openForm(page, '/admin/categories/new');
   // Fails with EDITOR_HOLDER_MISSING (see the top of this file): the editor
   // never starts, so there is nothing to type the description into.

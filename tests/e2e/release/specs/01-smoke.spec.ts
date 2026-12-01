@@ -1,6 +1,7 @@
 // The store is up: every main page answers and renders without a browser
 // error or a 5xx. Runs on an empty fresh store and on an upgraded one.
-import { expect, test } from '../support/test';
+import { KNOWN_BUGS } from '../support/knownBugs';
+import { allowed, expect, test } from '../support/test';
 
 const STOREFRONT_PAGES: [string, string][] = [
   ['/', 'home page'],
@@ -47,14 +48,36 @@ test('R-SMK-01 Storefront pages answer and render', async ({ page }) => {
   }
 });
 
-test('R-SMK-02 Admin pages answer and render', async ({ adminPage }) => {
-  for (const [url, what] of ADMIN_PAGES) {
+test.describe('R-SMK-02', () => {
+  // Two of these pages hit the nested <button> bug (React #418). R-SMK-06
+  // catches it on its own, so here only that message is allowed and any other
+  // error on any admin page still fails the test.
+  test.use({ allowedErrors: allowed(KNOWN_BUGS.nestedButtonHydration.message) });
+  test('R-SMK-02 Admin pages answer and render', async ({ adminPage }) => {
+    for (const [url, what] of ADMIN_PAGES) {
+      const res = await adminPage.goto(url);
+      expect(res?.status(), `${what} (${url})`).toBe(200);
+      await expect(
+        adminPage,
+        `${what} (${url}) did not send us back to the login`
+      ).not.toHaveURL(/\/admin\/login/);
+    }
+  });
+});
+
+test('R-SMK-06 The new product form and the widget list hydrate without React error #418', async ({
+  adminPage
+}) => {
+  // Known bug, 2.4 issue list #182 (and the widget grid's New Widget button):
+  // <DialogTrigger><Button/></DialogTrigger> puts a <button> inside a
+  // <button>, so hydration fails with #418 (KNOWN_BUGS.nestedButtonHydration).
+  // The fix removes this line. The pages answering is checked by R-SMK-02.
+  test.fail(true, 'Known bug 182: a <button> inside a <button> (React #418)');
+  for (const url of ['/admin/products/new', '/admin/widgets']) {
     const res = await adminPage.goto(url);
-    expect(res?.status(), `${what} (${url})`).toBe(200);
-    await expect(
-      adminPage,
-      `${what} (${url}) did not send us back to the login`
-    ).not.toHaveURL(/\/admin\/login/);
+    expect(res?.status(), url).toBe(200);
+    // Hydration runs after the scripts load; the error is logged then.
+    await adminPage.waitForLoadState('networkidle');
   }
 });
 

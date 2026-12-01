@@ -1,3 +1,15 @@
+import { fileURLToPath } from 'node:url';
+
+// Jest sets NODE_ENV=test, and the `config` package warns ("NODE_ENV value of
+// 'test' did not match any deployment config file names") once per test file
+// when no config file is named for it. The tests get their own config folder
+// with an empty test.json: the warning goes away, and the tests no longer read
+// a developer's git-ignored config/ (CI has none), so local runs match CI.
+// Set here, before Jest starts its workers, which inherit the environment.
+process.env.NODE_CONFIG_DIR ||= fileURLToPath(
+  new URL('./tests/config', import.meta.url)
+);
+
 export default {
   testEnvironment: "node",
   moduleNameMapper: {

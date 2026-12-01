@@ -342,14 +342,22 @@ async function runSpecs(
     for (const spec of suite.specs || []) {
       for (const t of spec.tests || []) {
         const last = t.results?.at(-1);
+        // A test marked test.fail() for a known bug that still fails is
+        // "expected" to Playwright. It does not fail the run, but the report
+        // lists it as a known bug, not as passed. Once the bug is fixed the
+        // test passes, Playwright calls that "unexpected", and it fails here.
         const status =
           t.status === 'skipped'
             ? 'skipped'
             : t.status === 'expected'
-            ? 'passed'
+            ? t.expectedStatus === 'failed'
+              ? 'known'
+              : 'passed'
             : t.status === 'flaky'
             ? 'flaky'
             : 'failed';
+        const failNote = [...(t.annotations || []), ...(last?.annotations || [])]
+          .find((a) => a.type === 'fail')?.description;
         const m = spec.title.match(/^(R-[A-Z]+-\d+)\s+(.*)$/);
         results.push({
           scenario: store.scenario,
@@ -363,6 +371,8 @@ async function runSpecs(
                   .split('\n')
                   .slice(0, 40)
                   .join('\n')
+              : status === 'known'
+              ? failNote || 'known bug (test.fail)'
               : last?.annotations?.map((a) => a.description).join('; ') || '',
           ms: last?.duration || 0
         });
@@ -485,16 +495,22 @@ function writeReport(runDir, candidate) {
     lines.push(
       `## ${s} — ${count('passed')} passed, ${count('failed')} failed, ${count(
         'skipped'
-      )} skipped${count('flaky') ? `, ${count('flaky')} flaky` : ''}`,
+      )} skipped${count('flaky') ? `, ${count('flaky')} flaky` : ''}${
+        count('known') ? `, ${count('known')} known bugs (test.fail)` : ''
+      }`,
       ''
     );
     for (const r of rs) {
-      const mark = { passed: '✔', failed: '✘', skipped: '–', flaky: '!' }[
-        r.status
-      ];
+      const mark = {
+        passed: '✔',
+        failed: '✘',
+        skipped: '–',
+        flaky: '!',
+        known: '⚑'
+      }[r.status];
       lines.push(
         `- ${mark} **${r.id}** ${r.title}${
-          r.detail && r.status !== 'passed'
+          r.detail && r.status !== 'passed' && r.status !== 'known'
             ? `\n  \`\`\`\n  ${r.detail.split('\n').join('\n  ')}\n  \`\`\``
             : r.detail
             ? ` — ${r.detail}`
@@ -575,7 +591,7 @@ function printFailures() {
   log(
     `${count('passed')} passed, ${count('failed')} failed, ${count(
       'skipped'
-    )} skipped`
+    )} skipped, ${count('known')} known bugs (test.fail)`
   );
 }
 

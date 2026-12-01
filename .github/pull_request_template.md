@@ -1,7 +1,9 @@
 ## PR Checklist
 Please check if your PR fulfills the following requirements:
 
-- [ ] Tests for the changes have been added (for bug fixes / features)
+- [ ] Bug fix: the test `<test name>` fails without this fix and passes with it (paste the failing output below)
+- [ ] Feature: every decision and merchant task in the spec has a test (link the spec)
+- [ ] Known bug fixed: its `test.fail()` marker is removed
 
 ## PR Type
 What kind of change does this PR introduce?

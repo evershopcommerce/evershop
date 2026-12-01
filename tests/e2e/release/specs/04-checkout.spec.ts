@@ -162,11 +162,9 @@ test('R-CHK-02 A guest checks out with Cash on Delivery: success page with the o
 });
 
 test.describe('R-CHK-03', () => {
-  // The storefront logs the failed request of the invalid coupon code. A
-  // correct store answers 400; a 500 stays a failure (see the test).
-  test.use({ allowedErrors: [/status of 400/] });
-
-  test('R-CHK-03 A percentage coupon made in the admin discounts the cart and the order; an invalid code shows an error', async ({
+  // An unknown code is R-CHK-06's job: it answers 500 today (bug 326), and a
+  // 500 anywhere in a test fails it, so it stays out of this one.
+  test('R-CHK-03 A percentage coupon made in the admin discounts the cart and the order', async ({
     page,
     adminPage
   }) => {
@@ -201,25 +199,6 @@ test.describe('R-CHK-03', () => {
     const couponInput = page.getByRole('textbox', {
       name: 'Enter coupon code'
     });
-
-    // An unknown code: an error message, and a client error (400), not a 500.
-    await couponInput.fill(`NOPE${code}`);
-    const [refused] = await Promise.all([
-      page.waitForResponse(
-        (r) =>
-          /\/api\/carts\/[^/]+\/coupons$/.test(r.url()) &&
-          r.request().method() === 'POST'
-      ),
-      page.getByRole('button', { name: 'Apply' }).click()
-    ]);
-    await expect(page.getByText('Invalid coupon')).toBeVisible();
-    expect
-      .soft(
-        refused.status(),
-        `an unknown coupon code answers 400 (body: ${await refused.text()})`
-      )
-      .toBe(400);
-    await expect(page.getByText(/Discount\(/)).toHaveCount(0);
 
     await couponInput.fill(code);
     const [applied] = await Promise.all([
@@ -265,6 +244,40 @@ test.describe('R-CHK-03', () => {
     expect(order.coupon).toBe(code);
     expect(order.discountAmount.value).toBe(discount);
     expect(order.grandTotal.value).toBe(SHARED_PRICE - discount + FLAT_RATE);
+  });
+});
+
+test.describe('R-CHK-06', () => {
+  // The storefront logs the refused request of the unknown code: a 400 is the
+  // correct answer; a 500 stays a failure.
+  test.use({ allowedErrors: [/status of 400/] });
+
+  test('R-CHK-06 An unknown coupon code shows an error and answers 400', async ({
+    page
+  }) => {
+    // Known bug, 2.4 issue list #326: applyCoupon.ts answers every refused
+    // code with HTTP 500 and the resolver's internal message. The fix removes
+    // this line. Adding to the cart is checked by R-CHK-01.
+    test.fail(true, 'Known bug 326: an unknown coupon code answers 500');
+    await addToCart(page, world.product);
+    await page.goto('/cart');
+    await page
+      .getByRole('textbox', { name: 'Enter coupon code' })
+      .fill(unique('NOPE').replace(/[^A-Za-z0-9]/g, '').toUpperCase());
+    const [refused] = await Promise.all([
+      page.waitForResponse(
+        (r) =>
+          /\/api\/carts\/[^/]+\/coupons$/.test(r.url()) &&
+          r.request().method() === 'POST'
+      ),
+      page.getByRole('button', { name: 'Apply' }).click()
+    ]);
+    await expect(page.getByText('Invalid coupon')).toBeVisible();
+    expect(
+      refused.status(),
+      `an unknown coupon code answers 400 (body: ${await refused.text()})`
+    ).toBe(400);
+    await expect(page.getByText(/Discount\(/)).toHaveCount(0);
   });
 });
 
