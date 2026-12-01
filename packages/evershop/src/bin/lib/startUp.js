@@ -15,6 +15,7 @@ import { lockCarrierRegistry } from '../../modules/oms/services/carrier/registry
 import { getEnabledExtensions } from '../extension/index.js';
 import { createApp } from './app.js';
 import { loadBootstrapScript } from './bootstrap/bootstrap.js';
+import { bootstrapLinkTokenSecrets } from './bootstrap/linkTokenSecrets.js';
 import { migrate } from './bootstrap/migrate.js';
 import { getCoreModules } from './loadModules.js';
 import { normalizePort } from './normalizePort.js';
@@ -52,6 +53,10 @@ export const start = async function start(context, cb) {
   /** Migration */
   try {
     await migrate(modules);
+    // The setting table only exists after migrations. Resolve the email-link
+    // secrets here, before the cron and subscriber children inherit this
+    // process environment below.
+    await bootstrapLinkTokenSecrets(context);
   } catch (e) {
     error(e);
     process.exit(0);
