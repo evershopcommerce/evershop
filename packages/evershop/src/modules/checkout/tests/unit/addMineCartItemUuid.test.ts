@@ -35,12 +35,18 @@ class DeleteQuery {}
 class Pool {}
 
 jest.unstable_mockModule('@evershop/postgres-query-builder', () => ({
-  select: (...args: unknown[]) => (qb.select as (...a: unknown[]) => unknown)(...args),
-  insert: (...args: unknown[]) => (qb.insert as (...a: unknown[]) => unknown)(...args),
-  update: (...args: unknown[]) => (qb.update as (...a: unknown[]) => unknown)(...args),
-  del: (...args: unknown[]) => (qb.del as (...a: unknown[]) => unknown)(...args),
+  select: (...args: unknown[]) =>
+    (qb.select as (...a: unknown[]) => unknown)(...args),
+  insert: (...args: unknown[]) =>
+    (qb.insert as (...a: unknown[]) => unknown)(...args),
+  update: (...args: unknown[]) =>
+    (qb.update as (...a: unknown[]) => unknown)(...args),
+  del: (...args: unknown[]) =>
+    (qb.del as (...a: unknown[]) => unknown)(...args),
   insertOnUpdate: () => {
-    throw new Error('insertOnUpdate is not implemented by the fake query builder');
+    throw new Error(
+      'insertOnUpdate is not implemented by the fake query builder'
+    );
   },
   node: () => {
     throw new Error('node is not implemented by the fake query builder');
