@@ -293,13 +293,12 @@ export async function adminOrderAndStock(
  * A guest COD order through the storefront REST API, in its own browser-less
  * session, shipped to US_ADDRESS with the world's flat-rate method.
  *
- * It goes the way the storefront does, around two core bugs (see the
- * release-check report):
- *   - it opens a page first, for the storefront session cookie: API routes do
- *     not start a session, and `POST /api/cart/mine/items` without that cookie
- *     puts every such caller's items in ONE shared cart (`sid = ''`);
- *   - it reads the cart's id back through GraphQL `myCart`, so the checkout
- *     uses the id of the cart the server kept for this session.
+ * It goes the way the storefront does, around one core bug (see the
+ * release-check report): it opens a page first, for the storefront session
+ * cookie. API routes do not start a session, and `POST /api/cart/mine/items`
+ * without that cookie puts every such caller's items in ONE shared cart
+ * (`sid = ''`). It then reads the cart's id back through GraphQL `myCart`, so
+ * the checkout uses the id of the cart the server kept for this session.
  */
 export async function placeCodOrder(
   world: Pick<CheckoutWorld, 'methodUuid'>,
