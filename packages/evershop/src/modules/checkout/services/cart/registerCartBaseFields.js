@@ -34,9 +34,7 @@ export function registerCartBaseFields(fields) {
       resolvers: [
         function resolver() {
           const uuid = this.getData('uuid');
-          const key = uuidv4();
-          // Replace all '-' with '' from key
-          return uuid || key.replace(/-/g, '');
+          return uuid || uuidv4();
         }
       ],
       dependencies: ['cart_id']
