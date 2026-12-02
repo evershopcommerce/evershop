@@ -64,8 +64,8 @@ const { getValue } = await import('../../../../lib/util/registry.js');
 
 function fakeCart(uuid: string | null, init: { sid: string; customer_id: number | null }) {
   let id = uuid;
-  // Like core's Cart: a new cart's uuid has no dashes, and the object keeps
-  // that value after saveCart (only the row read back has the dashed form)
+  // Exercise the read-back path: a cart object can hold a non-canonical
+  // uuid after saveCart; only the row read back has the dashed form
   const shownUuid = uuid ?? 'a1b2c3d4e5f64a7b8c9d0e1f2a3b4c5d';
   const state = () => carts[id!] ?? { items: [], coupon: null, ...init };
   return {

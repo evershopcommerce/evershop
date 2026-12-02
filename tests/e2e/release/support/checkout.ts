@@ -298,10 +298,8 @@ export async function adminOrderAndStock(
  *   - it opens a page first, for the storefront session cookie: API routes do
  *     not start a session, and `POST /api/cart/mine/items` without that cookie
  *     puts every such caller's items in ONE shared cart (`sid = ''`);
- *   - it reads the cart's id back through GraphQL `myCart`: the `cartId` that
- *     `POST /api/carts` and `POST /api/cart/mine/items` answer for a NEW cart
- *     has no dashes, and every `/api/carts/:cart_id/...` route refuses it with
- *     404 "Invalid cart".
+ *   - it reads the cart's id back through GraphQL `myCart`, so the checkout
+ *     uses the id of the cart the server kept for this session.
  */
 export async function placeCodOrder(
   world: Pick<CheckoutWorld, 'methodUuid'>,

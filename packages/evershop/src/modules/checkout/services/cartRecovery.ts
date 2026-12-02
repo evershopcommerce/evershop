@@ -181,7 +181,7 @@ export async function restoreCart(
       await target.addItem(item.product_id, item.qty, { ...context });
       const cartId = await saveCart(target);
       if (!targetUuid) {
-        // A new cart's uuid has no dashes until it is read back
+        // Read the row back: its uuid is PostgreSQL's canonical form
         const row = await select()
           .from('cart')
           .where('cart_id', '=', cartId)
