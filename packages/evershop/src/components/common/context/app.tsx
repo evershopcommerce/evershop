@@ -17,11 +17,18 @@ interface AppProviderProps {
   children: React.ReactNode;
 }
 
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return value !== null && typeof value === 'object' && !Array.isArray(value);
+}
+
 export function AppProvider({ value, children }: AppProviderProps) {
   const [data, setData] = React.useState<AppStateContextValue>(value);
   const [fetching, setFetching] = React.useState<boolean>(false);
 
-  const fetchPageData = async (url: string | URL): Promise<void> => {
+  const fetchPageData: AppContextDispatchValue['fetchPageData'] = async (
+    url,
+    { throwOnError = false } = {}
+  ) => {
     setFetching(true);
     try {
       const response = await fetch(url, {
@@ -30,15 +37,33 @@ export function AppProvider({ value, children }: AppProviderProps) {
           'Content-Type': 'application/json'
         }
       });
+      if (throwOnError && !response.ok) {
+        throw new Error(`Page request failed (HTTP ${response.status})`);
+      }
+
       const dataResponse = await response.json();
+      const pageData = dataResponse?.eContext;
+      if (
+        throwOnError &&
+        (dataResponse?.success !== true ||
+          !isRecord(pageData) ||
+          !isRecord(pageData.graphqlResponse) ||
+          !isRecord(pageData.config) ||
+          !isRecord(pageData.propsMap) ||
+          !Array.isArray(pageData.widgets))
+      ) {
+        throw new Error('Invalid page data response');
+      }
+
       // Update the entire context using immer
       setData(
         produce(data, (draft) => {
-          Object.assign(draft, dataResponse.eContext);
+          Object.assign(draft, pageData);
           return draft;
         })
       );
     } catch (error) {
+      if (throwOnError) throw error;
     } finally {
       setFetching(false);
     }

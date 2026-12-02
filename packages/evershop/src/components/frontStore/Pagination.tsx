@@ -8,6 +8,7 @@ import {
   PaginationNext,
   PaginationPrevious
 } from '@components/common/ui/Pagination.js';
+import { toast } from '@components/common/ui/Sonner.js';
 import { _ } from '@evershop/evershop/lib/locale/translate/_';
 import React, { useState, useEffect, useCallback } from 'react';
 
@@ -17,6 +18,7 @@ export interface PaginationProps {
   currentPage: number;
   children: (props: PaginationRenderProps) => React.ReactNode;
   onPageChange?: (page: number) => void;
+  errorMessage?: string;
   scrollToTop?: boolean;
   scrollBehavior?: 'auto' | 'smooth';
 }
@@ -68,7 +70,8 @@ export const usePaginationLogic = (
   initialPage: number,
   onPageChange?: (page: number) => void,
   scrollToTop: boolean = true,
-  scrollBehavior: 'auto' | 'smooth' = 'smooth'
+  scrollBehavior: 'auto' | 'smooth' = 'smooth',
+  errorMessage?: string
 ) => {
   const AppContextDispatch = useAppDispatch();
   const [page, setPage] = useState(initialPage);
@@ -92,25 +95,27 @@ export const usePaginationLogic = (
       if (validPage === page) return;
 
       setIsLoading(true);
+      let pageLoaded = false;
 
       try {
         const url = new URL(window.location.href, window.location.origin);
         url.searchParams.set('page', validPage.toString());
         url.searchParams.append('ajax', 'true');
 
-        setPage(validPage);
-        await AppContextDispatch.fetchPageData(url);
+        await AppContextDispatch.fetchPageData(url, { throwOnError: true });
+        pageLoaded = true;
 
         url.searchParams.delete('ajax');
         history.pushState(null, '', url);
+        setPage(validPage);
 
         if (scrollToTop) {
           window.scrollTo({ top: 0, behavior: scrollBehavior });
         }
 
         onPageChange?.(validPage);
-      } catch (error) {
-        setPage(page);
+      } catch {
+        if (!pageLoaded && errorMessage) toast.error(errorMessage);
       } finally {
         setIsLoading(false);
       }
@@ -120,6 +125,7 @@ export const usePaginationLogic = (
       page,
       totalPages,
       isLoading,
+      errorMessage,
       onPageChange,
       scrollToTop,
       scrollBehavior
@@ -227,6 +233,7 @@ export function Pagination({
   currentPage,
   children,
   onPageChange,
+  errorMessage,
   scrollToTop = true,
   scrollBehavior = 'smooth'
 }: PaginationProps) {
@@ -236,7 +243,8 @@ export function Pagination({
     currentPage,
     onPageChange,
     scrollToTop,
-    scrollBehavior
+    scrollBehavior,
+    errorMessage
   );
 
   // Prepare render props
