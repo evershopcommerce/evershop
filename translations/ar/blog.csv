@@ -1,0 +1,101 @@
+A short description shown on the category page,وصف قصير يظهر في صفحة الفئة
+A short summary shown in listings,ملخص قصير يظهر في القوائم
+Add a meta description to control the text shown here.,أضف وصف meta للتحكم في النص المعروض هنا.
+All,الكل
+All categories,كل الفئات
+Applies to posts in this category.,ينطبق على المقالات في هذه الفئة.
+Approve,موافقة
+Approved,تمت الموافقة
+Author,الكاتب
+Blog,المدونة
+Blog Categories,فئات المدونة
+Blog Comments,تعليقات المدونة
+Blog Posts,مقالات المدونة
+Blog Tags,وسوم المدونة
+By,بواسطة
+Cancel reply,إلغاء الرد
+"Category, author, tags and thumbnail.",الفئة والكاتب والوسوم والصورة المصغرة.
+Closed — no new comments,مغلق — لا توجد تعليقات جديدة
+Columns (1-4),الأعمدة (1-4)
+Comment,تعليق
+Comment Policy,سياسة التعليقات
+Comments,التعليقات
+Configure URL key and meta information for this blog category.,اضبط مفتاح الرابط ومعلومات meta لفئة المدونة هذه.
+Copied!,تم النسخ!
+Copy link,نسخ الرابط
+Create a new post,إنشاء مقال جديد
+Create a new tag,إنشاء وسم جديد
+Delete ${count} comments,حذف التعليقات المحددة (${count})
+Delete ${count} posts,حذف المقالات المحددة (${count})
+Delete ${count} tags,حذف الوسوم المحددة (${count})
+Disable ${count} categories,تعطيل الفئات المحددة (${count})
+Email (not published),البريد الإلكتروني (لن يُنشر)
+Enable ${count} categories,تفعيل الفئات المحددة (${count})
+Enter category name,أدخل اسم الفئة
+Enter post title,أدخل عنوان المقال
+Enter tag name,أدخل اسم الوسم
+Excerpt,المقتطف
+Featured posts,المقالات المميزة
+Leave a comment,اترك تعليقاً
+Leave blank to auto-generate,اتركه فارغاً للتوليد التلقائي
+Mark spam,تصنيف التعليق كمزعج
+Max posts,الحد الأقصى للمقالات
+Moderated — hold for review,خاضعة للإشراف — التعليقات بانتظار المراجعة
+Name and status for this blog category.,الاسم والحالة لفئة المدونة هذه.
+New post,مقال جديد
+New tag,وسم جديد
+No comments yet. Be the first!,لا توجد تعليقات بعد. كن الأول!
+No posts in this category yet.,لا توجد مقالات في هذه الفئة بعد.
+No posts match,لا توجد مقالات تطابق
+No posts published yet.,لم يُنشر أي مقال بعد.
+No posts with this tag yet.,لا توجد مقالات بهذا الوسم بعد.
+No posts yet,لا توجد مقالات بعد
+"Nothing picked: the latest posts are shown, up to Max posts.",لم يتم اختيار شيء: تُعرض أحدث المقالات حتى الحد الأقصى للمقالات.
+Open page in a new tab,فتح الصفحة في تبويب جديد
+Open — auto-approve,مفتوح — موافقة تلقائية
+Organize,تنظيم
+Pending,قيد الانتظار
+Post Title,عنوان المقال
+Post comment,نشر التعليق
+Post created successfully!,تم إنشاء المقال بنجاح!
+Post title is required,عنوان المقال مطلوب
+Posts,المقالات
+Publish ${count} posts,نشر المقالات المحددة (${count})
+Published,منشور
+Published posts are visible on the storefront.,المقالات المنشورة تظهر في المتجر.
+React,التفاعل
+Related posts,مقالات ذات صلة
+Reply,رد
+Reply to ${name},الرد على ${name}
+Search Engine Optimization,تحسين محركات البحث (SEO)
+Search posts to feature,ابحث عن مقالات لإبرازها
+Search result preview,معاينة نتيجة البحث
+Select a category,اختر فئة
+Select an author,اختر كاتباً
+Select tags,اختر الوسوم
+Short Description,وصف مختصر
+Something went wrong. Please try again.,حدث خطأ ما. يرجى المحاولة مرة أخرى.
+Spam,رسائل مزعجة
+Submitting…,جارٍ الإرسال…
+Tag,الوسم
+Tag Name,اسم الوسم
+Tag created successfully!,تم إنشاء الوسم بنجاح!
+Tag name is required,اسم الوسم مطلوب
+Tags,الوسوم
+Thanks! Your comment is awaiting moderation.,شكراً! تعليقك بانتظار المراجعة.
+The URL path segment under /blog/.,جزء المسار في الرابط بعد /blog/.
+The URL path segment under /blog/category/.,جزء المسار في الرابط بعد /blog/category/.
+The URL path segment under /blog/tag/.,جزء المسار في الرابط بعد /blog/tag/.
+"The post title, status and content.",عنوان المقال وحالته ومحتواه.
+The tag name.,اسم الوسم.
+There is no comment to display,لا يوجد تعليق لعرضه
+There is no post to display,لا يوجد مقال لعرضه
+There is no tag to display,لا يوجد وسم لعرضه
+URL key is auto-generated from the name if left blank.,يُنشأ مفتاح الرابط تلقائياً من الاسم إذا تُرك فارغاً.
+URL key is auto-generated from the title if left blank.,يُنشأ مفتاح الرابط تلقائياً من العنوان إذا تُرك فارغاً.
+Unpublish,إلغاء النشر
+Unpublish ${count} posts,إلغاء نشر المقالات المحددة (${count})
+Untitled page,صفحة بلا عنوان
+Your comment,تعليقك
+min read,دقيقة للقراءة
+Back to blog,العودة إلى المدونة

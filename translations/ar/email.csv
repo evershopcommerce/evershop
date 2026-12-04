@@ -1,0 +1,36 @@
+Your order is confirmed,تم تأكيد طلبك
+Your order #${number} is confirmed.,تم تأكيد طلبك #${number}.
+Order #${number},الطلب #${number}
+Shipping to,الشحن إلى
+View your order,عرض طلبك
+Start shopping,ابدأ التسوق
+Your order is on the way,طلبك في الطريق
+Your order #${number} is on the way.,طلبك #${number} في الطريق.
+Items in this shipment,المنتجات في عملية الشحن هذه
+We'll send tracking details as soon as the carrier scans the package.,سنرسل تفاصيل التتبع فور مسح شركة الشحن للطرد.
+Tracking,التتبع
+Track shipment,تتبّع الشحن
+Your order was delivered,تم تسليم طلبك
+Your order #${number} has been delivered.,تم تسليم طلبك #${number}.
+Delivered items,المنتجات المُسلَّمة
+"We hope it's everything you expected. If anything's not right, just reply to this email.",نأمل أن يكون كل شيء كما توقعت. إذا كان هناك خطأ ما، فقط ردّ على هذا البريد.
+Your order has been refunded,تم استرداد قيمة طلبك
+A refund has been issued,تم استرداد المبلغ
+A refund has been issued for your order,تم ردّ مبلغ من قيمة طلبك
+A refund of ${amount} was issued for order #${number}.,تم استرداد مبلغ ${amount} للطلب #${number}.
+"We've refunded ${amount} to your original payment method. Depending on your bank, it may take a few business days to appear on your statement.",أعدنا مبلغ ${amount} عبر طريقة الدفع الأصلية. وقد يستغرق ظهور المبلغ في كشف حسابك بضعة أيام عمل حسب بنكك.
+Your order has been canceled,تم إلغاء طلبك
+Order #${number} has been canceled.,تم إلغاء الطلب #${number}.
+"This order has been canceled. If a payment was authorized, it has been released and you will not be charged.",تم إلغاء هذا الطلب. إذا كانت هناك عملية دفع مُعتمدة، فقد أُلغي حجزها ولن يتم خصم أي مبلغ منك.
+Reason: ${reason}.,السبب: ${reason}.
+Order total,إجمالي الطلب
+Order number,رقم الطلب
+"Welcome, ${name}.",أهلًا بك ${name}.
+Welcome to ${store}.,مرحبًا بك في ${store}.
+"Thanks for creating an account with ${store}. Your cart, orders, and saved addresses now live in one place.",شكرًا لإنشاء حساب في ${store}. أصبحت سلة تسوقك وطلباتك وعناوينك المحفوظة في مكان واحد.
+Reset your ${store} password.,أعد تعيين كلمة مرور ${store} الخاصة بك.
+We received a request to reset the password for your ${store} account. Choose a new one below.,تلقّينا طلبًا لإعادة تعيين كلمة المرور لحسابك في ${store}. اختر كلمة مرور جديدة أدناه.
+"If you didn't request this, you can safely ignore this email — your password won't change.",إذا لم تطلب ذلك، يمكنك تجاهل هذا البريد بأمان، ولن تتغير كلمة المرور.
+Visit store,زيارة المتجر
+Help,المساعدة
+Delivered to,تم التسليم إلى

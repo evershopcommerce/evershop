@@ -1,0 +1,108 @@
+${selected} of ${total} selected,تم تحديد ${selected} من ${total}
+"A carrier label is purchased for a shipment. Sends the shipment ID, order ID, label URL (can be empty) and tracking number.",يتم شراء ملصق شركة الشحن لشحنة. يرسل معرّف الشحنة ومعرّف الطلب وعنوان URL للملصق (قد يكون فارغًا) ورقم التتبع.
+A category is created. Sends the category.,يتم إنشاء فئة. يرسل الفئة.
+A category is deleted. Sends the deleted category.,يتم حذف فئة. يرسل الفئة المحذوفة.
+A category is updated. Sends the category.,يتم تحديث فئة. يرسل الفئة.
+A customer account is created and active. Sends the customer (never the password).,يتم إنشاء حساب عميل ويكون نشطًا. يرسل بيانات العميل (لا يرسل كلمة المرور أبدًا).
+"A customer account is created, whatever its status. Sends the customer (never the password).",يتم إنشاء حساب عميل بغض النظر عن حالته. يرسل بيانات العميل (لا يرسل كلمة المرور أبدًا).
+A customer account is deleted. Sends the deleted customer (never the password).,يتم حذف حساب عميل. يرسل بيانات العميل المحذوف (لا يرسل كلمة المرور أبدًا).
+A customer account is updated. Sends the customer (never the password).,يتم تحديث حساب عميل. يرسل بيانات العميل (لا يرسل كلمة المرور أبدًا).
+A product is created. Sends the product.,يتم إنشاء منتج. يرسل المنتج.
+A product is deleted. Sends the deleted product.,يتم حذف منتج. يرسل المنتج المحذوف.
+A product is updated. Sends the product.,يتم تحديث منتج. يرسل المنتج.
+"A product that was out of stock can be bought again. Sends the product ID, uuid and SKU, and its inventory now.",يصبح منتج كان نافدًا من المخزون متاحًا للشراء مرة أخرى. يرسل معرّف المنتج وUUID وSKU، ومخزونه الحالي.
+"A product's inventory changes. Sends the product's ID, uuid and SKU, and the inventory before and after the change.",يتغير مخزون المنتج. يرسل معرّف المنتج وUUID وSKU، والمخزون قبل التغيير وبعده.
+"A shipment is created for an order. Sends the shipment ID, the order ID and whether the customer should be notified.",يتم إنشاء شحنة لطلب. يرسل معرّف الشحنة ومعرّف الطلب وما إذا كان يجب إشعار العميل.
+A shipment reaches the delivered phase. Sends the shipment ID and the order ID.,تنتقل الشحنة إلى حالة «تم التسليم». يرسل معرّف الشحنة ومعرّف الطلب.
+"A shipment's status changes. Sends the shipment ID, order ID, previous and new status, and the phase.",تتغير حالة الشحنة. يرسل معرّف الشحنة ومعرّف الطلب والحالة السابقة والجديدة والمرحلة.
+All statuses,كل الحالات
+"An admin voids a shipping label. Sends the shipment ID, order ID and tracking number.",يقوم المسؤول بإلغاء ملصق شحن. يرسل معرّف الشحنة ومعرّف الطلب ورقم التتبع.
+"An order is canceled. Sends the order ID and the reason, if one was given.",يتم إلغاء طلب. يرسل معرّف الطلب والسبب، إن وُجد.
+"An order is placed: payment succeeded, or the payment method (such as Cash on Delivery) does not need it up front. Use this for ""new order"" notifications. Sends the order.",يُؤكَّد الطلب عند نجاح الدفع أو عندما لا تتطلب طريقة الدفع دفعًا مسبقًا، كما في الدفع عند الاستلام. استخدم هذا الحدث لإشعارات «طلب جديد». يرسل بيانات الطلب.
+"An order is refunded, fully or partly. Sends the order ID, amount, currency, whether it is a full refund, the transaction ID and the payment method.",يتم استرداد مبلغ طلب، كليًا أو جزئيًا. يرسل معرّف الطلب والمبلغ والعملة وما إذا كان الاسترداد كاملًا، ومعرّف المعاملة وطريقة الدفع.
+"An order record is created, whatever its payment state. For online payments this can happen before ""Order placed"". Sends the order.",يُنشأ سجل للطلب بغض النظر عن حالة الدفع. عند الدفع الإلكتروني، قد يحدث ذلك قبل حدث «تم تأكيد الطلب». يرسل بيانات الطلب.
+An order's status changes. Sends the order ID and the previous and new status.,تتغير حالة الطلب. يرسل معرّف الطلب والحالة السابقة والجديدة.
+Attempts: ${count},المحاولات: ${count}
+Between 10 and 1000.,بين 10 و1000.
+Category created,تم إنشاء الفئة
+Category deleted,تم حذف الفئة
+Category updated,تم تحديث الفئة
+"Choose the events to send to this URL. Order, shipment and customer events include personal data such as names, emails and addresses.",اختر الأحداث التي تُرسل إلى عنوان URL هذا. تتضمن أحداث الطلبات والشحنات والعملاء بيانات شخصية مثل الأسماء والبريد الإلكتروني والعناوين.
+Could not copy the secret,تعذّر نسخ السر
+Create a new webhook,إنشاء Webhook جديد
+Customer created,تم إنشاء العميل
+Customer deleted,تم حذف العميل
+Customer registered,تم إنشاء حساب العميل
+Customer updated,تم تحديث العميل
+Delete the selected webhooks?,هل تريد حذف الـ Webhooks المحددة؟
+Delivered (HTTP ${code}),تم التسليم (HTTP ${code})
+Deliveries,عمليات الإرسال
+Deliveries to keep per webhook,عدد عمليات الإرسال المحتفظ بها لكل Webhook
+Delivery log,سجل الإرسال
+Delivery log setting saved,تم حفظ إعداد سجل الإرسال
+Event,الحدث
+Events,الأحداث
+EverShop sends a POST request with a JSON body to this URL. It must start with https://.,يرسل EverShop طلب POST بمحتوى JSON إلى عنوان URL هذا. يجب أن يبدأ بـ https://.
+"Every delivery is logged, successful or not. This number is how many completed (delivered or canceled) deliveries are kept per webhook; older ones are deleted. Failed deliveries are kept for 30 days, and deliveries still waiting to be sent are never deleted.",يتم تسجيل كل عملية إرسال، سواء نجحت أم لا. هذا الرقم يحدد عدد عمليات الإرسال المكتملة (المُسلَّمة أو الملغاة) التي يُحتفظ بها لكل Webhook؛ وتُحذف الأقدم. تُحفظ عمليات الإرسال الفاشلة لمدة 30 يومًا، ولا تُحذف أبدًا عمليات الإرسال التي ما زالت في انتظار الإرسال.
+"Every request carries an X-EverShop-Signature header, an HMAC-SHA256 of ""<timestamp>.<body>"" made with this secret. Check it on your side to be sure the request came from your store.",يحمل كل طلب ترويسة X-EverShop-Signature، وهي HMAC-SHA256 لـ «<timestamp>.<body>» مُنشأة بهذا السر. تحقّق منها من جهتك للتأكد من أن الطلب صادر من متجرك.
+Failed,فشل
+Failed (${error}),فشل (${error})
+Failed (HTTP ${code}),فشل (HTTP ${code})
+Filter by status,التصفية حسب الحالة
+For example: Order sync,على سبيل المثال: مزامنة الطلبات
+HTTP ${code},HTTP ${code}
+Inventory updated,تم تحديث المخزون
+Last result,آخر نتيجة
+Must be at least 10,يجب أن يكون 10 على الأقل
+Must be at most 1000,يجب ألا يتجاوز 1000
+New webhook,Webhook جديد
+Next try ${time},المحاولة التالية ${time}
+No deliveries yet.,لا توجد عمليات إرسال بعد.
+No longer available,لم يعد متاحًا
+No webhook yet. Create one to send store events to another system.,لا يوجد Webhook بعد. أنشئ واحدًا لإرسال أحداث المتجر إلى نظام آخر.
+None selected,لم يتم تحديد أي شيء
+Order canceled,تم إلغاء الطلب
+Order created,تم إنشاء الطلب
+Order placed,تم تأكيد الطلب
+Order refunded,تم استرداد مبلغ من الطلب
+Order status changed,تغيرت حالة الطلب
+Product back in stock,المنتج متوفر مجددًا
+Product created,تم إنشاء المنتج
+Product deleted,تم حذف المنتج
+Product updated,تم تحديث المنتج
+Queued. It will be sent within a minute.,في قائمة الانتظار. سيُرسل خلال دقيقة.
+Refresh the list,تحديث القائمة
+Regenerate,إعادة الإنشاء
+Regenerate the signing secret?,هل تريد إعادة إنشاء سر التوقيع؟
+Retry,إعادة المحاولة
+Secret copied,تم نسخ السر
+Select ${name},تحديد ${name}
+Select all,تحديد الكل
+Select at least one event,اختر حدثًا واحدًا على الأقل
+"Send a ""webhook_ping"" event to check the URL and the secret. It works even if the webhook is disabled, and it is not retried.",أرسل حدث «webhook_ping» للتحقق من عنوان URL والسر. يعمل حتى لو كان الـ Webhook معطّلًا، ولا تتم إعادة محاولته.
+Send store events to other systems,إرسال أحداث المتجر إلى أنظمة أخرى
+Send test event,إرسال حدث اختباري
+Sending,جارٍ الإرسال
+Shipment delivered,تم تسليم الشحنة
+Shipment status changed,تغيرت حالة الشحنة
+Shipping label created,تم إنشاء ملصق الشحن
+Shipping label voided,تم إلغاء ملصق الشحن
+Signing secret,سر التوقيع
+Something went wrong,حدث خطأ ما
+Test,اختبار
+Test event,حدث اختباري
+The JSON body that is sent to the URL.,محتوى JSON المُرسل إلى عنوان URL.
+The newest first. Failed deliveries can be retried.,الأحدث أولًا. يمكن إعادة محاولة عمليات الإرسال الفاشلة.
+"The old secret stops working at once. Update it on the receiving side too, or its signature checks will fail.",يتوقف السر القديم عن العمل فورًا. حدّثه أيضًا لدى الطرف المستقبِل، وإلا ستفشل فحوص التوقيع.
+Their delivery history is deleted too. Are you sure?,سيُحذف سجل عمليات الإرسال الخاص بها أيضًا. هل أنت متأكد؟
+This event is no longer provided. Untick it to remove it.,لم يعد هذا الحدث متاحًا. ألغِ تحديده لإزالته.
+Time,الوقت
+URL is required,عنوان URL مطلوب
+View payload,عرض المحتوى
+Webhook created successfully!,تم إنشاء الـ Webhook بنجاح!
+Webhooks,Webhooks
+"Where to send the events, and whether this webhook is active.",إلى أين تُرسل الأحداث، وهل هذا الـ Webhook نشط.
+You can create at most ${max} webhooks,يمكنك إنشاء ${max} Webhooks كحد أقصى
+Carts,سلال التسوق
+Cart email added,تمت إضافة عنوان بريد إلكتروني إلى سلة التسوق
+"An open cart gets an email: a guest enters it at checkout, or a signed-in customer has a cart. Use this for abandoned-cart emails. Sends the cart ID, the email and the customer ID.",يُربط عنوان بريد إلكتروني بسلة تسوق مفتوحة عندما يُدخله زائر عند الدفع أو عندما تكون لدى عميل سجّل دخوله سلة تسوق. استخدم هذا الحدث لإرسال رسائل تذكير بسلال التسوق المتروكة. يرسل معرّف سلة التسوق وعنوان البريد الإلكتروني ومعرّف العميل.

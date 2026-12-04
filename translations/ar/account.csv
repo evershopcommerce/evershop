@@ -1,0 +1,93 @@
+Login,تسجيل الدخول
+Logout,تسجيل الخروج
+Email,البريد الإلكتروني
+Password,كلمة المرور
+Forgot your password?,نسيت كلمة المرور؟
+Create an account,إنشاء حساب
+Register,إنشاء حساب
+Full Name,الاسم الكامل
+Full name,الاسم الكامل
+Sign In,تسجيل الدخول
+Order History,سجل الطلبات
+Account Details,تفاصيل الحساب
+You have not placed any orders yet,لم تؤكّد أي طلب بعد
+My Account,حسابي
+Already have an account?,لديك حساب بالفعل؟
+Contact information,معلومات الاتصال
+City,المدينة
+Account Information,معلومات الحساب
+Address,العنوان
+Postcode,الرمز البريدي
+Telephone,الهاتف
+Country,الدولة
+Province,المقاطعة
+Billing Address,عنوان الفوترة
+Shipping Address,عنوان الشحن
+Create A New Account,إنشاء حساب جديد
+Contact,الاتصال
+Customer information,معلومات العميل
+Address book,دفتر العناوين
+Account information,معلومات الحساب
+Recent orders,الطلبات الأخيرة
+View all,عرض الكل
+Sign in,تسجيل الدخول
+Welcome back — sign in to your account.,مرحباً بعودتك، سجّل الدخول إلى حسابك.
+New here?,جديد هنا؟
+Back to orders,العودة إلى الطلبات
+Create account,إنشاء حساب
+You must be logged in to manage your addresses,يجب تسجيل الدخول لإدارة عناوينك
+You must be logged in to update your profile,يجب تسجيل الدخول لتحديث ملفك الشخصي
+There is nothing to update,لا يوجد ما يمكن تحديثه
+Email is already used,البريد الإلكتروني مستخدم بالفعل
+Order #${orderNumber},الطلب #${orderNumber}
+Given name,الاسم الأول
+Family name,اسم العائلة
+Company,الشركة
+Address line 3,سطر العنوان 3
+State,الولاية
+Prefecture,المحافظة
+County,المقاطعة
+Emirate,الإمارة
+Department,الإدارة
+District,المنطقة
+Do/Si,دو/سي
+Island,الجزيرة
+Oblast,أوبلاست
+Parish,الرعية
+Post town,مدينة البريد
+Suburb,الضاحية
+Neighborhood,الحي
+Village,القرية
+Village/Township,القرية/البلدة
+Townland,المنطقة الريفية
+Ward,الدائرة
+ZIP code,الرمز البريدي (ZIP)
+PIN code,الرمز البريدي (PIN)
+Eircode,Eircode
+Sorting code,رمز الفرز
+${field} is not valid,${field} غير صالح
+${field} is not a valid region,${field} ليست منطقة صالحة
+${field} has the wrong type,نوع ${field} غير صحيح
+${field} is not a known address field,${field} ليس حقلاً معروفاً في العنوان
+We do not sell to ${country},لا نوفر البيع للعملاء في ${country}
+Select ${field},اختر ${field}
+no longer available,لم يعد متاحاً
+Please check the highlighted fields,يرجى مراجعة الحقول المحددة
+SIGN UP,إنشاء حساب
+Account details,تفاصيل الحساب
+Welcome Back!,مرحباً بعودتك!
+Please sign in to your account ,يرجى تسجيل الدخول إلى حسابك
+Join us for exclusive offers and order tracking,انضم إلينا للحصول على عروض حصرية ومتابعة طلباتك
+Sign Up,إنشاء حساب
+Signing Up...,جارٍ إنشاء الحساب...
+Signing In...,جارٍ تسجيل الدخول...
+Recent Orders,الطلبات الأخيرة
+Address Book,دفتر العناوين
+You have no addresses saved,لا توجد عناوين محفوظة
+Add new address,إضافة عنوان جديد
+Address 2,العنوان 2
+Set as default,تعيين كافتراضي
+Save,حفظ
+Edit,تعديل
+Delete,حذف
+Edit Address,تعديل العنوان

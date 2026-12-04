@@ -1,0 +1,84 @@
+Total,الإجمالي
+Order,الطلب
+Sku,SKU
+Continue to shipping,المتابعة إلى الشحن
+Continue shopping,متابعة التسوق
+Continue Shopping,متابعة التسوق
+Shopping cart,سلة التسوق
+Product,المنتج
+Price,السعر
+Quantity,الكمية
+Remove,إزالة
+Qty,الكمية
+Sub total,المجموع الفرعي
+Discount(${coupon}),الخصم (${coupon})
+Order summary,ملخص الطلب
+Taxes and shipping calculated at checkout,تُحتسب الضرائب والشحن عند الدفع
+Checkout,الدفع
+Change,تغيير
+Payment Method,طريقة الدفع
+Shipping Method,طريقة الشحن
+No payment methods available,لا تتوفر طرق دفع
+Place Order,تأكيد الطلب
+My billing address is same as shipping address,عنوان الفوترة هو نفس عنوان الشحن
+${count} items,عدد العناصر: ${count}
+Discount,الخصم
+Shipping,الشحن
+No tax,بدون ضريبة
+Tax,الضريبة
+"Sorry, there is no available method for your address",عذرًا، لا توجد طريقة شحن متاحة لعنوانك
+Please enter a shipping address in order to see shipping quotes,يرجى إدخال عنوان الشحن لعرض تكاليف الشحن
+Continue to payment,المتابعة إلى الدفع
+No payment method available,لا تتوفر طريقة دفع
+Ship to,الشحن إلى
+Shipment,الشحن
+Thank you ${name}!,شكرًا لك ${name}!
+Add to cart,أضف إلى السلة
+Please select variant options,يرجى اختيار خيارات المتغيّر
+VIEW CART (${count}),عرض سلة التسوق (${count})
+JUST ADDED TO YOUR CART,تمت الإضافة إلى سلة تسوقك للتو
+Promotion code?,هل لديك رمز ترويجي؟
+Enter coupon code,أدخل رمز الكوبون
+Apply,تطبيق
+Your cart is empty!,سلة تسوقك فارغة!
+Inclusive of tax,شامل الضريبة
+Proceed to checkout,المتابعة إلى الدفع
+Your cart,سلة تسوقك
+${count} items in your cart,عدد العناصر في سلة تسوقك: ${count}
+No payment required,لا يلزم أي دفع
+Your order total is 0 — no payment is needed to place this order.,إجمالي طلبك 0 — لا حاجة لأي دفع لتأكيد هذا الطلب.
+Thank you for your order!,شكرًا لطلبك!
+Order #${orderNumber} is confirmed. We’ve emailed a receipt to ${email}.,تم تأكيد الطلب #${orderNumber}. أرسلنا إيصالًا إلى ${email}.
+Shipping is not available at the moment. Please contact us to complete your order.,الشحن غير متاح حاليًا. يرجى التواصل معنا لإتمام طلبك.
+Restore your cart,استعادة سلة تسوقك
+The products from your saved cart will be added to your current cart.,ستُضاف منتجات سلة التسوق المحفوظة إلى سلة تسوقك الحالية.
+Restore my cart,استعادة سلة تسوقي
+This cart link is no longer valid,رابط سلة التسوق هذه لم يعد صالحًا
+The link may have expired or already been used.,ربما انتهت صلاحية الرابط أو سبق استخدامه.
+This cart was already restored,تمت استعادة سلة التسوق هذه من قبل
+Its products were added to a cart the first time this link was used.,أُضيفت منتجاتها إلى سلة تسوق عند استخدام هذا الرابط لأول مرة.
+Go to your cart,انتقل إلى سلة تسوقك
+Sorry,عذرًا
+Discount($coupon),الخصم ($coupon)
+$count items,عدد العناصر: $count
+Thank you $name!,شكرًا لك $name!
+Order #$orderNumber,الطلب #$orderNumber
+VIEW CART ($count),عرض سلة التسوق ($count)
+Full name,الاسم الكامل
+My billing address is the same as the shipping address,عنوان الفوترة هو نفس عنوان الشحن
+Inclusive of tax ${taxAmount},شامل الضريبة ${taxAmount}
+Payment,الدفع
+Contact Information,معلومات الاتصال
+Your Cart,سلة تسوقك
+Your cart is empty,سلة تسوقك فارغة
+Subtotal,المجموع الفرعي
+View Cart (${totalQty}),عرض سلة التسوق (${totalQty})
+Shopping Cart,سلة التسوق
+Logged in as,مسجّل الدخول باسم
+Payment Information,معلومات الدفع
+Same as shipping address,نفس عنوان الشحن
+Use a different billing address,استخدم عنوان فوترة مختلفًا
+Pick a payment method,اختر طريقة دفع
+Select a payment method,اختر طريقة الدفع
+Complete Order,إتمام الطلب
+Add to Cart,أضف إلى السلة
