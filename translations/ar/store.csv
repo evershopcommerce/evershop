@@ -1,0 +1,1699 @@
+Welcome Back!,مرحباً بعودتك!
+Please sign in to your account ,يرجى تسجيل الدخول إلى حسابك
+Join us for exclusive offers and order tracking,انضم إلينا للحصول على عروض حصرية ومتابعة طلباتك
+Sign Up,إنشاء حساب
+Signing Up...,جارٍ إنشاء الحساب...
+Signing In...,جارٍ تسجيل الدخول...
+Recent Orders,الطلبات الأخيرة
+Address Book,دفتر العناوين
+You have no addresses saved,لا توجد عناوين محفوظة
+Add new address,إضافة عنوان جديد
+Address 2,العنوان 2
+Set as default,تعيين كافتراضي
+Save,حفظ
+Edit,تعديل
+Delete,حذف
+Edit Address,تعديل العنوان
+Product Filters,فلاتر المنتجات
+No products found,لم يتم العثور على منتجات
+${count} Products,عدد المنتجات: ${count}
+Default,الافتراضي
+Name,الاسم
+Contact Information,معلومات الاتصال
+Your Cart,سلة تسوقك
+Your cart is empty,سلة تسوقك فارغة
+Subtotal,المجموع الفرعي
+View Cart (${totalQty}),عرض سلة التسوق (${totalQty})
+Shopping Cart,سلة التسوق
+Logged in as,مسجّل الدخول باسم
+Payment Information,معلومات الدفع
+Same as shipping address,نفس عنوان الشحن
+Use a different billing address,استخدم عنوان فوترة مختلفًا
+Pick a payment method,اختر طريقة دفع
+Select a payment method,اختر طريقة الدفع
+Complete Order,إتمام الطلب
+Add to Cart,أضف إلى السلة
+Search,بحث
+${count} orders,عدد الطلبات: ${count}
+${field} is required,حقل ${field} مطلوب
+${pct}% of orders cancelled,${pct}% من الطلبات ملغاة
+${pct}% of orders completed,${pct}% من الطلبات مكتملة
+${qty} sold,تم بيع ${qty}
+${total} lifetime sale,${total} إجمالي المبيعات منذ البداية
+(Guest Checkout),(الدفع كزائر)
+(list),(قائمة)
+(optional),(اختياري)
+A coupon is already applied,تم تطبيق كوبون بالفعل
+A group needs at least one sub-field,تحتاج المجموعة إلى حقل فرعي واحد على الأقل
+A list of best selling products,قائمة بأكثر المنتجات مبيعًا
+A list of customers who have placed the most orders,قائمة بالعملاء الذين قدّموا أكبر عدد من الطلبات
+A regular expression the value must match.,تعبير نمطي يجب أن تطابقه القيمة.
+Accepted values,القيم المقبولة
+Active,نشط
+Active Filters,الفلاتر النشطة
+Add address API not available,واجهة API لإضافة العنوان غير متاحة
+Add custom field,إضافة حقل مخصص
+Add field,إضافة حقل
+Add item,إضافة عنصر
+Add option,إضافة خيار
+Add product,إضافة منتج
+Add some items to get started,أضف بعض العناصر للبدء
+Add sub-field,إضافة حقل فرعي
+Adding...,جارٍ الإضافة...
+Address has been deleted successfully!,تم حذف العنوان بنجاح!
+Address has been saved successfully!,تم حفظ العنوان بنجاح!
+Address has been updated successfully!,تم تحديث العنوان بنجاح!
+Adds target=_blank rel=noopener noreferrer.,يضيف target=_blank rel=noopener noreferrer.
+All items fulfilled,تم تجهيز جميع المنتجات وتسليمها للشحن
+All orders,كل الطلبات
+All your past orders,كل طلباتك السابقة
+Allow multiple,السماح بأكثر من قيمة
+An unexpected error occurred. Please try again.,حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.
+Apply Filters,تطبيق الفلاتر
+Are you sure you want to mark the selected orders as shipped?,هل تريد تأكيد تغيير حالة الطلبات المحدّدة إلى «تم الشحن»؟
+Are you sure?,هل أنت متأكد؟
+Attribute Group,مجموعة السمات
+Attribute code is used in API and must be unique,رمز السمة يُستخدم في الـ API ويجب أن يكون فريدًا
+Attribute options,خيارات السمة
+Attributes,السمات
+Available shipping methods will appear once you provide your address details,ستظهر طرق الشحن المتاحة بعد إدخال تفاصيل عنوانك
+Best Sellers,الأكثر مبيعًا
+Best customers,أفضل العملاء
+Billing address,عنوان الفوترة
+Black,أسود
+Buy qty,كمية الشراء
+Buy qty is required,كمية الشراء مطلوبة
+Can not process payment. Please try again later.,تعذّرت معالجة الدفع. يرجى المحاولة لاحقًا.
+Can't be undone,لا يمكن التراجع عن هذا
+Cancel Order,إلغاء الطلب
+Cancel shipment,إلغاء عملية الشحن
+Cancel this shipment?,هل تريد إلغاء عملية الشحن هذه؟
+Canceled,ملغى
+Cancelled,ملغى
+Cannot add billing address: cart not initialized,تعذّرت إضافة عنوان الفوترة: سلة التسوق غير مُهيّأة
+Cannot add contact info: cart not initialized,تعذر إضافة معلومات الاتصال: سلة التسوق غير مُهيّأة
+Cannot add payment method: cart not initialized,تعذر إضافة طريقة الدفع: سلة التسوق غير مُهيّأة
+Cannot add shipping address: cart not initialized,تعذر إضافة عنوان الشحن: سلة التسوق غير مُهيّأة
+Cannot add shipping method: cart not initialized,تعذر إضافة طريقة الشحن: سلة التسوق غير مُهيّأة
+Cannot add shipping method: providerCode is required,تعذر إضافة طريقة الشحن: الحقل providerCode مطلوب
+Cannot apply coupon: cart not initialized,تعذر تطبيق الكوبون: سلة التسوق غير مُهيّأة
+Cannot remove coupon: cart not initialized,تعذر إزالة الكوبون: سلة التسوق غير مُهيّأة
+Carrier,شركة الشحن
+Carrier is required,شركة الشحن مطلوبة
+Cart ID is required to checkout,معرّف السلة مطلوب لإتمام الدفع
+Cart is not initialized,سلة التسوق غير مُهيّأة
+Catalog,الكتالوج
+Categories,الفئات
+Category,الفئة
+Charcoal,فحمي
+Checkout success,نجح الدفع
+Choose Product SKU,اختر SKU المنتج
+Choose SKU,اختر SKU
+Clear All,مسح الكل
+Clear Filters,مسح الفلاتر
+Clear all,مسح الكل
+Clear categories,مسح الفئات
+Close fullscreen view,إغلاق عرض ملء الشاشة
+Code,الرمز
+Collections,المجموعات
+Comma-separated; renders the value as a dropdown.,مفصولة بفواصل؛ تُعرض القيم كقائمة منسدلة.
+Completed,مكتمل
+Configurable,قابل للتهيئة
+Configure tax classes and tax rates,هيّئ فئات الضريبة ونسب الضريبة
+Confirm,تأكيد
+Contact for pricing,تواصل للحصول على السعر
+Conveniently pay with cash at your doorstep when your order is delivered.,ادفع نقداً بكل سهولة عند استلام طلبك على باب منزلك.
+Coupon applied successfully!,تم تطبيق الكوبون بنجاح!
+Coupon code is required,رمز الكوبون مطلوب
+Coupon does not match,الكوبون غير مطابق
+Coupon removed successfully!,تمت إزالة الكوبون بنجاح!
+Cream,كريمي
+Create,إنشاء
+Create a new attribute,إنشاء سمة جديدة
+Create a new group,إنشاء مجموعة جديدة
+Create a new package,إنشاء حزمة جديدة
+Create shipment,إنشاء شحنة
+Created,تاريخ الإنشاء
+Custom URL,رابط مخصص
+Custom field created,تم إنشاء الحقل المخصص
+Custom field updated,تم تحديث الحقل المخصص
+Custom fields,الحقول المخصصة
+Custom fields (JSON),الحقول المخصصة (JSON)
+Custom fields saved,تم حفظ الحقول المخصصة
+Customer Information,معلومات العميل
+Customer does not have any order yet.,لا يملك العميل أي طلب حتى الآن.
+Customer notes,ملاحظات العميل
+Daily,يومي
+Date and time must be after ${min},يجب أن يكون التاريخ والوقت بعد ${min}
+Date and time must be before ${max},يجب أن يكون التاريخ والوقت قبل ${max}
+Date must be after ${min},يجب أن يكون التاريخ بعد ${min}
+Date must be before ${max},يجب أن يكون التاريخ قبل ${max}
+Delete ${count} coupons,حذف الكوبونات المحددة (${count})
+Delete ${count} products,حذف المنتجات المحددة (${count})
+Delete address API not available,واجهة API لحذف العنوان غير متاحة
+Delivered,تم التسليم
+Description,الوصف
+Disable,تعطيل
+Disable ${count} coupons,تعطيل الكوبونات المحددة (${count})
+Disable ${count} customers,تعطيل العملاء المحددين (${count})
+Disable ${count} products,تعطيل المنتجات المحددة (${count})
+Disabled,معطّل
+Discount percent,نسبة الخصم
+Discount percent is required,نسبة الخصم مطلوبة
+Display on Frontend?,العرض في الواجهة الأمامية؟
+Displays the mobile sidebar.,يعرض الشريط الجانبي للجوال.
+Done,تم
+Drag to reorder,اسحب لإعادة الترتيب
+Duplicate,تكرار
+Edit custom field,تعديل الحقل المخصص
+Edit field settings,تعديل إعدادات الحقل
+Edit package,تعديل الحزمة
+Edit tracking info,تعديل معلومات التتبع
+Editing ${name},تعديل ${name}
+Email a shipment confirmation,إرسال تأكيد الشحنة بالبريد الإلكتروني
+Email a shipment confirmation with tracking details,إرسال تأكيد الشحنة مع تفاصيل التتبع بالبريد الإلكتروني
+Email is required,البريد الإلكتروني مطلوب
+Enable,تفعيل
+Enable ${count} coupons,تفعيل الكوبونات المحددة (${count})
+Enable ${count} customers,تفعيل العملاء المحددين (${count})
+Enable ${count} products,تفعيل المنتجات المحددة (${count})
+Enabled,مفعّل
+Enter attribute code,أدخل رمز السمة
+Enter attribute name,أدخل اسم السمة
+Enter text,أدخل نصاً
+Enter value for ${attribute},أدخل قيمة لـ ${attribute}
+Enter your email,أدخل بريدك الإلكتروني
+Enter your new password,أدخل كلمة المرور الجديدة
+Enter your password,أدخل كلمة المرور
+Error,خطأ
+Failed to add address,تعذر إضافة العنوان
+Failed to add billing address,تعذر إضافة عنوان الفوترة
+Failed to add billing address.,تعذر إضافة عنوان الفوترة.
+Failed to add contact info,تعذر إضافة معلومات الاتصال
+Failed to add contact info.,تعذر إضافة معلومات الاتصال.
+Failed to add item to cart,تعذر إضافة المنتج إلى السلة
+Failed to add payment method,تعذر إضافة طريقة الدفع
+Failed to add payment method.,تعذر إضافة طريقة الدفع.
+Failed to add product to cart,تعذر إضافة المنتج إلى السلة
+Failed to add shipping address,تعذر إضافة عنوان الشحن
+Failed to add shipping address.,تعذر إضافة عنوان الشحن.
+Failed to add shipping method,تعذر إضافة طريقة الشحن
+Failed to add shipping method.,تعذر إضافة طريقة الشحن.
+Failed to apply coupon,تعذر تطبيق الكوبون
+Failed to cancel shipment,تعذر إلغاء الشحنة
+Failed to checkout,تعذر إتمام الدفع
+Failed to create field,تعذر إنشاء الحقل
+Failed to create shipment,تعذر إنشاء الشحنة
+Failed to delete address,تعذر حذف العنوان
+Failed to load custom fields,تعذر تحميل الحقول المخصصة
+Failed to mark delivered,تعذّر تسجيل حالة التسليم
+Failed to place order,تعذر تأكيد الطلب
+Failed to place order. Please try again.,تعذر تأكيد الطلب. يرجى المحاولة مرة أخرى.
+Failed to remove coupon,تعذر إزالة الكوبون
+Failed to remove coupon.,تعذر إزالة الكوبون.
+Failed to save custom fields,تعذر حفظ الحقول المخصصة
+Failed to set shipping method,تعذر تعيين طريقة الشحن
+Failed to set shipping note,تعذر تعيين ملاحظة الشحن
+Failed to update address,تعذر تحديث العنوان
+Failed to update field,تعذر تحديث الحقل
+Failed to update shipment,تعذر تحديث الشحنة
+Failed to update tracking info,تعذر تحديث معلومات التتبع
+Failed to void label,تعذر إلغاء بوليصة الشحن
+Failed!,فشل!
+Fields applicable to this entity type. Adding a field applies it to all entities of this type.,الحقول المتاحة لهذا النوع من الكيانات. إضافة حقل تُطبّقه على جميع الكيانات من هذا النوع.
+File size must be less than ${maxSize},يجب أن يكون حجم الملف أقل من ${maxSize}
+Filter Products,فلترة المنتجات
+Filters,الفلاتر
+First,الأول
+Free,مجاني
+Free shipping,شحن مجاني
+Free shipping ?,شحن مجاني؟
+Fulfill ${count} orders,تنفيذ الطلبات المحددة (${count})
+Full Name is required,الاسم الكامل مطلوب
+Fully shipped,تم شحنه بالكامل
+General,عام
+Get qty,الكمية المجانية
+Get qty is required,الكمية المجانية مطلوبة
+Ghost,شبحي
+Go,انتقال
+Go to Login,الانتقال إلى تسجيل الدخول
+Go to next page,الانتقال إلى الصفحة التالية
+Go to previous page,الانتقال إلى الصفحة السابقة
+Hello,مرحباً
+Hide from storefront,إخفاء من المتجر
+ID,ID
+In Stock,متوفر
+Inactive,غير نشط
+Inclusive of tax ${totalTaxAmount},شامل الضريبة ${totalTaxAmount}
+Insert,إدراج
+Invalid address,العنوان غير صالح
+Invalid cart,سلة التسوق غير صالحة
+Invalid cart id,معرّف السلة غير صالح
+Invalid coupon,الكوبون غير صالح
+Invalid customer,العميل غير صالح
+Invalid customer id,معرّف العميل غير صالح
+Invalid email or password,البريد الإلكتروني أو كلمة المرور غير صحيحة
+Invalid format,تنسيق غير صالح
+Invalid quantity,الكمية غير صالحة
+Is Filterable?,قابل للفلترة؟
+Is Required?,مطلوب؟
+Item,المنتج
+Items,العناصر
+Items in this shipment will return to the order's unshipped pool. This action cannot be undone.,ستعود عناصر هذه الشحنة إلى قائمة العناصر غير المشحونة في الطلب. لا يمكن التراجع عن هذا الإجراء.
+Key,المفتاح
+Key is required,المفتاح مطلوب
+Label,النص
+Label voided,تم إلغاء البوليصة
+Language,اللغة
+Last,الأخير
+Lifetime Sales,إجمالي المبيعات
+Light gray,رمادي فاتح
+Limit,الحد
+Link,الرابط
+Loading,جارٍ التحميل
+Log in,تسجيل الدخول
+Logging in...,جارٍ تسجيل الدخول...
+Logging out...,جارٍ تسجيل الخروج...
+Login failed,فشل تسجيل الدخول
+Logout failed,فشل تسجيل الخروج
+Look like you just started. No bestsellers yet.,يبدو أنك بدأت للتو. لا توجد منتجات أكثر مبيعاً بعد.
+"Lowercase letters, digits, underscore. Immutable.",أحرف إنجليزية صغيرة وأرقام وشرطة سفلية. لا يمكن تغييره بعد الإنشاء.
+Manage the general information of the attribute.,إدارة المعلومات العامة للسمة.
+Manage the setting of the attribute.,إدارة إعدادات السمة.
+Mark as shipped,تسجيل حالة الشحن
+Mark delivered,تسجيل التسليم
+Mark shipment as delivered?,هل تريد تسجيل الشحنة على أنها مُسلَّمة؟
+Max length,الحد الأقصى للطول
+Max of Y,الحد الأقصى لـ Y
+Max of Y is required,الحد الأقصى لـ Y مطلوب
+Max value,القيمة القصوى
+Min length,الحد الأدنى للطول
+Min value,القيمة الدنيا
+Minimum quantity,الحد الأدنى للكمية
+Mint,نعناعي
+Monthly,شهري
+More,المزيد
+More pages,صفحات أخرى
+Move down,نقل للأسفل
+Move up,نقل للأعلى
+Multiselect,اختيار متعدد
+Must be at least ${n},الحد الأدنى للقيمة هو ${n}
+Must be at least ${n} characters,الحد الأدنى لعدد الأحرف هو ${n}
+Must be at most ${n},الحد الأقصى للقيمة هو ${n}
+Must be at most ${n} characters,الحد الأقصى لعدد الأحرف هو ${n}
+"Must start with a letter; lowercase letters, digits, underscore only",يجب أن يبدأ بحرف؛ أحرف إنجليزية صغيرة وأرقام وشرطة سفلية فقط
+Name is required,الاسم مطلوب
+New Product,منتج جديد
+New Widget,أداة جديدة
+New folder,مجلد جديد
+Next,التالي
+Next slide,الشريحة التالية
+No,لا
+No address data received,لم يتم استلام بيانات العنوان
+"No attribute groups found for query ""${query}""","لم يتم العثور على مجموعات سمات للبحث ""${query}"""
+No carriers registered,لا توجد شركات شحن مسجلة
+"No categories found for ""${term}""","لم يتم العثور على فئات لـ ""${term}"""
+"No categories found for query ""${query}""","لم يتم العثور على فئات للبحث ""${query}"""
+"No collections found for query ""${query}""","لم يتم العثور على مجموعات للبحث ""${query}"""
+No coupon to remove,لا يوجد كوبون لإزالته
+No custom fields yet.,لا توجد حقول مخصصة بعد.
+No data available,لا توجد بيانات متاحة
+No free shipping,بدون شحن مجاني
+No limit,بلا حد
+No maximum,بلا حد أقصى
+No minimum,بلا حد أدنى
+No notes from customer,لا توجد ملاحظات من العميل
+"No options found for ""${code}""","لم يتم العثور على خيارات لـ ""${code}"""
+"No products found for query ""${query}""","لم يتم العثور على منتجات للبحث ""${query}"""
+No shipments yet — your order is being prepared.,لا توجد شحنات بعد، طلبك قيد التجهيز.
+No shipping is required for this order,لا يتطلب هذا الطلب شحناً
+No shipping methods available,لا توجد طرق شحن متاحة
+No shipping options are available for your location,لا توجد خيارات شحن متاحة لموقعك
+No shipping required,لا يتطلب شحناً
+No widgets match your search.,لا توجد أدوات تطابق بحثك.
+None,لا شيء
+Not set,غير محدد
+Not visible to customers,غير مرئي للعملاء
+Notify customer,إشعار العميل
+Open in new tab,فتح في تبويب جديد
+Operator,المعامل
+Option text,نص الخيار
+Optional help text shown to admins.,نص مساعد اختياري يظهر للمسؤولين.
+Order Placed,تم تأكيد الطلب
+Order detail,تفاصيل الطلب
+Order must contain products matching all conditions below,يجب أن يحتوي الطلب على منتجات تطابق جميع الشروط أدناه
+Order not found,الطلب غير موجود
+Orders,الطلبات
+Others,أخرى
+Out of Stock,نفد من المخزون
+Outline,محدد الإطار
+Overview of sales data over selected periods,نظرة عامة على بيانات المبيعات خلال الفترات المحددة
+Overview of total sales and order status over the lifetime of your store,نظرة عامة على إجمالي المبيعات وحالات الطلبات منذ بدء متجرك
+Page,الصفحة
+Page ${currentPage} of ${totalPages},الصفحة ${currentPage} من ${totalPages}
+Page not found,الصفحة غير موجودة
+Password is required,كلمة المرور مطلوبة
+Password must be at least ${minLength} characters long,الحد الأدنى لعدد أحرف كلمة المرور هو ${minLength}
+Pattern (regex),النمط (تعبير منتظم)
+Pay with PayPal,الدفع عبر PayPal
+Pay with Stripe,الدفع عبر Stripe
+Payment Status,حالة الدفع
+Placing Order...,جارٍ تأكيد الطلب...
+Please enter a coupon code,يرجى إدخال رمز الكوبون
+Please enter a valid URL,يرجى إدخال رابط صحيح
+Please enter a valid email address,يرجى إدخال بريد إلكتروني صحيح
+Please enter your email to receive a reset link,يرجى إدخال بريدك الإلكتروني لاستلام رابط إعادة التعيين
+Please provide billing address to proceed,يرجى تقديم عنوان الفوترة للمتابعة
+Please select a payment method,يرجى اختيار طريقة الدفع
+Please select a shipping method,يرجى اختيار طريقة الشحن
+Please sign in to your account,يرجى تسجيل الدخول إلى حسابك
+Position,الموضع
+Previous,السابق
+Previous slide,الشريحة السابقة
+Price: ${value},السعر: ${value}
+Primary,أساسي
+Print Label,طباعة البوليصة
+Processing Payment...,جارٍ معالجة الدفع...
+Product Description,وصف المنتج
+Product is out of stock,المنتج نفد من المخزون
+Product name is required,اسم المنتج مطلوب
+Product not found,المنتج غير موجود
+Product type,نوع المنتج
+Products,المنتجات
+Reason for cancellation,سبب الإلغاء
+Reason is required,السبب مطلوب
+Recently placed orders by this customer,الطلبات المقدَّمة مؤخراً من هذا العميل
+Redirecting to PayPal...,جارٍ التحويل إلى PayPal...
+Reference type,نوع المرجع
+Registration failed,فشل إنشاء الحساب
+Remove item,إزالة العنصر
+Remove sub-field,حذف الحقل الفرعي
+Required,مطلوب
+Requires at least one item to create a cart,يتطلب عنصراً واحداً على الأقل لإنشاء سلة تسوق
+Reset Password,إعادة تعيين كلمة المرور
+Reset Your Password,أعد تعيين كلمة المرور
+Reset password,إعادة تعيين كلمة المرور
+Reset your password,أعد تعيين كلمة المرور
+Root,الجذر
+SKU,SKU
+SKU ${sku},SKU ${sku}
+SKU must be unique,يجب أن يكون SKU فريداً
+SKU: ${sku},SKU: ${sku}
+Sale Statistics,إحصاءات المبيعات
+Save custom fields,حفظ الحقول المخصصة
+Save field,حفظ الحقل
+Saved successfully!,تم الحفظ بنجاح!
+Search attribute groups,البحث في مجموعات السمات
+Search categories,البحث في الفئات
+Search collections,البحث في المجموعات
+"Search for products, orders, and other resources",ابحث عن المنتجات والطلبات والموارد الأخرى
+Search products,البحث في المنتجات
+Search results for: ${keyword},نتائج البحث عن: ${keyword}
+Search widgets…,البحث في الأدوات…
+Searching...,جارٍ البحث...
+Search…,بحث…
+See all orders →,عرض جميع الطلبات →
+Select,اختر
+Select a carrier,اختر شركة الشحن
+Select at least one item to ship,اختر عنصراً واحداً على الأقل للشحن
+Select groups the attribute belongs to,اختر المجموعات التي تنتمي إليها السمة
+Select shipping method,اختر طريقة الشحن
+Select sort,اختر الترتيب
+"Select the items going in this shipment, then add the carrier & tracking.",اختر العناصر الداخلة في هذه الشحنة، ثم أضف شركة الشحن ورقم التتبع.
+Setting,الإعداد
+Settings,الإعدادات
+Shipment Status,حالة الشحنة
+Shipment canceled,تم إلغاء الشحنة
+Shipment created,تم إنشاء الشحنة
+Shipment marked delivered,تم تسجيل الشحنة على أنها مُسلَّمة
+Shipments,الشحنات
+Shipped,تم الشحن
+Shipping (${method}),الشحن (${method})
+Shipping Setting,إعدادات الشحن
+Show,عرض
+Show all ${count} options,عرض جميع الخيارات (${count})
+Show on storefront,عرض في المتجر
+Showing ${showing} of ${total},عرض ${showing} من ${total}
+Showing ${start}-${end} of ${total} results,عرض النتائج ${start}-${end} من الإجمالي (${total})
+Sidebar,الشريط الجانبي
+Sign in to view your orders,سجّل الدخول لعرض طلباتك
+Simple,بسيط
+Sky,سماوي
+Sold out,نفد
+Some error occurred. Please try again later.,حدث خطأ ما. يرجى المحاولة لاحقاً.
+Some products are not available,بعض المنتجات غير متاحة
+Something went wrong! Please try again.,حدث خطأ ما! يرجى المحاولة مرة أخرى.
+Something went wrong. Please try again later.,حدث خطأ ما. يرجى المحاولة لاحقاً.
+Something wrong. Please try again,حدث خطأ ما. يرجى المحاولة مرة أخرى
+Sort Order,ترتيب العرض
+Sort order,ترتيب العرض
+Status,الحالة
+Stock,المخزون
+Stripe is not loaded. Please try again.,لم يتم تحميل Stripe. يرجى المحاولة مرة أخرى.
+Style,النمط
+Sub-fields,الحقول الفرعية
+Submit Cancellation,إرسال طلب الإلغاء
+Successfully logged in,تم تسجيل الدخول بنجاح
+Successfully logged out,تم تسجيل الخروج بنجاح
+Tax Setting,إعدادات الضريبة
+Test failure,فشل الاختبار
+Test failure:,فشل الاختبار:
+Test success,نجح الاختبار
+Test success:,نجح الاختبار:
+Text,نص
+Textarea,حقل نص متعدد الأسطر
+The carrier will mark the tracking number as invalid. You will need to purchase a new label if you still intend to ship.,ستعتبر شركة الشحن رقم التتبع غير صالح. ستحتاج إلى شراء بوليصة جديدة إذا كنت ما تزال تنوي الشحن.
+The customer will receive a delivery confirmation email.,سيتلقى العميل بريداً إلكترونياً لتأكيد التسليم.
+There is no category,لا توجد فئة
+There is no file to display.,لا يوجد ملف للعرض.
+There is no sub folder.,لا يوجد مجلد فرعي.
+There was an error:,حدث خطأ:
+This tracking link has expired,انتهت صلاحية رابط التتبع هذا
+This tracking link is no longer valid,رابط التتبع هذا لم يعد صالحاً
+Thumbnail,الصورة المصغّرة
+Time must be after ${min},يجب أن يكون الوقت بعد ${min}
+Time must be before ${max},يجب أن يكون الوقت قبل ${max}
+Toggle Sidebar,إظهار/إخفاء الشريط الجانبي
+Token is invalid or expired,الرمز غير صالح أو منتهي الصلاحية
+Too many items requested,عدد العناصر المطلوبة كبير جداً
+Track,تتبع
+Track shipment →,تتبع الشحنة →
+Track your order,تتبع طلبك
+Tracking info updated,تم تحديث معلومات التتبع
+Tracking link,رابط التتبع
+Tracking links are good for a limited time. Sign in to your account to see the current status of your order.,روابط التتبع صالحة لمدة محدودة. سجّل الدخول إلى حسابك لمعرفة الحالة الحالية لطلبك.
+Tracking number,رقم التتبع
+Type,النوع
+Type / to see the available blocks,اكتب / لعرض الكتل المتاحة
+UPDATE PASSWORD,تحديث كلمة المرور
+Update address API not available,واجهة API لتحديث العنوان غير متاحة
+Update field,تحديث الحقل
+Upload,رفع
+Validation,التحقق من الصحة
+Value,القيمة
+Value must be a whole number,يجب أن تكون القيمة عدداً صحيحاً
+Value must be at least ${min},يجب أن تكون القيمة ${min} على الأقل
+Value must be at most ${max},يجب ألا تتجاوز القيمة ${max}
+View All Products,عرض جميع المنتجات
+View JSON,عرض JSON
+View all customers,عرض جميع العملاء
+Visible to customer,مرئي للعميل
+Void Label,إلغاء البوليصة
+Void label,إلغاء البوليصة
+Void this shipping label?,هل تريد إلغاء بوليصة الشحن هذه؟
+"We could not find this order. It may have been removed, or it may belong to a different account.",تعذّر العثور على هذا الطلب. ربما تمت إزالته أو أنه يتبع حساباً آخر.
+"We could not verify this link. If you received it in an email from us, please try again from the most recent message, or sign in to your account.",تعذّر التحقق من هذا الرابط. إذا وصلك من بريدنا الإلكتروني، فيرجى المحاولة من أحدث رسالة، أو تسجيل الدخول إلى حسابك.
+We have sent you an email with a link to reset your password. Please check your inbox.,أرسلنا إليك بريداً إلكترونياً يحتوي على رابط لإعادة تعيين كلمة المرور. يرجى التحقق من صندوق الوارد.
+Weekly,أسبوعي
+Welcome to our store!,مرحباً بكم في متجرنا!
+"Where you ship, shipping methods and delivery fee",أماكن الشحن وطرق الشحن ورسوم التوصيل
+White,أبيض
+Yes,نعم
+You are already logged in,أنت مسجّل الدخول بالفعل
+You are here:,أنت هنا:
+You have no attribute groups to display,لا توجد مجموعات سمات لعرضها
+You have no categories to display,لا توجد فئات لعرضها
+You have no collections to display,لا توجد مجموعات لعرضها
+You have no products to display,لا توجد منتجات لعرضها
+You have not placed any orders yet.,لم تقدّم أي طلبات بعد.
+You paid for,لقد دفعت مقابل
+You will be redirected to PayPal for payment processing.,سيتم تحويلك إلى PayPal لمعالجة الدفع.
+Your Orders,طلباتك
+Your order #${number} has been delivered,تم تسليم طلبك رقم #${number}
+Your order #${number} is on the way,طلبك رقم #${number} في الطريق
+Your order has been confirmed!,تم تأكيد طلبك!
+Your password has been updated successfully.,تم تحديث كلمة المرور بنجاح.
+across,عبر
+available to ship,متاح للشحن
+breadcrumb,مسار التنقل
+e.g. Care instructions,مثلاً: تعليمات العناية
+"e.g. New, Sale, Limited",مثلاً: جديد، تخفيض، محدود
+e.g. Question,مثلاً: سؤال
+e.g. care_instructions,مثلاً: care_instructions
+e.g. question,مثلاً: question
+item,عنصر
+items,عناصر
+left to ship,متبقٍ للشحن
+of,من
+of ${count},من ${count}
+unit,وحدة
+units,وحدات
+${count} changes published.,تم نشر التغييرات (${count}).
+${count} child widgets,الأدوات الفرعية (${count})
+${count} countries,عدد الدول: ${count}
+${count} on ${route},${count} في ${route}
+${count} ops total,إجمالي العمليات: ${count}
+${count} pending ops,العمليات المعلّقة (${count})
+${count} pending ops on,العمليات المعلّقة (${count}) في
+${count} routes,عدد المسارات: ${count}
+${direction} failed,فشل ${direction}
+${method} — ${zone} rate,سعر ${method} — ${zone}
+${method} — new rate,${method} — سعر جديد
+${name} attached to ${zone},تم ربط ${name} بـ ${zone}
+${name} configuration for ${zone},إعدادات ${name} لـ ${zone}
+${name} configuration for this zone,إعدادات ${name} لهذه المنطقة
+${name} configuration saved for ${zone},تم حفظ إعدادات ${name} لـ ${zone}
+${name} detached,تم فصل ${name}
+${name} is required,${name} مطلوب
+${title} settings,إعدادات ${title}
+${total} changes will go live immediately.,ستُنشر التغييرات (${total}) فوراً.
+${total} items,عدد العناصر: ${total}
+(envelope),(مظروف)
++ Add Line,+ إضافة سطر
++ Add Method,+ إضافة طريقة
++ Add Rate,+ إضافة سعر
++ Add placement,+ إضافة موضع
++ Attach Provider,+ ربط مزود
++ New package,+ حزمة جديدة
++${count} more,+${count} أخرى
+", +${count} more",، +${count} أخرى
+", last updated",، آخر تحديث
+0 for flat envelopes,0 للمظاريف المسطحة
+1 change published.,تم نشر تغيير واحد.
+1 change will go live immediately.,تغيير واحد سيُنشر فوراً.
+1 child widget,أداة فرعية واحدة
+1 op total,عملية واحدة إجمالاً
+1 pending op,عملية معلّقة واحدة
+1 pending op on,عملية معلّقة واحدة في
+A package is required for shippable products,الحزمة مطلوبة للمنتجات القابلة للشحن
+A rollout plan saves your current edits as a snapshot and applies them automatically during a scheduled window.,تحفظ خطة النشر تعديلاتك الحالية كلقطة وتطبقها تلقائياً خلال فترة مجدولة.
+Action,الإجراء
+Actions,الإجراءات
+Add,إضافة
+Add Products,إضافة منتجات
+Add Rate,إضافة سعر
+Add Shipping Method,إضافة طريقة شحن
+Add Tax Rate,إضافة نسبة ضريبة
+Add Variant,إضافة متغيّر
+Add products to this category by selecting them from the list below.,أضف منتجات إلى هذه الفئة بتحديدها من القائمة أدناه.
+Add rate,إضافة سعر
+Added,تمت الإضافة
+Adding to Column ${number},الإضافة إلى العمود ${number}
+Additional languages,لغات إضافية
+Admin panel language,لغة لوحة التحكم
+Affects ${count} pages,عدد الصفحات المتأثرة: ${count}
+Affects 1 page,يؤثر على صفحة واحدة
+All pages,جميع الصفحات
+All registered providers are already attached to this zone.,جميع المزودين المسجلين مرتبطون بهذه المنطقة بالفعل.
+All routes,جميع المسارات
+Also shown on ${routes},يظهر أيضاً في ${routes}
+Also shown on ${routes} +${count},يظهر أيضاً في ${routes} +${count}
+Amount must be greater than or equal to 0,يجب أن يكون المبلغ أكبر من أو يساوي 0
+Amount must be less than or equal to ${value} ${currency},يجب أن يكون المبلغ أقل من أو يساوي ${value} ${currency}
+Apply a condition?,تطبيق شرط؟
+Area,المنطقة
+Area is required,المنطقة مطلوبة
+At least one country is required,مطلوب دولة واحدة على الأقل
+Attach,ربط
+Attach Provider to ${zone},ربط مزود بـ ${zone}
+Attached Providers,المزودون المرتبطون
+Attribute Name,اسم السمة
+Attribute code is required,رمز السمة مطلوب
+Attribute created successfully!,تم إنشاء السمة بنجاح!
+Attribute group,مجموعة السمات
+Attribute name is required,اسم السمة مطلوب
+Authorize only,التفويض فقط
+Auto-saves while you edit,يُحفظ تلقائياً أثناء التعديل
+Back To Dashboard,العودة إلى لوحة المعلومات
+Base calculation address,العنوان المعتمد في الحساب
+Based on cart subtotal,بناءً على المجموع الفرعي للسلة
+Based on cart weight,بناءً على وزن السلة
+Basic configuration,الإعدادات الأساسية
+Boolean,منطقي
+Built-in shipping methods with per-zone rates. Attach Core to a zone first under Settings → Shipping; then add methods here and configure their rates per zone.,طرق شحن مدمجة بأسعار لكل منطقة. اربط Core بمنطقة أولاً من إعدادات الشحن؛ ثم أضف الطرق هنا وهيّئ أسعارها لكل منطقة.
+Buy X get Y,اشترِ X واحصل على Y
+CMS,CMS
+Calculation type,نوع الحساب
+Can not change the attribute group of a product that is already in a variant group.,لا يمكن تغيير مجموعة السمات لمنتج موجود بالفعل في مجموعة متغيّرات.
+Cancel rollout,إلغاء النشر
+Cancel rollout plan?,هل تريد إلغاء خطة النشر؟
+Canvas device width,عرض الجهاز في منطقة التحرير
+Capture,تحصيل
+Capture Payment,تحصيل الدفعة
+Carrier hint for fulfillment — never shown at checkout. NewShipmentDialog uses this to pre-select the carrier.,شركة الشحن المقترحة لتنفيذ الطلب. لا يظهر هذا الاقتراح في صفحة الدفع. يستخدمه NewShipmentDialog لاختيار شركة الشحن مسبقاً.
+Carrier-specific service code used when buying a label (CreateLabelInput.serviceCode). Free-form — verify the exact token in the carrier's API docs. Leave blank to let the carrier pick its default service.,رمز الخدمة الخاص بشركة الشحن عند شراء البوليصة (CreateLabelInput.serviceCode). يمكنك إدخاله يدوياً. تحقّق من الرمز الصحيح في وثائق API الخاصة بشركة الشحن. اترك الحقل فارغاً لتختار شركة الشحن خدمتها الافتراضية.
+Cash On Delivery Payment,الدفع عند الاستلام
+"Catalog, Search",الكتالوج، البحث
+Category Image,صورة الفئة
+Category Name,اسم الفئة
+Category created successfully!,تم إنشاء الفئة بنجاح!
+Category name is required,اسم الفئة مطلوب
+Choose Attribute Groups,اختر مجموعات السمات
+Choose Categories,اختر الفئات
+Choose Collections,اختر المجموعات
+Choose SKUs,اختر رموز SKU
+Choose how much of your unpublished work to discard. The published storefront is not affected.,حدّد نطاق التعديلات غير المنشورة التي تريد حذفها. لن يتأثر المتجر المنشور.
+Choose where you ship and how much you charge for shipping.,اختر أماكن الشحن وما تتقاضاه مقابل الشحن.
+Clear filter,مسح الفلتر
+Clear filters,مسح الفلاتر
+Client ID,معرّف العميل
+Client Secret,المفتاح السري للعميل
+Close settings,إغلاق الإعدادات
+Close — continue draft,إغلاق — متابعة المسودة
+Cms Pages,صفحات CMS
+Collapse left rail,طيّ الشريط الأيسر
+Collapse panel,طيّ اللوحة
+Collection Code,رمز المجموعة
+Collection Name,اسم المجموعة
+Collection code is required,رمز المجموعة مطلوب
+Collection code must be alphanumeric and can include underscores or dashes.,يجب أن يحتوي رمز المجموعة على أحرف وأرقام، ويمكن أن يتضمن شرطات سفلية أو واصلات.
+Collection created successfully!,تم إنشاء المجموعة بنجاح!
+Color,اللون
+Commerce,التجارة
+Compound,مركّبة
+Condition,الشرط
+Configure,إعداد
+Configure cost and conditions per zone. Zones without a rate don't offer this method.,اضبط التكلفة والشروط لكل منطقة. لا تتاح طريقة الشحن في أي منطقة لم يُحدَّد لها سعر.
+Configure rate,إعداد السعر
+Configure the available payment methods,اضبط طرق الدفع المتاحة
+Configure the settings for the ${name} widget.,اضبط إعدادات الأداة ${name}.
+Configure the tax classes that will be available to your customers at checkout.,اضبط فئات الضريبة المتاحة لعملائك عند الدفع.
+Configure your Cash On Delivery payment gateway settings,اضبط إعدادات بوابة الدفع عند الاستلام
+Configure your PayPal payment gateway settings,اضبط إعدادات بوابة دفع PayPal
+Configure your Stripe payment gateway settings,اضبط إعدادات بوابة دفع Stripe
+Configure your store information,اضبط معلومات متجرك
+"Conflicts with ${plan1}, ${plan2}",يتعارض مع ${plan1}، ${plan2}
+Conflicts with ${plan},يتعارض مع ${plan}
+Conflicts with ${plan} +${count},يتعارض مع ${plan} +${count}
+Conflicts with:,يتعارض مع:
+Content,المحتوى
+Continue a saved rollout plan,متابعة خطة طرح محفوظة
+Continue your draft,متابعة مسودتك
+Core Shipping,شحن Core
+Core isn't attached to any zone yet. Attach it under Settings → Shipping first.,لم يُربط Core بأي منطقة بعد. اربطه أولًا من الإعدادات ← الشحن.
+Cost,التكلفة
+Cost is required,التكلفة مطلوبة
+Could not start fresh,تعذّر بدء جلسة جديدة
+Countries,الدول
+"Country code (e.g., ""US""). Use ""*"" for all countries.","رمز الدولة (مثال: ""US""). استخدم ""*"" لجميع الدول."
+Coupon Code,رمز الكوبون
+"Coupon code can only contain letters, numbers, underscores, and hyphens",لا يمكن أن يحتوي رمز الكوبون إلا على أحرف وأرقام وشرطات سفلية وشرطات
+Coupon created successfully!,تم إنشاء الكوبون بنجاح!
+Coupons,الكوبونات
+Create A New Customer,إنشاء عميل جديد
+Create New Package,إنشاء عبوة جديدة
+Create New Tax Class,إنشاء فئة ضريبة جديدة
+Create New Zone,إنشاء منطقة جديدة
+Create a new category,إنشاء فئة جديدة
+Create a new collection,إنشاء مجموعة جديدة
+Create a new coupon,إنشاء كوبون جديد
+Create a new page,إنشاء صفحة جديدة
+Create a new product,إنشاء منتج جديد
+Create a new variant for this product.,أنشئ متغيّرًا جديدًا لهذا المنتج.
+Create a new widget,إنشاء أداة جديدة
+Create a variant group,إنشاء مجموعة متغيّرات
+Create method,إنشاء طريقة
+Create new tax class,إنشاء فئة ضريبة جديدة
+Create rollout plan,إنشاء خطة طرح
+Created At,تاريخ الإنشاء
+Current,الحالي
+Customer,العميل
+Customer Email,بريد العميل الإلكتروني
+Customer conditions,شروط العميل
+Customer emails,البريد الإلكتروني للعملاء
+Customer groups,مجموعات العملاء
+Customer's purchase,مشتريات العميل
+Customers,العملاء
+Customers (${count}),العملاء (${count})
+Customers in ${zone} will no longer see ${name}'s methods at checkout. You can re-attach it later.,لن تظهر طرق الشحن التي يقدّمها ${name} لعملاء ${zone} عند الدفع. يمكنك إعادة ربط هذا المزوّد بالمنطقة لاحقًا.
+Dashboard,لوحة المعلومات
+Date,التاريخ
+Decrease,تقليل
+Default carrier,شركة الشحن الافتراضية
+Default language,اللغة الافتراضية
+Default package,العبوة الافتراضية
+Default service code,رمز الخدمة الافتراضي
+"Delete ""${name}""?","حذف ""${name}""؟"
+Delete ${count} attributes,حذف ${count} من السمات
+Delete ${count} categories,حذف ${count} من الفئات
+Delete ${count} collections,حذف ${count} من المجموعات
+Delete ${count} pages,حذف ${count} من الصفحات
+Delete ${count} widgets,حذف ${count} من الأدوات
+Delete container widget?,حذف أداة الحاوية؟
+Delete image,حذف الصورة
+"Delete package ""${name}""?","حذف العبوة ""${name}""؟"
+Delete this,حذف هذا
+Delete this widget? This will be saved as a pending change you can publish or discard.,حذف هذه الأداة؟ سيُحفظ هذا كتغيير معلّق يمكنك نشره أو التخلّص منه.
+Delete widget?,حذف الأداة؟
+Delete zone,حذف المنطقة
+"Delete zone ""${name}""?","حذف المنطقة ""${name}""؟"
+Deleted ${name},تم حذف ${name}
+Deleting this,جارٍ حذف هذا
+Deleting this container will also hide,حذف هذه الحاوية سيُخفي أيضًا
+Description is required,الوصف مطلوب
+Desktop,سطح المكتب
+Detach,فصل
+Detach ${name}?,فصل ${name}؟
+Disable ${count} pages,تعطيل ${count} من الصفحات
+Disable ${count} widgets,تعطيل ${count} من الأدوات
+Disabled products will not be visible in the store and cannot be purchased.,لن تظهر المنتجات المعطّلة في المتجر ولا يمكن شراؤها.
+Discard changes on this page only,التخلّص من تغييرات هذه الصفحة فقط
+Discard everything,التخلّص من كل شيء
+Discard everything in this draft,التخلّص من كل ما في هذه المسودة
+Discard failed,تعذّر التخلّص من التغييرات
+Discard pending changes?,التخلّص من التغييرات المعلّقة؟
+Discard this page,التخلّص من تغييرات هذه الصفحة
+Discarding…,جارٍ التخلّص من التغييرات…
+Discount Type,نوع الخصم
+Discount amount,مبلغ الخصم
+Discount amount is required,مبلغ الخصم مطلوب
+Discount type is required,نوع الخصم مطلوب
+Display Name,اسم العرض
+Draft,مسودة
+Draft — not scheduled,مسودة — غير مجدولة
+Drag to resize,اسحب لتغيير الحجم
+"Each row places this widget on one page, in one area, with its own sort order. Lower numbers appear first.",كل صف يضع هذه الأداة في صفحة واحدة وفي منطقة واحدة، مع ترتيب خاص بها. الأرقام الأقل تظهر أولًا.
+Edit ${name},تعديل ${name}
+Edit Shipping Zone,تعديل منطقة الشحن
+Edit Tax Rate,تعديل معدل الضريبة
+Edit Variant,تعديل المتغيّر
+Edit Zone,تعديل المنطقة
+Edit against the live storefront. Publish immediately or save as a rollout plan.,عدّل النسخة المنشورة من المتجر. انشر التغييرات فورًا أو احفظها ضمن خطة طرح.
+Edit rollout schedule,تعديل جدول الطرح
+Editable routes,المسارات القابلة للتعديل
+Editing ${coupon},تعديل ${coupon}
+Editing ${fullName},تعديل ${fullName}
+Editing widget ${name},تعديل الأداة ${name}
+Edits to a shared widget update every route it appears on.,التعديلات على الأداة المشتركة تُحدّث كل مسار تظهر فيه.
+Empty package weight,وزن العبوة الفارغة
+Empty weight,الوزن الفارغ
+Enable ${count} pages,تفعيل ${count} من الصفحات
+Enable ${count} widgets,تفعيل ${count} من الأدوات
+Enable this page to make it visible on the frontend.,فعّل هذه الصفحة لتظهر في الواجهة الأمامية.
+Enable?,تفعيل؟
+End,النهاية
+End Date,تاريخ الانتهاء
+End date,تاريخ الانتهاء
+End time is invalid.,وقت الانتهاء غير صالح.
+End time must be after start time.,يجب أن يكون وقت الانتهاء بعد وقت البداية.
+Enter Category Name,أدخل اسم الفئة
+Enter Collection Name,أدخل اسم المجموعة
+Enter Meta Description,أدخل وصف Meta
+Enter Meta Title,أدخل عنوان الصفحة في محركات البحث
+Enter Meta description,أدخل وصف Meta
+Enter Meta title,أدخل عنوان الصفحة في محركات البحث
+Enter SKU,أدخل رمز SKU
+Enter URL Key,أدخل مفتاح الرابط
+Enter URL key,أدخل مفتاح الرابط
+Enter customer emails,أدخل البريد الإلكتروني للعملاء
+Enter description,أدخل الوصف
+Enter group name,أدخل اسم المجموعة
+Enter meta description,أدخل وصف Meta
+Enter meta title,أدخل عنوان الصفحة في محركات البحث
+Enter page name,أدخل اسم الصفحة
+Enter price,أدخل السعر
+Enter product name,أدخل اسم المنتج
+Enter purchased amount,أدخل مبلغ الشراء
+Enter quantity,أدخل الكمية
+Enter tax class name,أدخل اسم فئة الضريبة
+Enter the quantity,أدخل الكمية
+Enter weight,أدخل الوزن
+Environment,البيئة
+Error loading countries,حدث خطأ أثناء تحميل الدول
+Error loading methods,حدث خطأ أثناء تحميل الطرق
+Error loading packages,حدث خطأ أثناء تحميل العبوات
+Error loading providers,حدث خطأ أثناء تحميل المزوّدين
+Error loading zones,حدث خطأ أثناء تحميل المناطق
+EverShop · Back to page builder,EverShop · الرجوع إلى منشئ الصفحات
+Every page rolls back to the rollout’s saved state.,ستعود كل صفحة إلى حالتها المحفوظة في خطة الطرح.
+Every page rolls back to what the rollout had saved.,ستعود كل صفحة إلى حالتها المحفوظة في خطة الطرح.
+Existing rollout plan: ${plan},خطة الطرح الحالية: ${plan}
+Expand,توسيع
+Expand left rail,توسيع الشريط الأيسر
+"Extra languages shoppers can switch to, on top of the default. The default language is always available — you don't add it here.",لغات إضافية يمكن للمتسوقين التبديل إليها إلى جانب اللغة الافتراضية. اللغة الافتراضية متاحة دائمًا ولا تُضاف هنا.
+Failed to attach provider,فشل ربط المزوّد
+Failed to delete ${name},فشل حذف ${name}
+Failed to detach ${name},فشل فصل ${name}
+Failed to remove rate,تعذّر حذف السعر
+Failed to remove zone,تعذّر حذف المنطقة
+Failed to save change,فشل حفظ التغيير
+Failed to save rate,فشل حفظ السعر
+Failed to save zone,فشل حفظ المنطقة
+Failed to update rollout schedule,فشل تحديث جدول الطرح
+Fixed discount to entire order,خصم ثابت على الطلب بالكامل
+Fixed discount to specific products,خصم ثابت على منتجات محددة
+Flat rate,سعر ثابت
+"Flat rate in cart currency, tax-exclusive.",سعر ثابت بعملة سلة التسوق، غير شامل الضريبة.
+Free shipping?,شحن مجاني؟
+General Information,المعلومات العامة
+Give Feedback,أرسل ملاحظاتك
+Global,عام
+Globals,العناصر العامة
+Group,المجموعة
+Group Name,اسم المجموعة
+Group name is required,اسم المجموعة مطلوب
+Groups,المجموعات
+Half-open interval — a cart at exactly Max is excluded (the next tier's Min owns that point).,نطاق نصف مفتوح — إذا بلغت قيمة سلة التسوق أو وزنها الحد الأقصى تمامًا، فتُحتسب ضمن الشريحة التالية لأن هذه القيمة تمثّل حدّها الأدنى.
+Has conflicts,توجد تعارضات
+Heads up — ,تنبيه — 
+Height,الارتفاع
+Height is required (0 for envelopes),الارتفاع مطلوب (0 للمظاريف)
+Height must be 0 or greater,يجب أن يكون الارتفاع 0 أو أكبر
+Hide global areas,إخفاء المناطق العامة
+Higest tax rate based on cart items,أعلى معدل ضريبة استنادًا إلى محتويات سلة التسوق
+Highlight global areas on canvas,إبراز المناطق العامة على اللوحة
+Image,الصورة
+Include In Menu,إدراج في القائمة
+Include in Store Menu?,إدراج في قائمة المتجر؟
+Increase,زيادة
+Insert image,إدراج صورة
+Integer,عدد صحيح
+Invalid folder name,اسم المجلد غير صالح
+Invalid start,بداية غير صالحة
+Invalid window,نافذة زمنية غير صالحة
+Inventory,المخزون
+Is compound,هل هي مركّبة؟
+Its rates will be removed too. This cannot be undone.,ستُحذف أسعارها أيضًا. لا يمكن التراجع عن هذا الإجراء.
+Languages,اللغات
+Layers,الطبقات
+Layout,التخطيط
+Leave,مغادرة
+Leave a country's list empty to cover the whole country. Add provinces to restrict shipping to specific regions.,اترك قائمة الدولة فارغة لتغطية الدولة كاملة. أضف المحافظات لقصر الشحن على مناطق محددة.
+Leaving now may drop the most recent edits that haven’t reached the server yet.,قد تؤدي المغادرة الآن إلى فقدان أحدث التعديلات التي لم تصل إلى الخادم بعد.
+Length,الطول
+Length is required,الطول مطلوب
+Length must be greater than 0,يجب أن يكون الطول أكبر من 0
+Live,مباشر
+Loading...,جارٍ التحميل...
+Long text,نص طويل
+Lower values appear first.,تظهر القيم الأقل أولًا.
+Manage Stock,إدارة المخزون
+Manage general information about the collection.,أدِر المعلومات العامة للمجموعة.
+Manage product images and gallery. Drag and drop to reorder images.,أدِر صور المنتج ومعرض الصور. اسحب وأفلت لإعادة ترتيب الصور.
+"Manage shipping integrations and their methods (Core, USPS, FedEx, …)",أدِر تكاملات الشحن وطرقها (Core وUSPS وFedEx، …)
+Manage tax classes and tax rates for different regions.,أدِر فئات الضريبة ومعدلاتها للمناطق المختلفة.
+Manage the SEO settings of the category.,أدِر إعدادات SEO للفئة.
+Manage the SEO settings.,أدِر إعدادات SEO.
+Manage the attributes.,أدِر السمات.
+Manage the collections associated with this product.,أدِر المجموعات المرتبطة بهذا المنتج.
+Manage the general information of the category.,أدِر المعلومات العامة للفئة.
+Manage the general information of the product.,أدِر المعلومات العامة للمنتج.
+Manage the inventory settings of the product.,أدِر إعدادات مخزون المنتج.
+Manage the products assigned to this category.,أدِر المنتجات المخصّصة لهذه الفئة.
+Manage the products assigned to this collection.,أدِر المنتجات المخصّصة لهذه المجموعة.
+Manage the shipping settings of the product.,أدِر إعدادات شحن المنتج.
+Manage the status settings of the category.,أدِر إعدادات حالة الفئة.
+Manage the variant group of the product.,أدِر مجموعة متغيّرات المنتج.
+Marketing,التسويق
+Max ${unit},الحد الأقصى (${unit})
+Max is required,الحد الأقصى مطلوب
+Maximum,الحد الأقصى
+Maximum amount is ${value} ${currency},الحد الأقصى للمبلغ هو ${value} ${currency}
+Maximum quantity is required,الكمية القصوى مطلوبة
+Maximum quantity must be greater than or equal to 0,يجب أن تكون الكمية القصوى أكبر من أو تساوي 0
+Media,الوسائط
+Meta Description,وصف Meta
+Meta Title,عنوان الصفحة في محركات البحث
+Meta Title is required,عنوان الصفحة في محركات البحث مطلوب
+Meta description,وصف Meta
+Meta description is required,وصف Meta مطلوب
+Meta title,عنوان الصفحة في محركات البحث
+Meta title is required,عنوان الصفحة في محركات البحث مطلوب
+Method,الطريقة
+Method created,تم إنشاء الطريقة
+Method name,اسم الطريقة
+Method name is required,اسم الطريقة مطلوب
+Method updated,تم تحديث الطريقة
+Methods →,الطرق ←
+Min ${unit},الحد الأدنى (${unit})
+Min Price,أدنى سعر
+Min Weight,أدنى وزن
+Min is required,الحد الأدنى مطلوب
+Min price is required,أدنى سعر مطلوب
+Min weight is required,أدنى وزن مطلوب
+Minimum purchase amount,الحد الأدنى لمبلغ الشراء
+Minimum purchase qty,الحد الأدنى لكمية الشراء
+Minimum purchase quantity,الحد الأدنى لكمية الشراء
+Minimum purchased amount. This only applies to registered customers.,الحد الأدنى لمبلغ الشراء. ينطبق هذا على العملاء المسجلين فقط.
+Minimum quantity is required,الكمية الدنيا مطلوبة
+Missing name,الاسم مفقود
+Money,المبلغ
+Name is required.,الاسم مطلوب.
+Navigation,التنقل
+New Attribute,سمة جديدة
+New Category,فئة جديدة
+New Collection,مجموعة جديدة
+New Coupon,كوبون جديد
+New Page,صفحة جديدة
+New Variant,متغيّر جديد
+New coupon,كوبون جديد
+New rate,سعر جديد
+No collections,لا توجد مجموعات
+No editable routes.,لا توجد مسارات قابلة للتعديل.
+No file selected,لم يتم اختيار ملف
+No methods yet — add one to start offering Core shipping.,لا توجد طرق بعد — أضف طريقة لبدء تقديم شحن Core.
+No packages yet. Create one — shippable products require a package.,لا توجد عبوات بعد. أنشئ واحدة، فالمنتجات القابلة للشحن تتطلب عبوة.
+No product to display.,لا يوجد منتج لعرضه.
+"No providers attached. Click ""Attach Provider"" to add one.","لا يوجد مزوّدون مرتبطون. انقر على ""ربط مزوّد"" لإضافة واحد."
+"No rates yet — click ""Add Rate"" to offer this method in a zone.","لا توجد أسعار بعد — انقر على ""إضافة سعر"" لتقديم هذه الطريقة في منطقة."
+"No results for ""${keyword}""","لا توجد نتائج لـ ""${keyword}"""
+No routes have opted into page-builder editing yet.,لم تُفعَّل أي مسارات للتحرير في منشئ الصفحات بعد.
+No shipping required?,لا يتطلب شحنًا؟
+No subdivisions available — whole country is covered.,لا توجد تقسيمات متاحة — الدولة مغطاة بالكامل.
+No widgets available.,لا توجد أدوات متاحة.
+"No widgets match ""${query}"".","لا توجد أدوات تطابق ""${query}""."
+No widgets on this route yet.,لا توجد أدوات في هذا المسار بعد.
+No zones,لا توجد مناطق
+No zones found,لم يتم العثور على مناطق
+Not visible individually,غير مرئي بشكل فردي
+Nothing to publish,لا يوجد ما يُنشر
+Nothing to redo on this page,لا يوجد ما يمكن إعادته في هذه الصفحة
+Nothing to undo on this page,لا يوجد ما يمكن التراجع عنه في هذه الصفحة
+Number,رقم
+Option text is required,نص الخيار مطلوب
+Optional. Added to the shipping weight for quotes and labels.,اختياري. يُضاف إلى وزن الشحن لعروض الأسعار والملصقات.
+Order Number,رقم الطلب
+Order conditions,شروط الطلب
+Orders (${count}),الطلبات (${count})
+Other,أخرى
+Other pages keep their pending changes.,تحتفظ الصفحات الأخرى بتغييراتها المعلّقة.
+Overlaps with existing rollout: ${plans}.,يتداخل مع الطرح الحالي: ${plans}.
+Overlaps with existing rollouts: ${plans}.,يتداخل مع الطروحات الحالية: ${plans}.
+Package,العبوة
+Package created,تم إنشاء العبوة
+Package deleted,تم حذف العبوة
+Package saved,تم حفظ العبوة
+Packages,العبوات
+Page Name,اسم الصفحة
+Page Not Found,الصفحة غير موجودة
+Page builder,منشئ الصفحات
+Page builder canvas,لوحة منشئ الصفحات
+Page created successfully!,تم إنشاء الصفحة بنجاح!
+Page is required,الصفحة مطلوبة
+Page name is required,اسم الصفحة مطلوب
+Pages,الصفحات
+Parent category,الفئة الأم
+Payment Setting,إعداد الدفع
+Payment mode,وضع الدفع
+Payment setting saved,تم حفظ إعداد الدفع
+PayPal Payment,دفع PayPal
+Pending start time,وقت البدء المعلّق
+Percentage discount to entire order,خصم نسبي على الطلب بالكامل
+Percentage discount to specific products,خصم نسبي على منتجات محددة
+Phone,الهاتف
+Pick a start time to schedule this rollout.,اختر وقت بدء لجدولة هذا الطرح.
+Pick a widget below to insert as a child.,اختر أداة من الأسفل لإدراجها كعنصر فرعي.
+Pick up where you left off — ${count} pending changes,متابعة من حيث توقفت — التغييرات المعلّقة (${count})
+Pick up where you left off — 1 pending change,متابعة من حيث توقفت — تغيير معلّق واحد
+Pin drawer open,تثبيت الدرج مفتوحًا
+Pin — keep drawer open across canvas clicks,تثبيت — إبقاء الدرج مفتوحًا عند النقر على اللوحة
+Placed on: ${routes},موضوعة في: ${routes}
+Placements,المواضع
+Postal Code,الرمز البريدي
+"Postcode (e.g., ""90210""). Empty for all postcodes.","الرمز البريدي (مثال: ""90210""). اتركه فارغًا لجميع الرموز البريدية."
+Preselected for new products. Exactly one package is the default.,محددة مسبقًا للمنتجات الجديدة. عبوة واحدة فقط هي الافتراضية.
+Preview,معاينة
+Price-based tiers,شرائح حسب السعر
+Priority,الأولوية
+Priority is required,الأولوية مطلوبة
+Product Name,اسم المنتج
+Product Status,حالة المنتج
+Product created successfully,تم إنشاء المنتج بنجاح
+Product updated successfully,تم تحديث المنتج بنجاح
+Products (${count}),المنتجات (${count})
+Promotion,العرض الترويجي
+Proportional allocation based on cart items,توزيع نسبي استنادًا إلى محتويات سلة التسوق
+Provide the SEO details for the CMS page.,أدخل تفاصيل SEO للصفحة.
+Provide the basic information for the CMS page.,أدخل المعلومات الأساسية للصفحة.
+Provider,المزوّد
+Province Restrictions,قيود المحافظات
+"Province code (e.g., ""CA""). Use ""*"" for all provinces.","رمز المحافظة (مثال: ""CA""). استخدم ""*"" لجميع المحافظات."
+Provinces,المحافظات
+Provinces is required,المحافظات مطلوبة
+Provinces:,المحافظات:
+Publish failed,فشل النشر
+Publish now,انشر الآن
+Publish to the live storefront,النشر في النسخة المتاحة لزوار المتجر
+Publishable Key,المفتاح القابل للنشر
+Publishing…,جارٍ النشر…
+Qty is required,الكمية مطلوبة
+Quick links,روابط سريعة
+Rate,السعر
+Rate added,تمت إضافة السعر
+Rate is required,السعر مطلوب
+Rate removed,تم حذف السعر
+Rate status,حالة السعر
+Rate updated,تم تحديث السعر
+Redo (⇧⌘Z) — re-applies the last undone edit on this page,إعادة (⇧⌘Z) — يعيد تطبيق آخر تعديل تم التراجع عنه في هذه الصفحة
+Redo last undone change on this page,إعادة آخر تغيير تم التراجع عنه في هذه الصفحة
+Reference,المرجع
+Refund,استرداد
+Refund amount,مبلغ الاسترداد
+Remove Zone,حذف المنطقة
+Remove placement,حذف الموضع
+Remove rate,حذف السعر
+Remove this rate?,حذف هذا السعر؟
+Removed,تم الحذف
+Resize settings drawer,تغيير حجم درج الإعدادات
+"Results for ""${keyword}""","نتائج ""${keyword}"""
+Revert all pages to saved state,إرجاع جميع الصفحات إلى الحالة المحفوظة
+Revert everything,إرجاع كل شيء
+Revert this page,إرجاع هذه الصفحة
+Revert this page only,إرجاع هذه الصفحة فقط
+Revert to saved state?,الإرجاع إلى الحالة المحفوظة؟
+Reverting…,جارٍ الإرجاع…
+Rich text,نص منسّق
+Roll back the changes you have made since this rollout was last saved. The live storefront is unaffected — it already reflects the saved state.,تراجع عن التغييرات التي أجريتها منذ آخر حفظ لخطة الطرح هذه. لن تتأثر النسخة المنشورة من المتجر لأنها تعرض الحالة المحفوظة بالفعل.
+SEO,SEO
+SEO Information,معلومات SEO
+SKU is required,رمز SKU مطلوب
+Sale,تخفيض
+Sandbox,بيئة الاختبار
+Save Settings,حفظ الإعدادات
+Save as rollout plan,حفظ كخطة طرح
+Save as rollout plan and leave,حفظ كخطة طرح ثم المغادرة
+Save changes,حفظ التغييرات
+Save failed,فشل الحفظ
+Save method,حفظ الطريقة
+Save rate,حفظ السعر
+Saving…,جارٍ الحفظ…
+Schedule failed,فشلت الجدولة
+Scheduled,مجدول
+Search engine optimize,تحسين محركات البحث
+Search widgets,البحث عن أدوات
+Secret Key,المفتاح السري
+Select Category,اختر الفئة
+Select Parent Category,اختر الفئة الأم
+Select Products by SKU,اختر المنتجات حسب رمز SKU
+Select a provider first,اختر مزوّدًا أولًا
+Select a provider…,اختر مزوّدًا…
+Select an option,اختر خيارًا
+Select category,اختر الفئة
+Select countries,اختر الدول
+Select operator,اختر معامل المقارنة
+Select options,اختر الخيارات
+Select page,اختر الصفحة
+Select products to add to this collection.,اختر المنتجات لإضافتها إلى هذه المجموعة.
+Select the list of attribute,اختر السمات
+Select this option if the product is a digital product or service that does not require shipping.,اختر هذا الخيار إذا كان المنتج رقميًا أو خدمة لا تتطلب شحنًا.
+Set a start time to schedule.,حدد وقت بدء للجدولة.
+Set the status and visibility of the product.,حدد حالة المنتج وظهوره.
+Share,مشاركة
+Shipping Cost,تكلفة الشحن
+Shipping Providers,مزوّدو الشحن
+Shipping address,عنوان الشحن
+Shipping cost is required,تكلفة الشحن مطلوبة
+Shipping provider setting saved,تم حفظ إعداد مزوّد الشحن
+Shipping tax class,فئة ضريبة الشحن
+Short text,نص قصير
+Show global areas,إظهار المناطق العامة
+Show on routes,إظهار في المسارات
+Show products?,إظهار المنتجات؟
+Show this widget on every page,إظهار هذه الأداة في كل صفحة
+Size (L × W × H),الأبعاد (الطول × العرض × الارتفاع)
+Sort,الترتيب
+Sort order is required,ترتيب الفرز مطلوب
+Sort order must be a positive number,يجب أن يكون ترتيب الفرز رقمًا موجبًا
+Start,البداية
+Start a page-builder session,ابدأ جلسة منشئ الصفحات
+Start date,تاريخ البداية
+Start new changeset,بدء مجموعة تغييرات جديدة
+Start time is invalid.,وقت البداية غير صالح.
+State Date,تاريخ البدء
+Status is required,الحالة مطلوبة
+Stay,البقاء
+Stay on this page,البقاء في هذه الصفحة
+Stock Availability,توفر المخزون
+Stop highlighting global areas,إيقاف إبراز المناطق العامة
+Store Address,عنوان المتجر
+Store Description,وصف المتجر
+Store Email,بريد المتجر الإلكتروني
+Store Name,اسم المتجر
+Store Phone Number,رقم هاتف المتجر
+Store Setting,إعداد المتجر
+Store Settings,إعدادات المتجر
+Store address,عنوان المتجر
+Storefront,المتجر
+Stripe Payment,دفع Stripe
+Tablet,الجهاز اللوحي
+Take our survey,شارك في استبياننا
+Target Products,المنتجات المستهدفة
+Tax Class,فئة الضريبة
+Tax calculation configuration,إعداد حساب الضريبة
+Tax class name,اسم فئة الضريبة
+Tax class name is required,اسم فئة الضريبة مطلوب
+Tax classes,فئات الضريبة
+Tax rate has been saved successfully!,تم حفظ معدل الضريبة بنجاح!
+Tax setting has been saved successfully!,تم حفظ إعداد الضريبة بنجاح!
+The box or envelope this product ships in. Applies to all variants of this product.,الصندوق أو المظروف الذي يُشحن فيه هذا المنتج. ينطبق على جميع متغيّرات هذا المنتج.
+The boxes and envelopes you ship with. Every shippable product references one — its dimensions and empty weight drive shipping quotes and labels.,الصناديق والمظاريف التي تستخدمها للشحن. يرتبط كل منتج قابل للشحن بإحدى هذه العبوات، وتُستخدم أبعادها ووزنها فارغةً لتحديد عروض أسعار الشحن وإعداد ملصقاته.
+The conditions related to the customer for the coupon to be applied.,الشروط المتعلقة بالعميل لتطبيق الكوبون.
+The conditions related to the order for the coupon to be applied.,الشروط المتعلقة بالطلب لتطبيق الكوبون.
+The default package cannot be deleted,لا يمكن حذف العبوة الافتراضية
+The draft holds ${count} saved changes you can publish later.,تحتوي المسودة على تغييرات محفوظة يمكنك نشرها لاحقًا. عددها ${count}.
+The draft holds 1 saved change you can publish later.,تحتوي المسودة على تغيير محفوظ واحد يمكنك نشره لاحقًا.
+The draft is deleted.,تم حذف المسودة.
+The draft itself is deleted.,تم حذف المسودة نفسها.
+The general information about the coupon.,المعلومات العامة عن الكوبون.
+"The language of the admin panel, independent of the storefront.",لغة لوحة التحكم، ويمكن ضبطها بشكل مستقل عن لغة المتجر.
+The method will no longer apply to this zone.,لن تنطبق هذه الطريقة على هذه المنطقة بعد الآن.
+The minimum quantity of items required in the order to qualify for this coupon.,الحد الأدنى لعدد المنتجات التي يجب أن يتضمنها الطلب لاستخدام هذا الكوبون.
+The minimum total amount required for the order to qualify for this coupon.,الحد الأدنى لإجمالي مبلغ الطلب اللازم لاستخدام هذا الكوبون.
+The rollout plan,خطة الطرح
+The storefront's primary language. Pages in this language have no URL prefix.,اللغة الأساسية للمتجر. الصفحات بهذه اللغة لا تحتوي على بادئة في الرابط.
+The type of discount applied by the coupon.,نوع الخصم الذي يطبقه الكوبون.
+The zone this rate applies to.,المنطقة التي ينطبق عليها هذا السعر.
+"There is no ""Select"" attribute available.","لا توجد سمة ""Select"" متاحة."
+There is no attribute to display,لا توجد سمة لعرضها
+There is no category to display,لا توجد فئة لعرضها
+There is no collections to display,لا توجد مجموعات لعرضها
+There is no coupon to display,لا يوجد كوبون لعرضه
+There is no customer to display,لا يوجد عميل لعرضه
+There is no order to display,لا يوجد طلب لعرضه
+There is no page to display,لا توجد صفحة لعرضها
+There is no widget to display,لا توجد أداة لعرضها
+There was an error fetching attribute groups.,حدث خطأ أثناء جلب مجموعات السمات.
+There was an error fetching categories.,حدث خطأ أثناء جلب الفئات.
+There was an error fetching collections.,حدث خطأ أثناء جلب المجموعات.
+There was an error fetching file browser APIs.,حدث خطأ أثناء جلب واجهات برمجة مستعرض الملفات.
+There was an error fetching products.,حدث خطأ أثناء جلب المنتجات.
+This cannot be undone. Packages still assigned to products can't be removed.,لا يمكن التراجع عن هذا الإجراء. لا يمكن حذف العبوات التي لا تزال مرتبطة بمنتجات.
+This changeset has no operations yet.,مجموعة التغييرات هذه لا تحتوي على عمليات بعد.
+This field is required,هذا الحقل مطلوب
+This is the URL path for the CMS page.,هذا هو مسار URL للصفحة.
+This is the address used to calculate tax rates.,هذا هو العنوان المستخدم لحساب معدلات الضريبة.
+This is the meta title for the CMS page.,هذا هو عنوان الصفحة في محركات البحث.
+This is the name of the CMS page that will be displayed in the admin panel.,هذا هو اسم الصفحة الذي سيظهر في لوحة التحكم.
+This is the tax class applied to shipping costs.,هذه هي فئة الضريبة المطبقة على تكاليف الشحن.
+This product has some variants like color or size?,هل لهذا المنتج متغيّرات مثل اللون أو المقاس؟
+This provider has no per-zone configuration. Methods and per-zone rates are managed in the provider's own admin area.,لا تتوفر لهذا المزوّد هنا إعدادات خاصة بالمناطق. تُدار طرق الشحن وأسعارها لكل منطقة في لوحة تحكم المزوّد نفسه.
+This removes the zone along with its provider attachments and rates. This cannot be undone.,سيؤدي هذا إلى حذف المنطقة وأسعارها وإلغاء ربط المزوّدين بها. لا يمكن التراجع عن هذا الإجراء.
+This route has unpublished changes in your draft,يحتوي هذا المسار على تغييرات غير منشورة في مسودتك
+This will be saved as a pending change you can publish or discard.,سيُحفظ هذا كتغيير معلّق يمكنك نشره أو التخلّص منه.
+Tiered,متدرّج
+Type is required,النوع مطلوب
+URL Key,مفتاح الرابط
+URL Key is required,مفتاح الرابط مطلوب
+"URL Key must be lowercase and can only contain letters, numbers, and hyphens",يجب أن يكون مفتاح الرابط بأحرف صغيرة ولا يحتوي إلا على أحرف وأرقام وشرطات
+URL key,مفتاح الرابط
+URL key is required,مفتاح الرابط مطلوب
+URL key must be lowercase and can only contain alphanumeric characters and hyphens,لا يجوز أن يحتوي مفتاح الرابط إلا على حروف صغيرة وأرقام وشرطات.
+Unassign,إلغاء الربط
+Undo (⌘Z) — undoes your last edit on this page,تراجع (⌘Z) — يتراجع عن آخر تعديل في هذه الصفحة
+Undo / Redo,تراجع / إعادة
+Undo last change on this page,التراجع عن آخر تغيير في هذه الصفحة
+Unknown,غير معروف
+Unlink,إلغاء الربط
+Unpin drawer,إلغاء تثبيت الدرج
+Unpin — drawer will close when you click empty canvas,إلغاء التثبيت — سيُغلق الدرج عند النقر على مساحة فارغة في اللوحة
+Unpublished changes,تغييرات غير منشورة
+Unsaved changes,تغييرات غير محفوظة
+Update the name and active window for this rollout plan. Content edits are managed separately in the editor.,حدّث اسم خطة الطرح هذه وفترة سريانها. تُدار تعديلات المحتوى بشكل منفصل في المحرر.
+Update the variant details and attributes here.,حدّث تفاصيل المتغيّر وسماته هنا.
+Updated,تم التحديث
+Upload an image for the category.,ارفع صورة للفئة.
+Used Times,عدد مرات الاستخدام
+Value is required,القيمة مطلوبة
+Variant Group,مجموعة المتغيّرات
+Variant created successfully,تم إنشاء المتغيّر بنجاح
+Variant updated successfully,تم تحديث المتغيّر بنجاح
+Version ${version},الإصدار ${version}
+Visibility,الظهور
+Visibility determines where the product appears in the store. It does not affect the saleability of the product.,يحدد الظهور مكان ظهور المنتج في المتجر. ولا يؤثر على قابلية بيع المنتج.
+Visitors will see the new layout on their next page load.,سيرى الزوار التخطيط الجديد عند تحميل صفحة في المرة التالية.
+Webhook Secret Key,المفتاح السري لـ Webhook
+Weight,الوزن
+Weight must be 0 or greater,يجب أن يكون الوزن 0 أو أكبر
+Weight must be a positive number,يجب أن يكون الوزن رقمًا موجبًا
+Weight-based tiers,شرائح حسب الوزن
+Widget Settings,إعدادات الأداة
+Widget created successfully!,تم إنشاء الأداة بنجاح!
+Widgets,الأدوات
+Width,العرض
+Width is required,العرض مطلوب
+Width must be greater than 0,يجب أن يكون العرض أكبر من 0
+Will roll out automatically: ${range},سيُطرح تلقائيًا: ${range}
+Working…,جارٍ العمل…
+Worldwide,عالمي
+X,X
+Y,Y
+You have ${count} changes in this draft that haven’t been published yet.,لديك تغييرات في هذه المسودة لم تُنشر بعد. عددها ${count}.
+You have ${count} changes still saving.,لديك ${count} من التغييرات ما زالت قيد الحفظ.
+You have 1 change in this draft that hasn’t been published yet.,لديك تغيير واحد في هذه المسودة لم يُنشر بعد.
+You have 1 change still saving.,لديك تغيير واحد ما زال قيد الحفظ.
+Your draft is safe on the server — you can come back and publish it any time.,مسودتك محفوظة بأمان على الخادم، يمكنك العودة إليها ونشرها في أي وقت.
+Your edits on other pages stay in the draft.,ستبقى تعديلاتك على الصفحات الأخرى في المسودة.
+Your webhook url should be: https://yourdomain.com/api/stripe/webhook,يجب أن يكون عنوان URL الخاص بالـ Webhook: https://yourdomain.com/api/stripe/webhook
+Zone,المنطقة
+Zone Name,اسم المنطقة
+Zone Rates,أسعار المنطقة
+Zone created,تم إنشاء المنطقة
+Zone is required,المنطقة مطلوبة
+Zone name is required,اسم المنطقة مطلوب
+Zone removed,تم حذف المنطقة
+Zone updated,تم تحديث المنطقة
+Zones served,المناطق المشمولة
+and ${count} more,و${count} أخرى
+container will also hide,الحاوية ستختفي أيضًا
+current page,الصفحة الحالية
+e.g. Small Box,مثال: صندوق صغير
+e.g. Summer Sale 2026,مثال: تخفيضات الصيف 2026
+e.g. content,مثال: المحتوى
+"e.g., 10.00",مثال: 10.00
+"e.g., EU, US-West",مثال: EU، US-West
+"e.g., Express",مثال: سريع
+"e.g., FEDEX_GROUND, usps_priority",مثال: FEDEX_GROUND، usps_priority
+every page,كل صفحة
+indefinite,غير محدد
+open,مفتوح
+"publishing is immediate and can’t be undone from this screen. To stage instead, cancel and choose “Schedule a rollout”.",النشر فوري ولا يمكن التراجع عنه من هذه الشاشة. لجدولة نشر التغييرات لاحقًا، ألغِ الإجراء واختر «جدولة طرح».
+quantity of products are matched bellow conditions(All),عدد المنتجات المطابقة للشروط أدناه (الكل)
+subtotal,المجموع الفرعي
+to a storefront route's,إلى مسار في المتجر
+to make it appear here.,لتظهر هنا.
+weight,الوزن
+widget? This will be saved as a pending change you can publish or discard.,الأداة؟ سيُحفظ هذا كتغيير معلّق يمكنك نشره أو حذفه.
+will be removed and the live storefront will stop applying its edits. The underlying changeset and its pending content edits are preserved.,ستُحذف وسيتوقف تطبيق تعديلاتها في النسخة المنشورة من المتجر. ستبقى مجموعة التغييرات الأساسية وتعديلات المحتوى المعلّقة محفوظة.
+— None —,— لا شيء —
+Cash On Delivery,الدفع عند الاستلام
+Please select a valid payment method,يرجى اختيار طريقة دفع صالحة
+Show ${label} width,إظهار عرض ${label}
+Column ${index},العمود ${index}
+Switch page,تبديل الصفحة
+Search pages…,البحث في الصفحات…
+Search pages,البحث في الصفحات
+Save your pending edits — the live storefront will catch up,احفظ تعديلاتك المعلّقة لتظهر في النسخة المنشورة من المتجر
+No changes to save — the rollout matches the editor,لا توجد تغييرات للحفظ — الطرح مطابق للمحرر
+More rollout actions,إجراءات طرح إضافية
+Revert to saved state…,الرجوع إلى الحالة المحفوظة…
+Roll back the editor to what the rollout currently shows on the storefront,استعادة المحرر إلى ما يعرضه الطرح حاليًا في المتجر
+Nothing to revert — the editor matches the saved state,لا يوجد ما يمكن الرجوع إليه — المحرر مطابق للحالة المحفوظة
+Cancel rollout plan…,إلغاء خطة الطرح…
+Remove the schedule — the changeset is preserved,إزالة الجدول — ستُحفظ مجموعة التغييرات
+Publish,نشر
+More publish options,خيارات نشر إضافية
+Apply all edits to the live storefront immediately,تطبيق كل التعديلات فورًا على النسخة المنشورة من المتجر
+Save as rollout plan…,الحفظ كخطة طرح…
+Schedule these edits to roll out at a future time,جدولة هذه التعديلات لتُطرح في وقت لاحق
+Discard pending changes…,حذف التغييرات المعلّقة…
+Choose between discarding the whole draft or just this page,اختر بين حذف المسودة كاملة وحذف تغييرات هذه الصفحة فقط
+Switch session,تبديل الجلسة
+New changeset,مجموعة تغييرات جديدة
+Rollout: ${name},الطرح: ${name}
+Click or drag to add,انقر أو اسحب للإضافة
+Background color,لون الخلفية
+Text color,لون النص
+Dwell time,مدة العرض
+Time each announcement stays visible (in addition to the 400ms slide transition).,المدة التي يظل فيها كل إعلان ظاهرًا (بالإضافة إلى انتقال الشريحة البالغ 400 ميلي ثانية).
+Announcements,الإعلانات
+Add announcement,إضافة إعلان
+Untitled,بدون عنوان
+Free shipping on orders over $50,شحن مجاني للطلبات التي تزيد عن 50$
+Optional. Makes the entire row a clickable link.,اختياري. يجعل الصف كاملًا رابطًا قابلًا للنقر.
+Link label,تسمية الرابط
+Optional. Displayed after the content; defaults to the content itself.,اختياري. يُعرض بعد المحتوى، وافتراضيًا يكون المحتوى نفسه.
+Shop now,تسوّق الآن
+Dark,داكن
+Light,فاتح
+Gradient,متدرج
+Left,يسار
+Center,وسط
+Right,يمين
+Selected image,الصورة المحددة
+No image selected,لم يتم اختيار صورة
+Replace,استبدال
+Clear,مسح
+Reflects the alignment below.,يعكس المحاذاة أدناه.
+Banner Image,صورة البانر
+Mobile image,صورة الجوال
+Optional. Swapped in below the 768px breakpoint. Falls back to the image above when empty — typical use is a portrait crop of the same scene.,صورة اختيارية تُعرض بدل الصورة الأساسية عندما يقل عرض الشاشة عن 768 بكسل. إذا لم تُحدَّد، تُعرض الصورة أعلاه. يُستخدم هذا الخيار عادةً لعرض نسخة عمودية مقتصّة من المشهد نفسه.
+Alignment,المحاذاة
+Overlay copy,نص التراكب
+Eyebrow,العنوان الفرعي العلوي
+"Small all-caps label above the heading. E.g. ""LIMITED EDITION"".",تسمية صغيرة بالأحرف الكبيرة فوق العنوان. مثال: «إصدار محدود».
+LIMITED EDITION,إصدار محدود
+Heading,العنوان
+The Summer Edit,مختارات الصيف
+Sub-text,النص الفرعي
+One short supporting sentence.,جملة داعمة قصيرة واحدة.
+Overlay placement,موضع التراكب
+Content position,موضع المحتوى
+Where the overlay text sits on the image.,مكان نص التراكب فوق الصورة.
+Tint,التظليل
+A scrim behind the overlay text for legibility. Dark / gradient flip the text to white automatically.,طبقة تظليل خلف نص التراكب لتحسين الوضوح. يتحول النص إلى الأبيض تلقائيًا مع الخلفية الداكنة أو المتدرجة.
+Tint opacity,شفافية التظليل
+Call to actions,دعوات لاتخاذ إجراء
+Remove primary CTA,حذف زر الإجراء الأساسي
++ Add a primary CTA,+ إضافة زر إجراء أساسي
+Secondary,ثانوي
+Remove secondary CTA,حذف زر الإجراء الثانوي
+Learn more,اعرف المزيد
++ Add a secondary CTA,+ إضافة زر إجراء ثانوي
+Details,التفاصيل
+Alt text,النص البديل
+Describes the banner for screen readers and SEO.,يصف البانر لقارئات الشاشة ولمحركات البحث.
+"e.g. ""Summer sale promotional banner""",مثال: «بانر ترويجي لتخفيضات الصيف»
+Banner link,رابط البانر
+Optional. Clicking the banner navigates here.,اختياري. النقر على البانر ينقل إلى هنا.
+Display name,اسم العرض
+Shop,المتجر
+Target,الهدف
+"Page, category, product, or a custom URL.",صفحة أو فئة أو منتج أو رابط مخصص.
+Nofollow,عدم المتابعة (Nofollow)
+SEO: don't pass ranking credit to this link (rel=nofollow).,تحسين محركات البحث: عدم منح هذا الرابط تأثيرًا في الترتيب (rel=nofollow).
+No referrer,بدون مرجع الإحالة
+Privacy: drop the referring URL (rel=noreferrer). New-tab links always include this.,الخصوصية: إخفاء عنوان الصفحة المُحيلة (rel=noreferrer). الروابط التي تُفتح في تبويب جديد تتضمن هذا دائمًا.
+Menu items,عناصر القائمة
+Add menu item,إضافة عنصر للقائمة
+Sub-items,العناصر الفرعية
+Optional dropdown links (1 level).,روابط اختيارية منسدلة (مستوى واحد).
+Add sub-item,إضافة عنصر فرعي
+Options,الخيارات
+Use as main menu,استخدام كقائمة رئيسية
+"Primary navigation — on mobile it collapses into a hamburger menu. Turn off for a simple link list (e.g. a footer), which stays inline on mobile.",تُستخدم القائمة للتنقل الرئيسي، وتُفتح على الجوال من أيقونة القائمة. عطّل هذا الخيار لعرض قائمة روابط بسيطة تبقى ظاهرة على الجوال، مثل روابط التذييل.
+Custom CSS classes,فئات CSS مخصصة
+Applied to the rendered menu element.,تُطبّق على عنصر القائمة المعروض.
+e.g. main-nav font-semibold,مثال: main-nav font-semibold
+S,S
+M,M
+L,L
+Tiles,البلاطات
+Add tile,إضافة بلاطة
+Hero · ,البلاطة الرئيسية ·
+Used when no image is set.,يُستخدم عند عدم تحديد صورة.
+Small label above the heading.,تسمية صغيرة فوق العنوان.
+THE SUMMER EDIT,مختارات الصيف
+New Arrivals,وصل حديثًا
+Body,المحتوى
+Big card — the headline of the grid.,البطاقة الكبيرة — العنوان الرئيسي للشبكة.
+Link URL,عنوان URL للرابط
+Gap,الفجوة
+Minimum block height,الحد الأدنى لارتفاع الكتلة
+Image left,الصورة على اليسار
+Image right,الصورة على اليمين
+Centered,في الوسط
+Pull quote,اقتباس بارز
+Variant,النمط
+Image column size,حجم عمود الصورة
+Describe the image,صف الصورة
+Copy,النص
+"Small all-caps label. E.g. ""OUR STORY"".",تسمية صغيرة بالأحرف الكبيرة. مثال: «قصتنا».
+Our story,قصتنا
+"Made by hand, in small batches",مصنوع يدويًا، بكميات صغيرة
+"Required for the pull-quote variant. Displayed large, styled as a blockquote.",مطلوب لنمط الاقتباس البارز. يُعرض بحجم كبير بتنسيق الاقتباس.
+"A short, quotable line.",جملة قصيرة قابلة للاقتباس.
+Three or four sentences of brand narrative.,ثلاث أو أربع جمل تروي قصة العلامة التجارية.
+Second body paragraph (optional),الفقرة الثانية (اختياري)
+A second short paragraph if the story needs it.,فقرة قصيرة ثانية إذا احتاجت القصة ذلك.
+Read more link,رابط اقرأ المزيد
+Read more,اقرأ المزيد
+URL,URL
+Remove read-more link,حذف رابط «اقرأ المزيد»
++ Add a read-more link,+ إضافة رابط اقرأ المزيد
+Square,مربع
+Landscape,أفقي
+Portrait,عمودي
+Overlay,تراكب
+Below,أسفل
+New category,فئة جديدة
+Section heading,عنوان القسم
+Optional. Shown above the grid.,اختياري. يُعرض فوق الشبكة.
+Shop by category,تسوّق حسب الفئة
+Women,النساء
+Columns,الأعمدة
+Auto,تلقائي
+Asymmetric makes the first tile span 2 columns.,النمط غير المتماثل يجعل البلاطة الأولى تمتد عبر عمودين.
+Uniform,متساوٍ
+Asymmetric,غير متماثل
+Image aspect,نسبة أبعاد الصورة
+Label position,موضع التسمية
+Blush,وردي فاتح
+XL,XL
+Position ${c},الموضع ${c}
+Column layout,تخطيط الأعمدة
+Drag widgets into each column. Children re-flow when you change the ratio.,اسحب الأدوات إلى كل عمود. تُعاد محاذاة العناصر الفرعية عند تغيير النسبة.
+Space between columns.,المسافة بين الأعمدة.
+Where content sits within each column. Applied uniformly to every column.,موضع المحتوى داخل كل عمود. يُطبّق بشكل موحّد على كل الأعمدة.
+Row appearance,مظهر الصف
+Background,الخلفية
+Custom color,لون مخصص
+"Any CSS color (e.g. ""#0a0a0a"" or ""rgb(10,10,10)""). Leave empty to use the swatch above.","أي لون CSS (مثل «#0a0a0a» أو «rgb(10,10,10)»). اتركه فارغًا لاستخدام اللون المحدد أعلاه."
+Padding,الحشو الداخلي
+Outer spacing around the row. Scales down on mobile.,المسافة الخارجية حول الصف. تتقلص على الجوال.
+Solid,متصل
+Dashed,متقطع
+Already expired,منتهي الصلاحية بالفعل
+Expires in ${days}d ${hours}h,ينتهي خلال ${days} يوم و${hours} ساعة
+Expires in ${hours}h ${minutes}m,ينتهي خلال ${hours} ساعة و${minutes} دقيقة
+Offer,العرض
+"Urgency line. Optional. E.g. ""Limited · Ends Sunday"".",نص اختياري يحثّ على اغتنام العرض قبل انتهائه. مثال: «عرض محدود · ينتهي يوم الأحد».
+Limited · Ends Sunday,محدود · ينتهي يوم الأحد
+Headline,العنوان الرئيسي
+Take 20% off your order,احصل على خصم 20% على طلبك
+Optional. One short instructional line.,اختياري. سطر توجيهي قصير واحد.
+Use code at checkout,استخدم الرمز عند الدفع
+Promo code,رمز الترويج
+Displayed in uppercase to shoppers.,يُعرض للمتسوقين بالأحرف الكبيرة.
+Expires,تاريخ الانتهاء
+Optional. The block auto-hides after this time for live visitors.,اختياري. تُخفى الكتلة تلقائيًا عن زوّار المتجر بعد هذا الوقت.
+Call to action,دعوة لاتخاذ إجراء
+Button label,نص الزر
+Shop now →,تسوّق الآن ←
+Button link,رابط الزر
+Appearance,المظهر
+Border,الحدود
+Narrow,ضيق
+Normal,عادي
+Wide,عريض
+Shown above all content. Optional.,يظهر فوق كل المحتوى. اختياري.
+e.g. Frequently asked,مثال: الأسئلة الشائعة
+Prose,نص حر
+FAQ group · ${count} items,مجموعة أسئلة · عدد العناصر: ${count}
+Group heading,عنوان المجموعة
+Optional sub-heading.,عنوان فرعي اختياري.
+e.g. Shipping,مثال: الشحن
+Add question,إضافة سؤال
+Question,السؤال
+e.g. How long does shipping take?,مثال: كم تستغرق مدة الشحن؟
+Answer,الإجابة
+"Supports **bold**, _italic_, and line breaks.",يدعم **bold**، و_italic_، وفواصل الأسطر.
+e.g. Orders ship within 24 hours…,مثال: يُشحن الطلب خلال 24 ساعة…
+Add prose,إضافة نص حر
+Add FAQ group,إضافة مجموعة أسئلة
+Max width,أقصى عرض
+Content column width.,عرض عمود المحتوى.
+Allow multiple open,السماح بفتح عدة عناصر
+"When off, opening one FAQ item closes the others in the same group.",عند الإيقاف، فتح سؤال واحد يغلق الأسئلة الأخرى في المجموعة نفسها.
+New link,رابط جديد
+New column,عمود جديد
+Add column,إضافة عمود
+${title} · ${count} links,${title} · عدد الروابط: ${count}
+Column title,عنوان العمود
+Links,الروابط
+"Min 1, max 12.",الحد الأدنى 1، والحد الأقصى 12.
+Add link,إضافة رابط
+New arrivals,وصل حديثًا
+Boxed,داخل إطار
+Wide (full bleed),عريض (بعرض الشاشة كاملة)
+Boxed stays inside the page's container (theme decides the max-width). Wide breaks out edge-to-edge.,يبقى «داخل إطار» ضمن حاوية الصفحة (يحدد القالب أقصى عرض). «عريض» يمتد من حافة إلى حافة.
+Scales down on mobile.,يتقلص على الجوال.
+Optional. Painted behind content. Combine with a tint below for legibility.,اختياري. يُرسم خلف المحتوى. ادمجه مع تظليل أدناه لتحسين الوضوح.
+XS,XS
+Spacing,المسافة
+Size,الحجم
+Mobile scales down ~⅔ automatically.,يتقلص الحجم تلقائيًا على الجوال إلى نحو ثلثي حجمه الأصلي.
+Divider line,خط الفاصل
+Show divider line,إظهار خط الفاصل
+A horizontal rule centred in the spacing band.,خط أفقي في منتصف نطاق المسافة.
+Line color,لون الخط
+Default uses the theme's divider color.,الافتراضي يستخدم لون الفاصل في القالب.
+Sides,الجوانب
+Bottom,أسفل
+Dots,النقاط
+Bars,الأشرطة
+Mobile image (optional),صورة الجوال (اختياري)
+Used at ≤ 767 px. Falls back to the main image.,تُستخدم عند عرض 767 بكسل أو أقل. وتعود إلى الصورة الرئيسية عند عدم تحديدها.
+e.g. New collection,مثال: مجموعة جديدة
+e.g. Summer Sale,مثال: تخفيضات الصيف
+Sub text,النص الفرعي
+Check out our latest products with special discounts.,تصفح أحدث منتجاتنا بخصومات خاصة.
+Primary button,الزر الأساسي
+Secondary button,الزر الثانوي
++ Add secondary button,+ إضافة زر ثانوي
+Overrides,التجاوزات
+Leaves slide-specific anchor; falls back to the slideshow's default.,يُستخدم موضع المحتوى المحدد للشريحة، أو الموضع الافتراضي لعرض الشرائح إذا لم يُحدَّد موضع خاص بها.
+Overlay tint,تظليل التراكب
+Overlay opacity,شفافية التراكب
+Make whole slide clickable,جعل الشريحة كاملة قابلة للنقر
+Behavior,السلوك
+Transition,الانتقال
+Slide,انزلاق
+Fade,تلاشي
+Transition speed,سرعة الانتقال
+Autoplay,التشغيل التلقائي
+Autoplay delay,تأخير التشغيل التلقائي
+${seconds} s between slides,الفاصل بين الشرائح (بالثواني): ${seconds}
+Pause on hover,إيقاف مؤقت عند مرور المؤشر فوق العرض
+Pause for 20 s after user nav,إيقاف مؤقت لمدة 20 ثانية بعد تنقّل المستخدم
+Arrows,الأسهم
+Aspect ratio,نسبة العرض إلى الارتفاع
+`Auto` matches the natural image height (jumps between slides).,`Auto` يطابق ارتفاع الصورة الأصلي (يتغير بين الشرائح).
+Default content position,موضع المحتوى الافتراضي
+Per-slide overrides win.,تجاوزات كل شريحة لها الأولوية.
+Default overlay tint,تظليل التراكب الافتراضي
+Default overlay opacity,شفافية التراكب الافتراضية
+Slides (${count}),الشرائح (${count})
+No slides yet.,لا توجد شرائح بعد.
+Add your first slide,أضف أول شريحة
+Slide ${number},الشريحة ${number}
+Image only,صورة فقط
+Empty,فارغ
+Show slide,إظهار الشريحة
+Hide slide,إخفاء الشريحة
+Move slide up,نقل الشريحة لأعلى
+Move slide down,نقل الشريحة لأسفل
+Delete slide,حذف الشريحة
+Top,أعلى
+Cover,ملء
+Contain,احتواء
+Required for accessibility.,مطلوب لإمكانية الوصول.
+Image fit,ملاءمة الصورة
+"Small all-caps label. E.g. ""LIMITED EDITION"".",تسمية صغيرة بالأحرف الكبيرة. مثال: «إصدار محدود».
+Limited edition,إصدار محدود
+One strong line,سطر قوي واحد
+Two lines of supporting copy.,سطران من النص الداعم.
+Image position,موضع الصورة
+Vertical alignment,المحاذاة العمودية
+Aligns the copy panel content.,يحاذي محتوى لوحة النص.
+Remove call to action,حذف الدعوة لاتخاذ إجراء
+Add a call to action,إضافة دعوة لاتخاذ إجراء
+Custom CSS classes for the text block,فئات CSS مخصصة لكتلة النص
+Add group,إضافة مجموعة
+${label} · ${count} subs,${label} · عدد الفئات الفرعية: ${count}
+Parent label,تسمية الفئة الأم
+Parent link,رابط الفئة الأم
+Image alt text,النص البديل للصورة
+Sub-categories,الفئات الفرعية
+"Min 1, max 8.",الحد الأدنى 1، والحد الأقصى 8.
+Add sub-category,إضافة فئة فرعية
+Dresses,فساتين
+Columns (desktop),الأعمدة (سطح المكتب)
+On tablets the layout is always 2 columns.,على الأجهزة اللوحية يكون التخطيط دائمًا عمودين.
+Make parent image a link,جعل صورة الفئة الأم رابطًا
+"When off, only the sub-chips and parent label are interactive.",عند الإيقاف، تكون الفئات الفرعية وتسمية الفئة الأم فقط تفاعلية.
+Title,العنوان
+e.g. Free shipping,مثال: شحن مجاني
+Optional supporting line below the title.,سطر داعم اختياري أسفل العنوان.
+Icon,الأيقونة
+Optional. SVG or raster image. Hidden when icons are turned off globally.,اختياري. صورة SVG أو نقطية. تُخفى عند إيقاف الأيقونات عامًا.
+Optional. Makes the whole cell clickable.,اختياري. يجعل الخلية كاملة قابلة للنقر.
+"Auto matches the item count, capped at 4.",تلقائي يطابق عدد العناصر، بحد أقصى 4.
+3,3
+4,4
+Icon size,حجم الأيقونة
+Show icons,إظهار الأيقونات
+Master switch. Items without an icon URL are unaffected.,مفتاح عام. العناصر دون رابط أيقونة لا تتأثر.
+Show divider,إظهار الفاصل
+Vertical line between cells.,خط عمودي بين الخلايا.
+Collection,المجموعة
+Search collections…,البحث في المجموعات…
+No collections match “${value}”.,لا توجد مجموعات تطابق «${value}».
+You have no collections yet.,ليس لديك أي مجموعات بعد.
+Please select a collection,يرجى اختيار مجموعة
+"Defaults to ""${name}"" (the collection's name).",الافتراضي هو «${name}» (اسم المجموعة).
+Defaults to the picked collection's name.,الافتراضي هو اسم المجموعة المختارة.
+Collection name,اسم المجموعة
+Defaults to the collection's description. Setting this replaces the rich-text description with plain text.,الافتراضي هو وصف المجموعة. تعيين هذا الحقل يستبدل الوصف المنسّق بنص عادي.
+e.g. Hand-picked styles for the season.,مثال: أنماط مختارة بعناية لهذا الموسم.
+View all link,رابط عرض الكل
+"Optional. Hidden when empty. Pick a category, product, page, or paste a custom URL.",اختياري. يُخفى عند الترك فارغًا. اختر فئة أو منتجًا أو صفحة، أو الصق عنوان URL مخصصًا.
+"Optional. Defaults to ""View all →"".",اختياري. الافتراضي هو «عرض الكل ←».
+View all →,عرض الكل ←
+Total products,إجمالي المنتجات
+Number of products to display.,عدد المنتجات المعروضة.
+Products per row,المنتجات في الصف
+Grid columns (1–6 typical).,أعمدة الشبكة (عادةً من 1 إلى 6).
+Count is required,العدد مطلوب
+e.g. 8,مثال: 8
+Count per row is required,عدد المنتجات في الصف مطلوب
+e.g. 4,مثال: 4
+Cover image,صورة الغلاف
+COLLECTION,المجموعة
+"Defaults to ""${pickedName}"".",الافتراضي هو «${pickedName}».
+Defaults to the picked collection name.,الافتراضي هو اسم المجموعة المختارة.
+Optional. One or two sentences of editorial copy.,اختياري. جملة أو جملتان من النص التحريري.
+"Linen, cotton, easy stuff.",كتان وقطن وقطع مريحة.
+Preview product count,عدد المنتجات المعاينة
+2 (1×2),2 (1×2)
+4 (2×2),4 (2×2)
+Please pick a collection,يرجى اختيار مجموعة
+Add collection,إضافة مجموعة
+Row heading,عنوان الصف
+The Linen Edit,مختارات الكتان
+Optional. Hidden when empty.,اختياري. يُخفى عند الترك فارغًا.
+View all label,تسمية عرض الكل
+Show price,إظهار السعر
+Show divider between rows,إظهار الفاصل بين الصفوف
+Selected:,المحدد:
+Image override,صورة بديلة
+Override image,استخدام صورة بديلة
+Override image (optional),صورة بديلة (اختيارية)
+Leave empty to use the product's primary image.,اتركه فارغًا لاستخدام الصورة الرئيسية للمنتج.
+Small label above the product name. Optional.,تسمية صغيرة فوق اسم المنتج. اختياري.
+FEATURED,مميّز
+Editorial copy,النص التحريري
+Overrides the product's own description in this context. Leave blank to hide.,يحل هذا النص محل وصف المنتج في هذا الموضع. اترك الحقل فارغًا لإخفاء الوصف.
+Two lines of copy explaining why this product is being spotlighted right now.,سطران من النص يوضحان سبب إبراز هذا المنتج الآن.
+Please pick a product,يرجى اختيار منتج
+e.g. On orders over $50,مثال: للطلبات التي تزيد عن 50$
+Text block,كتلة نص
+Menu,القائمة
+Footer menu,قائمة التذييل
+Banner,البانر
+Simple Slideshow,عرض شرائح بسيط
+Brand story,قصة العلامة التجارية
+Category mosaic,فسيفساء الفئات
+Tiered categories,فئات متدرجة
+Bento grid,شبكة بينتو
+Separator,فاصل
+Section,قسم
+Split feature,ميزة مقسّمة
+Announcement bar,شريط الإعلانات
+Coupon block,كتلة الكوبون
+FAQ block,كتلة الأسئلة الشائعة
+Trust strip,شريط الثقة
+Collection products,منتجات المجموعة
+Collection stack,مكدس المجموعات
+Collection spotlight,إبراز المجموعة
+Product hero,واجهة المنتج المميز
+Layout container with 1–4 columns for nesting widgets.,حاوية تخطيط تضم عمودًا واحدًا إلى أربعة أعمدة لوضع الأدوات داخلها.
+Add rich text content,إضافة محتوى نصي منسّق
+Navigation links,روابط التنقل
+Multi-column list of footer links — a titled column of navigation links per group.,قائمة متعددة الأعمدة لروابط التذييل — عمود بعنوان يضم روابط التنقل لكل مجموعة.
+A single hero image with optional overlay copy and CTAs.,صورة رئيسية واحدة مع نص تراكب اختياري ودعوات لاتخاذ إجراء.
+Rotating image carousel,عرض صور دوّار
+Editorial block combining an image and long-form brand narrative. Four layout variants.,كتلة تحريرية تجمع صورة وسردًا مطولًا لقصة العلامة التجارية. أربعة أنماط تخطيط.
+"A grid of 3–6 category tiles for the primary ""Shop by category"" entry point.",شبكة من 3 إلى 6 بلاطات فئات لنقطة الدخول الرئيسية «تسوّق حسب الفئة».
+A two-level nav block: parent category image plus a row of sub-category chips.,كتلة تنقل من مستويين: صورة الفئة الأم مع صف من شرائح الفئات الفرعية.
+An asymmetric mosaic of CTA tiles — one large hero plus 1–4 supporting tiles.,فسيفساء غير متماثلة من بلاطات تتضمن دعوات لاتخاذ إجراء: بلاطة رئيسية كبيرة وإلى جانبها بلاطة مساندة واحدة إلى أربع بلاطات.
+"Vertical spacing between widgets, with an optional divider line. Mobile scales down automatically.",مسافة عمودية بين الأدوات، مع خط فاصل اختياري. تتقلص تلقائيًا على الجوال.
+Styled droppable band that wraps other widgets. Toggle between wide (edge-to-edge) and boxed (theme container).,شريط منسّق يمكنك إفلات الأدوات داخله. اختر بين «عريض» (من حافة إلى حافة) و«داخل إطار» (ضمن حاوية القالب).
+A 50/50 image + copy promo block with optional CTA. The canonical promo moment widget.,كتلة ترويجية تتقاسم فيها الصورة والنص المساحة بالتساوي، مع دعوة اختيارية لاتخاذ إجراء. تُستخدم لإبراز العروض الترويجية.
+A thin top-of-page bar with one or more rotating announcements.,شريط رفيع أعلى الصفحة يعرض إعلانًا واحدًا أو أكثر بشكل دوّار.
+A promo panel with a copyable discount code and CTA.,لوحة ترويجية برمز خصم قابل للنسخ ودعوة لاتخاذ إجراء.
+Flexible content block mixing prose sections and accordion FAQ groups.,كتلة محتوى مرنة تجمع أقسام النص الحر ومجموعات الأسئلة الشائعة القابلة للطي.
+"A row of value-prop items (free shipping, easy returns, etc.) for below-the-hero or above-the-footer reinforcement.",صف من عناصر القيمة المقدمة (شحن مجاني، إرجاع سهل، إلخ) لتعزيز الثقة أسفل الواجهة الرئيسية أو أعلى التذييل.
+A list of products from a collection,قائمة منتجات من مجموعة
+"Stacked rows of collections, each with a heading, view-all link, and a strip of products.",صفوف متراكمة من المجموعات، لكل منها عنوان ورابط عرض الكل وشريط من المنتجات.
+"A featured collection with cover image, editorial copy, and a small product preview grid.",مجموعة مميزة مع صورة غلاف ونص تحريري وشبكة معاينة صغيرة للمنتجات.
+"A single-product spotlight — image, name, price, and a link to the full product page.",إبراز منتج واحد — الصورة والاسم والسعر ورابط لصفحة المنتج الكاملة.
+The page you're looking for doesn't exist or may have moved.,الصفحة التي تبحث عنها غير موجودة أو ربما نُقلت.
+Back to home,العودة إلى الرئيسية
+Main menu,القائمة الرئيسية
+Close menu,إغلاق القائمة
+Open menu,فتح القائمة
+Footer,التذييل
+Go to slide ${n},الانتقال إلى الشريحة ${n}
+Powered by EverShop,مدعوم من EverShop
+"Search results for ""${keyword}""",نتائج البحث عن «${keyword}»
+"Sorry, there is no available method for your address",عذرًا، لا توجد طريقة شحن متاحة لعنوانك
+Discount(${coupon}),الخصم (${coupon})
+${count} items,عدد العناصر: ${count}
+Thank you ${name}!,شكرًا لك ${name}!
+VIEW CART (${count}),عرض سلة التسوق (${count})
+Continue Shopping,متابعة التسوق
+No payment method available,لا تتوفر طريقة دفع
+You will be redirected to PayPal,سيتم توجيهك إلى PayPal
+We are sorry. There was an error processing your payment. Your card was not charged. Please try again.,نأسف، حدث خطأ أثناء معالجة الدفع. لم يُخصم أي مبلغ من بطاقتك. يرجى المحاولة مرة أخرى.
+My billing address is same as shipping address,عنوان الفوترة هو نفس عنوان الشحن
+Featured collection,المجموعة المميزة

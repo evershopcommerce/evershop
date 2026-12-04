@@ -1,0 +1,375 @@
+Blog category,فئة المدونة
+Blog post,مقال المدونة
+Blog tag,وسم المدونة
+Build in page builder,إنشاء في منشئ الصفحات
+Change edit scope,تغيير نطاق التعديل
+Control when this landing page is published. Leave empty for no limit.,حدّد موعد نشر صفحة الهبوط هذه. اتركه فارغاً لعدم وجود حد.
+Create a new landing page,إنشاء صفحة هبوط جديدة
+Current link: ${url},الرابط الحالي: ${url}
+Delete ${count} landing pages,حذف صفحات الهبوط المحددة (${count})
+Disable ${count} landing pages,تعطيل صفحات الهبوط المحددة (${count})
+Editing,قيد التعديل
+Enable ${count} landing pages,تفعيل صفحات الهبوط المحددة (${count})
+Enable this landing page to make it visible on the storefront.,فعّل صفحة الهبوط هذه لتظهر في المتجر.
+Enter landing page name,أدخل اسم صفحة الهبوط
+Landing Pages,صفحات الهبوط
+Landing page,صفحة الهبوط
+Landing page created successfully!,تم إنشاء صفحة الهبوط بنجاح!
+Loading pages…,جارٍ تحميل الصفحات…
+New Landing Page,صفحة هبوط جديدة
+"No ${kind}s match ""${query}"".","لا توجد ${kind} تطابق ""${query}""."
+No ${kind}s yet.,لا توجد ${kind} بعد.
+"No categories match ""${query}"".","لا توجد فئات تطابق ""${query}""."
+No categories yet.,لا توجد فئات بعد.
+"No collections match ""${query}"".","لا توجد مجموعات تطابق ""${query}""."
+No collections yet.,لا توجد مجموعات بعد.
+"No landing pages match ""${query}"".","لا توجد صفحات هبوط تطابق ""${query}""."
+No landing pages yet.,لا توجد صفحات هبوط بعد.
+No pages found.,لم يتم العثور على صفحات.
+"No pages match ""${query}"".","لا توجد صفحات تطابق ""${query}""."
+No pages yet.,لا توجد صفحات بعد.
+"No products match ""${query}"".","لا توجد منتجات تطابق ""${query}""."
+No products yet.,لا توجد منتجات بعد.
+Paste a URL or a relative path starting with ,الصق رابطاً أو مساراً نسبياً يبدأ بـ
+Pick a CMS page to link to.,اختر صفحة لربطها.
+Pick a blog ${kind} to link to.,اختر ${kind} من المدونة للربط.
+Pick a category to link to.,اختر فئة للربط.
+Pick a collection.,اختر مجموعة.
+Pick a landing page to link to.,اختر صفحة هبوط للربط.
+Pick a product to link to.,اختر منتجاً للربط.
+Provide the SEO details for the landing page.,أدخل تفاصيل تحسين محركات البحث (SEO) لصفحة الهبوط.
+Provide the basic information for the landing page.,أدخل المعلومات الأساسية لصفحة الهبوط.
+Publish end,نهاية النشر
+Publish start,بداية النشر
+Schedule,الجدولة
+The internal name of the landing page shown in the admin panel.,الاسم الداخلي لصفحة الهبوط الذي يظهر في لوحة التحكم.
+There is no landing page to display,لا توجد صفحة هبوط لعرضها
+This is the URL path for the landing page.,هذا هو مسار الرابط لصفحة الهبوط.
+This page,هذه الصفحة
+Duplicating ${name},جارٍ نسخ ${name}
+The duplicate is created from the last saved version of this product. Your unsaved edits will not be included and will be lost when you leave this page.,تُنشأ النسخة من آخر نسخة محفوظة من هذا المنتج. التعديلات غير المحفوظة لن تُضمّن وستفقد عند مغادرة هذه الصفحة.
+Continue without saving,المتابعة دون حفظ
+You are creating a copy of ${name},أنت تنشئ نسخة من ${name}
+The copy is created as a standalone product — it does not join the source's variant group. Add it from the copy's edit page if needed.,تُنشأ النسخة كمنتج مستقل ولا تنضم إلى مجموعة متغيرات المنتج الأصلي. أضفها من صفحة تعديل النسخة إذا لزم الأمر.
+Nothing is duplicated yet — hit Save to complete the duplication. Leaving this page without saving discards the copy.,لم يتم نسخ شيء بعد — اضغط حفظ لإكمال النسخ. مغادرة هذه الصفحة دون حفظ ستلغي النسخة.
+Replace homepage with this page,استبدال الصفحة الرئيسية بهذه الصفحة
+"The homepage will show the widgets of ""${name}"".","ستعرض الصفحة الرئيسية الأدوات الخاصة بـ ""${name}""."
+Checking the homepage…,جارٍ التحقق من الصفحة الرئيسية…
+Something changed since the preview. Please review again.,تغيّر شيء منذ المعاينة. يرجى المراجعة مرة أخرى.
+"These rollout plans change the homepage. Cancel them or wait until they end, then try again.",خطط الإطلاق هذه تغيّر الصفحة الرئيسية. ألغها أو انتظر حتى تنتهي، ثم حاول مرة أخرى.
+The homepage has page-specific widget placements. Remove them in the page builder first.,تحتوي الصفحة الرئيسية على مواضع عرض للأدوات مخصصة لصفحات بعينها. احذف مواضع العرض هذه أولاً من منشئ الصفحات.
+active,نشط
+upcoming,قادم
+"The current homepage widgets will be moved to a new disabled landing page named ""${name}"". You can restore it later with this same action.","سيتم نقل أدوات الصفحة الرئيسية الحالية إلى صفحة هبوط جديدة معطّلة باسم ""${name}"". يمكنك استعادتها لاحقاً بالإجراء نفسه."
+${count} unpublished homepage change(s) by you will be discarded.,سيتم حذف تغييرات الصفحة الرئيسية غير المنشورة التي أجريتها (${count}).
+${count} unpublished homepage change(s) by ${admins} other admin(s) will be discarded.,سيتم حذف تغييرات الصفحة الرئيسية غير المنشورة (${count}) التي أجراها مسؤولون آخرون (${admins}).
+${count} change(s) left over from cancelled rollout plans will be discarded.,سيتم حذف التغييرات المتبقية من خطط الإطلاق الملغاة (${count}).
+${count} ended rollout plan(s) that changed the homepage will be cancelled so they cannot be re-scheduled.,سيتم إلغاء ${count} من خطط الإطلاق المنتهية التي غيّرت الصفحة الرئيسية حتى لا يمكن إعادة جدولتها.
+"This landing page is not live (unpublished, scheduled, or expired). The homepage does not use its schedule; the copy goes live as soon as you confirm.",صفحة الهبوط هذه غير متاحة حالياً في المتجر (غير منشورة أو مجدولة للنشر أو انتهت مدة نشرها). لا تخضع الصفحة الرئيسية لجدول نشرها، وستظهر النسخة في المتجر فور التأكيد.
+This landing page has ${count} unpublished change(s) in the page builder. Only published content is copied. Publish it first if the editor canvas is what you want.,لدى صفحة الهبوط هذه ${count} من التغييرات غير المنشورة في منشئ الصفحات. يُنسخ المحتوى المنشور فقط. انشرها أولاً إذا كنت تريد ما يظهر في لوحة المحرر.
+A rollout plan is changing this landing page. Only its published content is copied.,هناك خطة إطلاق تغيّر صفحة الهبوط هذه. يُنسخ المحتوى المنشور فقط.
+${count} widget(s) shown on every landing page are not part of this page and will not be copied.,${count} من الأدوات التي تظهر في كل صفحات الهبوط ليست جزءاً من هذه الصفحة ولن تُنسخ.
+"${count} hidden widget(s) in this page's ""content"" area will not be copied.","لن يتم نسخ ${count} من الأدوات المخفية في منطقة ""content"" بهذه الصفحة."
+${count} link(s) in this page point at the page itself. They will still point there from the homepage.,${count} من الروابط في هذه الصفحة تشير إلى الصفحة نفسها. ستظل تشير إليها من الصفحة الرئيسية.
+This landing page has no visible widgets in the current theme. The homepage will be empty.,لا تحتوي صفحة الهبوط هذه على أدوات مرئية في القالب الحالي. ستكون الصفحة الرئيسية فارغة.
+${count} site-wide widget(s) sit in the homepage content area and will appear mixed into the copied layout.,${count} من الأدوات العامة للموقع موجودة في منطقة محتوى الصفحة الرئيسية وستظهر مختلطة مع التخطيط المنسوخ.
+"Done. ""${name}"" is still published at its own URL. You now have ${count} homepage backup(s).","تم. ""${name}"" ما زالت منشورة على رابطها الخاص. لديك الآن ${count} من نسخ الاحتياط للصفحة الرئيسية."
+View backup,عرض النسخة الاحتياطية
+Open homepage in page builder,فتح الصفحة الرئيسية في منشئ الصفحات
+Close,إغلاق
+Cancel,إلغاء
+Replace homepage,استبدال الصفحة الرئيسية
+Could not check the homepage.,تعذّر التحقق من الصفحة الرئيسية.
+The homepage could not be replaced.,تعذّر استبدال الصفحة الرئيسية.
+Include unpublished pages,تضمين الصفحات غير المنشورة
+"This widget is also placed on ${count} specific page(s), managed in the page builder. Those placements are not listed here and are not changed when you save.",هذه الأداة موضوعة أيضاً على ${count} من الصفحات المحددة، وتُدار من منشئ الصفحات. هذه المواضع غير مدرجة هنا ولن تتغير عند الحفظ.
+Blog Home,الصفحة الرئيسية للمدونة
+All posts,كل المقالات
+"Only http(s), mailto, tel or relative links are allowed — this link will be ignored on the storefront.",مسموح فقط بروابط http(s) وmailto وtel والروابط النسبية — سيتم تجاهل هذا الرابط في المتجر.
+Link target,وجهة الرابط
+"Where the ""View all"" link goes — a category, page, or custom URL. Collections have no page of their own, so leave this empty to hide the link.","تحدد وجهة رابط ""عرض الكل"" — فئة أو صفحة أو رابط مخصص. المجموعات ليس لها صفحة خاصة، لذا اتركه فارغاً لإخفاء الرابط."
+"Optional. Defaults to ""View all N →"".","اختياري. الافتراضي: ""عرض الكل N →"""
+Whole country,الدولة كاملة
+${count} selected,تم اختيار ${count}
+Select provinces,اختر المحافظات
+Used below 640 px. Falls back to the main image.,يُستخدم أسفل 640 بكسل. وفي حال عدم وجوده تُستخدم الصورة الرئيسية.
+mobile,الجوال
+Webhook ID,معرّف Webhook
+"The ID of a webhook created in the PayPal developer dashboard, pointing at /api/paypal/webhook. Enables server-side payment confirmation.",معرّف Webhook تم إنشاؤه في لوحة مطوّري PayPal ويشير إلى /api/paypal/webhook. يتيح تأكيد الدفع من جهة الخادم.
+System Setting,إعداد النظام
+File storage and service credentials,تخزين الملفات وبيانات اعتماد الخدمات
+Pricing & Tax,الأسعار والضريبة
+"Price rounding, tax calculation, classes & rates",تقريب الأسعار وحساب الضريبة وفئات الضريبة ونسبها
+Social sharing preview,معاينة المشاركة الاجتماعية
+Account menu,قائمة الحساب
+Grid columns.,أعمدة الشبكة.
+Product listing and image settings,إعدادات قائمة المنتجات والصور
+Edit variant,تعديل متغيّر المنتج
+Sold,تم بيعه
+Not collected (zero-total order),لم يُحصّل (طلب بإجمالي صفر)
+All landing pages,كل صفحات الهبوط
+System setting saved,تم حفظ إعداد النظام
+All ${attribute},جميع ${attribute}
+${count} of ${total},${count} من ${total}
+No variants match the selected options.,لا توجد متغيرات تطابق الخيارات المحددة.
+This product has no other variants yet.,ليس لهذا المنتج متغيرات أخرى بعد.
+Optional. Shown under the row heading.,اختياري. يظهر أسفل عنوان الصف.
+A short description for this row,وصف قصير لهذا الصف
+Product count,عدد المنتجات
+Total products to show per collection.,إجمالي عدد المنتجات المعروضة لكل مجموعة.
+Shown above the products. The shelf renders nothing at all when no products qualify.,يظهر فوق المنتجات. لا يُعرض الرف إذا لم يستوفِ أي منتج الشروط.
+e.g. You may also like,مثال: قد يعجبك أيضاً
+Products to show,المنتجات المعروضة
+Between 1 and 12 — 3 to 5 works best.,بين 1 و12 — أفضل نتيجة من 3 إلى 5.
+Product count is required,عدد المنتجات مطلوب
+Nearest,الأقرب
+Round up,تقريب للأعلى
+Round down,تقريب للأسفل
+Line item,بند الطلب
+Per unit,لكل وحدة
+Price rounding,تقريب الأسعار
+How every monetary amount is rounded across the store.,كيفية تقريب كل المبالغ المالية في المتجر.
+Pricing settings have been saved successfully!,تم حفظ إعدادات الأسعار بنجاح!
+Rounding mode,وضع التقريب
+The direction used when rounding prices to the decimal precision.,اتجاه التقريب عند تقريب الأسعار إلى الدقة العشرية.
+Decimal precision,الدقة العشرية
+Number of decimal places prices are rounded to.,عدد الخانات العشرية التي تُقرّب إليها الأسعار.
+Tax rounding mode,وضع تقريب الضريبة
+The direction used when rounding the calculated tax amount.,اتجاه التقريب عند تقريب مبلغ الضريبة المحسوب.
+Tax decimal precision,الدقة العشرية للضريبة
+Number of decimal places the tax amount is rounded to.,عدد الخانات العشرية التي يُقرّب إليها مبلغ الضريبة.
+Tax rounding level,مستوى تقريب الضريبة
+"Where tax rounding is applied: per unit, per line, or on the order total.",أين يُطبّق تقريب الضريبة: لكل وحدة، أو لكل بند، أو على إجمالي الطلب.
+Catalog prices include tax,أسعار الكتالوج تشمل الضريبة
+Enable when the product prices you enter already include tax.,فعّل هذا الخيار إذا كانت أسعار المنتجات التي تدخلها تشمل الضريبة.
+Catalog settings have been saved successfully!,تم حفظ إعدادات الكتالوج بنجاح!
+Product listing,قائمة المنتجات
+Control how products appear in storefront listings.,تحكّم في طريقة ظهور المنتجات في قوائم المتجر.
+Show out of stock products,عرض المنتجات التي نفدت من المخزون
+"When enabled, products with no available stock stay visible on the storefront.",عند التفعيل، تبقى المنتجات التي لا يتوفر لها مخزون ظاهرة في المتجر.
+Products per page,المنتجات في كل صفحة
+Number of products shown per page on category and collection listings.,عدد المنتجات المعروضة في كل صفحة في قوائم الفئات والمجموعات.
+Product images,صور المنتجات
+"The size your product images are created at. This sets the reference aspect ratio and the maximum resolution used for product images across the storefront — listings, cart, checkout, and product pages. Each placement fits its width and derives the height from this ratio.",أبعاد صور المنتجات عند إنشائها. تحدد هذه الأبعاد نسبة العرض إلى الارتفاع المرجعية والدقة القصوى لصور المنتجات في المتجر، بما في ذلك القوائم وسلة التسوق وصفحة الدفع وصفحات المنتجات. تُضبط الصورة على العرض المتاح في كل موضع، ويُحسب ارتفاعها وفقاً لهذه النسبة.
+Original image width (px),عرض الصورة الأصلية (بكسل)
+"The width of your original product images. 1920px or larger is recommended so the product-page zoom stays sharp on large, high-density screens.",عرض صور منتجاتك الأصلية. يُنصح بـ 1920 بكسل أو أكبر حتى يبقى التكبير في صفحة المنتج واضحاً على الشاشات الكبيرة عالية الكثافة.
+Original image height (px),ارتفاع الصورة الأصلية (بكسل)
+The height of your original product images. Width ÷ height is the aspect ratio applied to every product image.,ارتفاع صور منتجاتك الأصلية. العرض ÷ الارتفاع هو نسبة العرض إلى الارتفاع المطبّقة على كل صورة منتج.
+Related products rules,قواعد المنتجات ذات الصلة
+Applies to all products in this category that inherit their rules. Products with their own override are unaffected.,تُطبَّق على كل منتجات هذه الفئة التي ترث قواعدها. المنتجات التي لها تجاوز خاص بها لا تتأثر.
+Override the global rules for this category,تجاوز القواعد العامة لهذه الفئة
+Overridden on this category,متجاوَز في هذه الفئة
+Source: Global settings,المصدر: الإعدادات العامة
+Products in this category follow the global related-products rules. Preview what shoppers see from any product’s edit screen.,منتجات هذه الفئة تتبع القواعد العامة للمنتجات ذات الصلة. يمكنك معاينة ما يراه المتسوقون من شاشة تعديل أي منتج.
+Regional & Units,الإقليم والوحدات
+Currency,العملة
+Default currency for new carts and price display. Existing orders keep their own currency.,العملة الافتراضية لسلال التسوق الجديدة ولعرض الأسعار. تحتفظ الطلبات الحالية بعملتها.
+Timezone,المنطقة الزمنية
+Timezone used to display dates in the store.,المنطقة الزمنية المستخدمة لعرض التواريخ في المتجر.
+Weight unit,وحدة الوزن
+Dimension unit,وحدة الأبعاد
+Branding,الهوية البصرية
+"Your logo, favicon, and the image shown when your store is shared on social media.",شعارك وأيقونة المتصفح والصورة التي تظهر عند مشاركة متجرك على وسائل التواصل الاجتماعي.
+Logo,الشعار
+Shown in the storefront header. Use a high-resolution PNG with a transparent background — it is scaled to fit your theme automatically and served as optimized WebP.,يظهر في رأس المتجر. استخدم PNG عالي الدقة بخلفية شفافة — يُعدَّل حجمه تلقائياً ليناسب قالبك ويُقدَّم بصيغة WebP محسّنة.
+Favicon,أيقونة المتصفح (Favicon)
+The small icon in browser tabs. Upload a square PNG of at least 512×512px — the 16/32px icons and the 180px Apple touch icon are generated automatically.,الأيقونة الصغيرة في تبويبات المتصفح. ارفع صورة PNG مربعة بحجم 512×512 بكسل على الأقل — أيقونات 16/32 بكسل وأيقونة Apple touch بحجم 180 بكسل تُنشأ تلقائياً.
+Social sharing image,صورة المشاركة الاجتماعية
+"The preview shown when a page is shared on social media (Open Graph / Twitter). Recommended 1200×630px (1.91:1), PNG or JPG.",المعاينة التي تظهر عند مشاركة الصفحة على وسائل التواصل (Open Graph / Twitter). المقاس الموصى به 1200×630 بكسل (1.91:1)، بصيغة PNG أو JPG.
+Analytics,التحليلات
+Google Analytics 4 Measurement ID,معرّف القياس في Google Analytics 4
+Found in Google Analytics under Admin → Data Streams → your web stream. Leave empty to disable tracking.,تجده في Google Analytics ضمن Admin → Data Streams → مصدر بيانات موقعك الإلكتروني. اترك الحقل فارغاً لتعطيل التتبع.
+"Enter a valid GA4 Measurement ID, e.g. G-XXXXXXXXXX",أدخل معرّف قياس GA4 صالحاً، مثل G-XXXXXXXXXX
+Cookie consent,الموافقة على استخدام ملفات تعريف الارتباط
+Not required: collect from the first page,غير إلزامي: يتم جمع البيانات من الصفحة الأولى
+Required: no cookies until the shopper accepts,إلزامي: لا توضع ملفات تعريف الارتباط حتى يوافق المتسوق
+"With ""Required"", Google Analytics sets no cookies until your cookie banner tells Google that the shopper accepted. Until then, Google still receives page views and events without cookies, and your reports show few of them. Choose ""Required"" whenever your store has a cookie banner, and use a banner that supports Google Consent Mode, such as Cookiebot, OneTrust or CookieYes. With ""Required"" and no such banner, your reports stay almost empty.","مع خيار ""إلزامي""، لا يضع Google Analytics أي ملفات تعريف ارتباط حتى يُبلغه شريط الموافقة على ملفات تعريف الارتباط بأن المتسوق وافق. وحتى ذلك الحين، يستقبل Google مشاهدات الصفحات والأحداث دون ملفات تعريف الارتباط، لذلك تظهر تقاريرك منها القليل. اختر ""إلزامي"" كلما كان متجرك يحتوي على شريط موافقة، واستخدم شريطاً يدعم Google Consent Mode، مثل Cookiebot أو OneTrust أو CookieYes. ومع ""إلزامي"" دون شريط كهذا، ستبقى تقاريرك شبه فارغة."
+Allow guest checkout,السماح بالدفع كضيف
+"When enabled, shoppers can place an order without an account. When disabled, they must log in or register to check out.",عند التفعيل، يمكن للمتسوقين تأكيد الطلب دون حساب. وعند التعطيل، يجب عليهم تسجيل الدخول أو إنشاء حساب لإتمام الدفع.
+Enable rule-based related products,تفعيل المنتجات ذات الصلة حسب القواعد
+Rules fill remaining slots top-down (manual picks always come first). Reorder to change priority.,تملأ القواعد الخانات المتبقية من الأعلى إلى الأسفل (الاختيارات اليدوية تأتي دائماً أولاً). أعد الترتيب لتغيير الأولوية.
+Move rule up,نقل القاعدة لأعلى
+Move rule down,نقل القاعدة لأسفل
+Match these attributes,طابق هذه السمات
+No select-type attributes exist yet.,لا توجد سمات من نوع الاختيار بعد.
+Within scope,ضمن النطاق
+Same category,الفئة نفسها
+Same collection,المجموعة نفسها
+"Attribute matching always combines with a scope — ""same color"" across the whole catalog would relate unrelated products.","تُجمع مطابقة السمات دائماً مع نطاق — فعبارة ""اللون نفسه"" على مستوى الكتالوج كله ستربط منتجات غير ذات صلة."
+Only show products in a similar price range,اعرض المنتجات في نطاق سعري مماثل فقط
+Within ±,ضمن ±
+% of the product price,% من سعر المنتج
+Fill remaining slots with bestsellers,املأ الخانات المتبقية بالأكثر مبيعاً
+Recompute failed,فشلت إعادة الحساب
+Co-purchase statistics recomputed,أُعيد حساب إحصاءات الشراء المشترك
+Related products,منتجات ذات صلة
+Rules for the Related-products shelf on product pages. Categories and products can override them; manual picks on a product always come first.,"قواعد رف ""منتجات ذات صلة"" في صفحات المنتجات. يمكن للفئات والمنتجات تجاوزها؛ والاختيارات اليدوية لأي منتج تأتي دائماً أولاً."
+"The Upsell shelf reuses these same rules, restricted to products PRICIER than the one being viewed (with the price band percent as the upper cap when enabled) — no bestseller fill, and no upsell for products set to “Manual picks only”.","يعيد رف ""ترقية البيع"" استخدام القواعد نفسها، ويقتصر على المنتجات الأغلى من المنتج المعروض (مع نسبة نطاق السعر كحد أعلى عند تفعيلها) — دون ملء بالأكثر مبيعاً، ولا ترقية للمنتجات المضبوطة على “الاختيارات اليدوية فقط”."
+Frequently bought together,يُشترى معاً غالباً
+"Co-purchase recommendations are trusted only above these thresholds. Defaults suit small stores — raising them means fewer, stronger suggestions.",لا يُعتمد على توصيات الشراء المشترك إلا فوق هذه الحدود. القيم الافتراضية مناسبة للمتاجر الصغيرة — رفعها يعني اقتراحات أقل وأقوى.
+Min times bought together,الحد الأدنى لمرات الشراء معاً
+A pair must co-occur in at least this many orders.,يجب أن يرد المنتجان معاً في عدد من الطلبات لا يقل عن العدد المحدد.
+Min orders of the product,الحد الأدنى لطلبات المنتج
+Orders of a product before its data is trusted.,عدد طلبات المنتج قبل الاعتماد على بياناته.
+Min lift,الحد الأدنى للرفع (Lift)
+Above 1 = bought together more than chance. Filters ubiquitous bestsellers.,قيمة أكبر من 1 تعني أن المنتجين يُشترَيان معاً بمعدل أعلى من المتوقع بالمصادفة. يساعد هذا المقياس على استبعاد المنتجات الأكثر مبيعاً على نطاق واسع.
+Fill empty slots with bestsellers,املأ الخانات الفارغة بالأكثر مبيعاً
+"Below the thresholds, the shelf shows category and store bestsellers instead of rendering nothing.",دون هذه الحدود، يعرض الرف الأكثر مبيعاً في الفئة والمتجر بدلاً من عدم عرض أي شيء.
+Co-purchase data last computed ${date} from ${total} orders (${pairs} product pairs).,تاريخ آخر حساب لبيانات الشراء المشترك: ${date} (عدد الطلبات: ${total}، عدد أزواج المنتجات: ${pairs}).
+"No co-purchase data yet — it is computed nightly, or recompute now.",لا توجد بيانات شراء مشترك بعد — تُحسب ليلاً، أو أعد الحساب الآن.
+Recomputing…,جارٍ إعادة الحساب…
+Recompute now,إعادة الحساب الآن
+"Your webhook URL should be: https://yourdomain.com/api/stripe/webhook. Enable these events (or ""All events""): payment_intent.succeeded, payment_intent.amount_capturable_updated, payment_intent.payment_failed, payment_intent.canceled, charge.refunded.","يجب أن يكون رابط Webhook: https://yourdomain.com/api/stripe/webhook. فعّل هذه الأحداث (أو ""كل الأحداث""): payment_intent.succeeded، payment_intent.amount_capturable_updated، payment_intent.payment_failed، payment_intent.canceled، charge.refunded."
+Hidden — same variant group,مخفي — ضمن مجموعة المتغيرات نفسها
+Hidden — disabled or out of stock,مخفي — معطّل أو نفد من المخزون
+no orders yet — ranked newest first,لا توجد طلبات بعد — تُرتّب المنتجات من الأحدث إلى الأقدم
+Operation failed,فشلت العملية
+Add products,إضافة منتجات
+No manual picks yet.,لا توجد اختيارات يدوية بعد.
+(product unavailable),(المنتج غير متاح)
+Overridden on this product,متجاوَز في هذا المنتج
+Source: category,المصدر: الفئة
+Could not pin the product,تعذّر تثبيت المنتج
+Recommendations,التوصيات
+What the Related-products and Frequently-bought-together shelves show for this product. The Upsell shelf derives from the related rules (pricier matches only) — nothing to configure here.,"ما يعرضه رفّا ""منتجات ذات صلة"" و""يُشترى معاً غالباً"" لهذا المنتج. رف ""ترقية البيع"" يُشتق من قواعد المنتجات ذات الصلة (المنتجات الأغلى فقط) — لا يوجد ما يُضبط هنا."
+Rules,القواعد
+Inherit (category or global rules),وراثة (قواعد الفئة أو القواعد العامة)
+Custom rules for this product,قواعد مخصصة لهذا المنتج
+Manual picks only,الاختيارات اليدوية فقط
+Manual picks,الاختيارات اليدوية
+"Always shown first, in this order, before any rules fill the remaining slots.",تُعرض دائماً أولاً وبهذا الترتيب، قبل أن تملأ القواعد الخانات المتبقية.
+Shoppers will see,سيرى المتسوقون
+Based on the last saved configuration.,بناءً على آخر إعداد محفوظ.
+Mode changed — save to update this preview.,تغيّر الوضع — احفظ لتحديث هذه المعاينة.
+Shoppers will see no related products for this product with the current configuration.,لن يرى المتسوقون منتجات ذات صلة لهذا المنتج بالإعداد الحالي.
+manual pick,اختيار يدوي
+bestseller fallback,بديل الأكثر مبيعاً
+Mode,الوضع
+Automatic (co-purchase data),تلقائي (بيانات الشراء المشترك)
+"Manual picks first, auto-fill the rest",الاختيارات اليدوية أولاً، وتعبئة الباقي تلقائياً
+Mode and manual picks apply to this variant only — configure siblings identically for group-wide behavior.,يقتصر تطبيق الوضع والاختيارات اليدوية على متغيّر المنتج هذا. اضبط المتغيّرات الأخرى بالطريقة نفسها لتطبيق الإعدادات على المجموعة كلها.
+Manual picks are ignored in Automatic mode — switch to “Manual first” or “Manual only” to use them.,"تُتجاهل الاختيارات اليدوية في الوضع التلقائي — غيّر إلى ""الاختيارات اليدوية أولاً"" أو ""الاختيارات اليدوية فقط"" لاستخدامها."
+Computed from orders,محسوب من الطلبات
+${count} orders of this product · data from ${total} orders total,عدد طلبات هذا المنتج: ${count} · إجمالي الطلبات التي استندت إليها البيانات: ${total}
+"No co-purchase data for this product yet — it accumulates as orders come in. With fallback enabled, the shelf shows bestsellers meanwhile (see below).",لا توجد بيانات شراء مشترك لهذا المنتج بعد — تتراكم مع توارد الطلبات. مع تفعيل البديل، يعرض الرف الأكثر مبيعاً في الأثناء (انظر أدناه).
+Together,معاً
+Confidence,الثقة
+Lift,الرفع (Lift)
+(unavailable),(غير متاح)
+hidden,مخفي
+shown,معروض
+below threshold,دون الحد
+Pin,تثبيت
+Shoppers will see (frequently bought together),سيرى المتسوقون (يُشترى معاً غالباً)
+Shoppers will see no frequently-bought-together products with the current configuration.,"لن يرى المتسوقون منتجات ""يُشترى معاً غالباً"" بالإعداد الحالي."
+co-purchase data,بيانات الشراء المشترك
+category bestsellers (fallback),الأكثر مبيعاً في الفئة (بديل)
+store bestsellers (fallback),الأكثر مبيعاً في المتجر (بديل)
+Exclude this product from recommendations,استبعاد هذا المنتج من التوصيات
+Never suggest this product alongside others,عدم اقتراح هذا المنتج مع منتجات أخرى أبداً
+Enter a type or remove the row,أدخل نوعاً أو احذف الصف
+Use type/subtype (video/mp4) or a family (video/*),استخدم النوع/النوع الفرعي (video/mp4) أو العائلة (video/*)
+MB,MB
+Enter a size,أدخل حجماً
+Enter a size greater than zero,أدخل حجماً أكبر من الصفر
+Remove override,حذف التجاوز
+Add type override,إضافة تجاوز للنوع
+Managed by configuration (config file or environment variable),تتم إدارته عبر الإعدادات (ملف الإعدادات أو متغير البيئة)
+File Storage & Uploads,تخزين الملفات والرفع
+"Where uploaded files (product images, banners, media) are stored, which types are allowed, and how big they can be",مكان تخزين الملفات المرفوعة (صور المنتجات والبانرات والوسائط)، والأنواع المسموح بها، وأقصى حجم لها
+Local file system,نظام الملفات المحلي
+Amazon S3 / S3-compatible,Amazon S3 / المتوافق مع S3
+Azure Blob Storage,Azure Blob Storage
+Google Cloud Storage,Google Cloud Storage
+Bucket,الحاوية
+Bucket is required,الحاوية مطلوبة
+Bucket name,اسم الحاوية
+Region,المنطقة
+Region is required,المنطقة مطلوبة
+For S3-compatible services use the provider value (e.g. fsn1 for Hetzner),لخدمات متوافقة مع S3 استخدم قيمة المزوّد (مثل fsn1 لـ Hetzner)
+Access key ID,معرّف مفتاح الوصول
+"Create an access key in your storage provider console. For AWS: sign in to the AWS Console, open IAM → Users → your user → Security credentials → Create access key.",أنشئ مفتاح وصول من لوحة مزوّد التخزين. في AWS: سجّل الدخول إلى AWS Console، ثم افتح IAM → Users → مستخدمك → Security credentials → Create access key.
+Secret access key,المفتاح السري للوصول
+"The secret is shown only once, when the access key is created — copy it from there.",يُعرض المفتاح السري مرة واحدة فقط عند إنشاء مفتاح الوصول — انسخه من هناك.
+Custom endpoint,نقطة نهاية مخصصة
+"S3-compatible services only (Hetzner, Cloudflare R2, MinIO, DigitalOcean Spaces). Leave empty for AWS.",للخدمات المتوافقة مع S3 فقط (Hetzner وCloudflare R2 وMinIO وDigitalOcean Spaces). اتركه فارغاً لـ AWS.
+Force path-style,فرض نمط المسار (path-style)
+"Required by MinIO. Leave off for AWS, Hetzner and R2.",مطلوب لـ MinIO. أبقه معطّلاً لـ AWS وHetzner وR2.
+Public base URL,الرابط الأساسي العام
+"Optional CDN (e.g. CloudFront) serving the bucket — lets the bucket stay private. Without it, objects must be publicly readable via a bucket policy. Example: https://cdn.mystore.com or https://d111abcdef8.cloudfront.net, a CloudFront distribution with this bucket as its origin. Files are served as <this URL>/<file path>, so the domain must point at the bucket root.",شبكة توصيل محتوى (CDN) اختيارية (مثل CloudFront) تقدّم الحاوية، وتتيح إبقاءها خاصة. بدونها يجب أن تكون الكائنات قابلة للقراءة العامة عبر سياسة الحاوية. مثال: https://cdn.mystore.com أو https://d111abcdef8.cloudfront.net، وهو توزيع CloudFront يستخدم هذه الحاوية كمصدر. تُقدَّم الملفات بالشكل <this URL>/<file path>، لذلك يجب أن يشير النطاق إلى جذر الحاوية.
+Connection string,سلسلة الاتصال
+Connection string is required,سلسلة الاتصال مطلوبة
+"Copy it from the Azure portal: sign in, open your storage account, then Security + networking → Access keys → Connection string.",انسخها من بوابة Azure: سجّل الدخول، وافتح حساب التخزين الخاص بك، ثم Security + networking → Access keys → Connection string.
+Container,الحاوية
+Container access,صلاحية الوصول إلى الحاوية
+Private (recommended),خاصة (موصى بها)
+Public read for blobs,قراءة عامة للـ Blobs
+"Public read requires ""Allow blob anonymous access"" on the storage account — disallowed by default on new accounts. Prefer a private container with a public base URL (CDN).","تتطلب القراءة العامة تفعيل ""Allow blob anonymous access"" في حساب التخزين، وهو معطّل افتراضياً في الحسابات الجديدة. يُفضّل استخدام حاوية خاصة مع رابط أساسي عام (CDN)."
+"Optional CDN (e.g. Azure CDN / Front Door) serving the container — lets the container stay private. Files are served as <this URL>/<file path> with no container segment added, so either set the CDN origin path to /<container> (example: https://mystore.azureedge.net) or include the container here (example: https://mystore.azureedge.net/media).",شبكة توصيل محتوى (CDN) اختيارية (مثل Azure CDN / Front Door) تقدّم الحاوية، وتتيح إبقاءها خاصة. تُقدَّم الملفات بالشكل <this URL>/<file path> دون إضافة مقطع للحاوية، لذا إما اضبط مسار مصدر CDN على /<container> (مثال: https://mystore.azureedge.net) أو أدرج الحاوية هنا (مثال: https://mystore.azureedge.net/media).
+Service account key,مفتاح حساب الخدمة
+Paste the entire content of the downloaded JSON key file,الصق المحتوى الكامل لملف مفتاح JSON الذي تم تنزيله
+Create a key in the Google Cloud Console: IAM & Admin → Service Accounts → create or pick an account with the Storage Object Admin role on the bucket → Keys → Add key → JSON. Paste the whole downloaded file here.,أنشئ مفتاحاً في Google Cloud Console: IAM & Admin → Service Accounts → أنشئ حساباً أو اختر حساباً لديه دور Storage Object Admin على الحاوية → Keys → Add key → JSON. الصق الملف الذي تم تنزيله كاملاً هنا.
+"Don't have keys? If EverShop runs on a server that already has access to the bucket — for example an AWS IAM role, or AWS keys set up as environment variables on the server — leave both fields empty and the server's own credentials are used automatically. The connection is tested when you save, so a wrong or missing setup cannot be saved.",ليس لديك مفاتيح؟ إذا كان EverShop يعمل على خادم لديه صلاحية الوصول إلى الحاوية بالفعل — مثل دور AWS IAM أو مفاتيح AWS المعرّفة كمتغيرات بيئة على الخادم — اترك الحقلين فارغين وستُستخدم بيانات اعتماد الخادم تلقائياً. يُختبر الاتصال عند الحفظ، لذلك لا يمكن حفظ إعداد خاطئ أو ناقص.
+"Don't have a key? If EverShop runs on Google Cloud (Compute Engine, GKE, Cloud Run) with a service account attached, or the GOOGLE_APPLICATION_CREDENTIALS environment variable is set on the server, leave this field empty and the server's own credentials are used automatically. The connection is tested when you save, so a wrong or missing setup cannot be saved.",ليس لديك مفتاح؟ إذا كان EverShop يعمل على Google Cloud (Compute Engine وGKE وCloud Run) مع حساب خدمة مرفق به، أو كان متغير البيئة GOOGLE_APPLICATION_CREDENTIALS معيّناً على الخادم، اترك هذا الحقل فارغاً وستُستخدم بيانات اعتماد الخادم تلقائياً. يُختبر الاتصال عند الحفظ، لذلك لا يمكن حفظ إعداد خاطئ أو ناقص.
+"Optional CDN (e.g. Cloud CDN) serving the bucket — lets the bucket stay private. Without it, objects must be publicly readable: grant ""allUsers"" the Storage Object Viewer role on the bucket (blocked when Public Access Prevention is enforced on your organization). Example: https://cdn.mystore.com, a load balancer domain with this bucket as its backend bucket.","يمكن استخدام شبكة توصيل محتوى (CDN) اختيارية، مثل Cloud CDN، لخدمة محتوى الحاوية وإبقائها خاصة. بدونها، يجب أن تكون الكائنات قابلة للقراءة العامة: امنح ""allUsers"" دور Storage Object Viewer على الحاوية (يُمنع ذلك عند فرض Public Access Prevention على مؤسستك). مثال: https://cdn.mystore.com، وهو نطاق موازن تحميل يستخدم هذه الحاوية كحاوية خلفية."
+Local storage is not recommended for production,التخزين المحلي غير موصى به للإنتاج
+"Files stored on this server can be lost when it is updated, moved, or fails. For a live store, use S3 or Azure Blob Storage instead.",قد تُفقد الملفات المخزنة على هذا الخادم عند تحديثه أو نقله أو تعطّله. إذا كان المتجر متاحاً للعملاء، فاستخدم S3 أو Azure Blob Storage بدلاً من التخزين المحلي.
+Upload rules,قواعد الرفع
+What can be uploaded and how big it can be — applies on every storage provider.,ما الذي يمكن رفعه وما حجمه الأقصى — تنطبق على كل مزوّد تخزين.
+Allowed file types,أنواع الملفات المسموح بها
+Select at least one file type,اختر نوع ملف واحداً على الأقل
+Files with other types are rejected at upload. SVG is not offered on purpose — SVG files can contain scripts and are a security risk when served.,تُرفض الملفات من الأنواع الأخرى عند الرفع. لم يُدرج SVG عمداً، فملفات SVG قد تحتوي على نصوص برمجية وتشكل خطراً أمنياً عند تقديمها.
+Also allowed via server configuration: ${types},مسموح أيضاً عبر إعدادات الخادم: ${types}
+Maximum file size,الحد الأقصى لحجم الملف
+"Per file, in megabytes (MB). Leave empty for the default of 10 MB. Applies to every upload in the admin panel — product images, banners, media.",لكل ملف، بالميغابايت (MB). اتركه فارغاً للقيمة الافتراضية وهي 10 MB. ينطبق على كل عملية رفع في لوحة التحكم — صور المنتجات والبانرات والوسائط.
+Per-type overrides,تجاوزات حسب النوع
+"Overrides the maximum size for matching file types — for example a smaller limit for images and a bigger one for videos. An exact type (video/mp4) wins over a family (video/*); anything without a match uses the maximum file size above. Overrides do not allow new types: the file type itself must be enabled in ""Allowed file types"".","تُحدّد هذه الإعدادات حداً أقصى خاصاً لأنواع الملفات المطابقة، مثل حد أقل للصور وحد أعلى للفيديو. للنوع المحدد (video/mp4) أولوية على مجموعة الأنواع (video/*). وإذا لم ينطبق أي إعداد خاص، يُستخدم الحد الأقصى لحجم الملف المذكور أعلاه. لا تسمح هذه الإعدادات بأنواع جديدة: يجب تفعيل نوع الملف نفسه في ""أنواع الملفات المسموح بها""."
+Every product in the store,كل منتج في المتجر
+Region restrictions,قيود المناطق
+Leave a country's list empty to cover the whole country. Add regions to restrict shipping to specific areas.,اترك قائمة الدولة فارغة لتغطية الدولة كاملة. أضف مناطق لتقييد الشحن بمناطق محددة.
+Select regions,اختر المناطق
+Regions:,المناطق:
+Regions,المناطق
+Regions is required,المناطق مطلوبة
+"Region keys (e.g., ""US-CA""), comma-separated. Use ""*"" for all regions.","معرّفات المناطق (مثل ""US-CA"")، مفصولة بفواصل. استخدم ""*"" لكل المناطق."
+Postal code,الرمز البريدي
+Postal code is required,الرمز البريدي مطلوب
+"Postal codes (e.g., ""90210""), comma-separated. Use ""*"" for all postal codes.","الرموز البريدية (مثل ""90210"")، مفصولة بفواصل. استخدم ""*"" لكل الرموز البريدية."
+not sold to,لا يُباع إليها
+retired,مُلغاة
+Checkout cannot complete: none of your shipping zones covers a country you sell to.,لا يمكن إتمام الدفع: لا تغطي أي منطقة شحن لديك أياً من الدول التي تبيع فيها.
+This region was retired; its successor is ${name}.,هذه المنطقة أُلغيت، وخلفها ${name}.
+Show region keys for ${country},عرض معرّفات المناطق لـ ${country}
+Retired region keys on this rate: ${keys},معرّفات المناطق الملغاة في تعرفة الشحن هذه: ${keys}
+Country is required,الدولة مطلوبة
+"What every address form collects, in the address book and at checkout. Country layouts, region lists and labels follow each country and are not editable.",البيانات التي يجمعها كل نموذج عنوان في دفتر العناوين وعند الدفع. تخطيطات الدول وقوائم المناطق والتسميات تتبع كل دولة ولا يمكن تعديلها.
+Name format,تنسيق الاسم
+Single field,حقل واحد
+First and last name,الاسم الأول واسم العائلة
+Switching is safe either way: saved addresses keep displaying and are converted when edited.,التبديل آمن في الحالتين: تبقى العناوين المحفوظة معروضة، وتُحوَّل عند تعديلها.
+Optional,اختياري
+Hidden,مخفي
+Address line 2,سطر العنوان 2
+Shown,معروض
+Required fields,الحقول المطلوبة
+Fields a country leaves optional can be made mandatory here; nothing a country requires is ever made optional.,يمكن جعل الحقول التي تتركها الدولة اختيارية إلزامية هنا، ولا يمكن أبداً جعل ما تشترطه الدولة اختيارياً.
+State / Province,الولاية / المحافظة
+Ward / Neighbourhood,الدائرة / الحي
+As the country requires,حسب ما تشترطه الدولة
+Always required,مطلوب دائماً
+Default country,الدولة الافتراضية
+Use store country,استخدام دولة المتجر
+No default,بلا دولة افتراضية
+Pre-selected on a new address. Shipping is still limited to the countries your zones cover.,يُحدَّد تلقائياً في العنوان الجديد. يبقى الشحن مقتصراً على الدول التي تغطيها مناطقك.
+Sell to countries,الدول التي تبيع فيها
+All countries,كل الدول
+Only these countries are offered in the address book and at checkout. Shipping also needs a zone that covers the country.,تُعرض هذه الدول فقط في دفتر العناوين وعند الدفع. ويحتاج الشحن أيضاً إلى منطقة تغطي الدولة.
+These zones will stop serving: ${zones},ستتوقف هذه المناطق عن الخدمة: ${zones}
+"The zones are kept and flagged, nothing is deleted. Checkout will not offer these countries.",يُحتفظ بمناطق الشحن مع وضع علامة عليها، ولا تُحذف أي منها. لن تكون هذه الدول متاحة للاختيار في صفحة الدفع.
+Narrow the countries you sell to?,تقليص الدول التي تبيع إليها؟
+Save anyway,الحفظ على أي حال
+Customer Setting,إعداد العميل
+Customer Settings,إعدادات العملاء
+"Customer accounts, checkout and addresses",حسابات العملاء والدفع والعناوين
+"Rules for customer accounts, checkout and addresses",قواعد حسابات العملاء والدفع والعناوين
+Addresses,العناوين
