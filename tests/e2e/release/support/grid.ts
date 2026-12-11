@@ -1,9 +1,5 @@
-// Helpers for the bulk-action specs (09, 10).
-//
-// The legacy alert (components/common/modal/Alert.jsx) puts `aria-hidden` on
-// its `role="dialog"` wrapper, so `getByRole` sees nothing in it: it is found
-// with a CSS locator that also matches the UI kit's `alertdialog` (#1261),
-// and its buttons by their text.
+// Helpers for the bulk-action specs (09, 10). The legacy alert hides its
+// dialog with `aria-hidden`, so it is found by CSS, not `getByRole` (#1261).
 import { expect, type Locator, type Page } from '@playwright/test';
 import { hydrated } from './customer';
 
@@ -57,10 +53,8 @@ export function confirmationButton(page: Page, text: string): Locator {
 }
 
 /**
- * Run a bulk action that asks first: click `action` in the grid's action bar,
- * check the confirmation's heading, press `confirm` in it, wait for the page
- * to reload itself (the alert spins until then), then reload it once more so
- * the check reads a fresh page.
+ * Click `action`, check the confirmation's heading, press `confirm`, wait for
+ * the page's own reload, then reload once more.
  */
 export async function confirmBulkAction(
   page: Page,
@@ -76,10 +70,7 @@ export async function confirmBulkAction(
   await page.reload();
 }
 
-/**
- * Run a bulk action that does not ask (Approve, Mark read...): click it, wait
- * for the page to reload itself, then reload it once more.
- */
+/** A bulk action that does not ask (Approve, Mark read...). */
 export async function directBulkAction(
   page: Page,
   action: string

@@ -1,26 +1,11 @@
-// Bulk actions of the content grids (CMS pages, widgets, landing pages, the
-// blog, contact messages, imports, webhooks), used the way a merchant uses
-// them: open the grid on the test's own record, tick it, pick the action,
-// confirm it when the grid asks, and check what the grid shows after a reload.
+// R-BLK (content): bulk actions of the CMS page, widget, landing page, blog,
+// contact message, import and webhook grids. Second half of the #1261 safety
+// net; see 09. Approve / Mark spam (comments) and Mark read / unread / spam
+// (contact messages) do not ask for confirmation; their Delete does.
 //
-// The second half of the safety net for issue #1261 (the legacy alert,
-// components/common/modal/Alert.jsx, replaced by the UI kit's ConfirmDialog);
-// see 09-bulk-actions-catalog for the first half and the `test.fail()` cases.
-// Approve / Mark spam (comments) and Mark read / unread / spam (contact
-// messages) do not ask; their Delete does.
-//
-// Each test makes its own records with unique names (the admin REST API; the
-// comment and the contact message through the storefront's public POSTs, as a
-// visitor sends them) and opens its grid filtered to them. The webhook grid
-// has no filter: its test finds its row by the unique name. Not serial.
-//
-// R-BLK-20 is marked `test.fail()`: the blog category and post grids fail
-// hydration (KNOWN_BUGS.statusCellHydration), which R-BLK-13 and 14 allow.
-// It makes its own category and post, so it does not depend on other tests.
-//
-// Logins: none (the saved admin session; the public POSTs are not in the auth
-// tier). API calls: about 40 in all (set-up, one call per record per action),
-// well under the 120 a minute limit.
+// Records come from the admin REST API with unique names (the comment and the
+// contact message from the storefront's public POSTs). Not serial.
+// Logins: none. API calls: about 40, under the 120 a minute limit.
 import { request as playwrightRequest, type Page } from '@playwright/test';
 import { allowed, expect, test } from '../support/test';
 import { releaseStore, unique } from '../support/store';
@@ -391,7 +376,6 @@ test.describe('R-BLK content bulk actions', () => {
   });
 
   // Catches KNOWN_BUGS.statusCellHydration, which R-BLK-13 and 14 allow.
-  // Not a dialog test: it is here because those two tests need a catcher.
   test('R-BLK-20 The blog category and post grids hydrate without an error', async ({
     adminPage: page
   }) => {

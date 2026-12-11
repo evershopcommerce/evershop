@@ -1,27 +1,14 @@
-// Bulk actions of the catalog, customer, coupon and order grids, used the way
-// a merchant uses them: open the grid on the test's own record, tick it, pick
-// the action, confirm it in the alert, and check what the grid shows after a
-// reload.
+// R-BLK (catalog): bulk actions of the product, category, collection,
+// attribute, customer, coupon and order grids. Each test ticks its own
+// record, runs the action, confirms it and checks the grid after a reload.
 //
-// The safety net for issue #1261, which replaces the legacy alert
-// (components/common/modal/Alert.jsx, `openAlert`) with the UI kit's
-// ConfirmDialog. Every grid that confirms through it has a test here or in
-// 10-bulk-actions-content, and the helpers in support/grid.ts find the
-// confirmation either way. Two tests (R-BLK-08, R-BLK-09) are marked
-// `test.fail()`: they describe what the replacement must do (an accessible
-// alertdialog that Escape closes; an error toast when a request fails) and
-// fail on today's alert. The pull request of #1261 removes the markers.
-// R-BLK-07 is marked `test.fail()` for another bug (#1269): the order grid's
-// Mark as shipped sends no items, and the API answers 400.
+// Safety net for #1261 (the legacy alert replaced by the UI kit's
+// ConfirmDialog); the content grids are in 10. Marked `test.fail()`:
+// R-BLK-08 and 09 (what the replacement must do) and R-BLK-07 (#1269).
 //
-// Each test makes its own records through the REST API, with unique names,
-// and opens its grid filtered to them, so it works on a fresh store and on an
-// upgraded one, alone or after another test failed. Not serial.
-//
-// Logins: 1 of the 8 rate-limited auth POSTs (POST /api/customers in
-// R-BLK-05; the admin session is the saved one). API calls: about 45 in all
-// (set-up, one call per record per action, the order set-up's 5 to 10), well
-// under the 120 a minute limit.
+// Records come from the REST API with unique names. Not serial.
+// Logins: 1 of the 8 auth POSTs (R-BLK-05). API calls: about 45, under the
+// 120 a minute limit.
 import type { Page } from '@playwright/test';
 import { allowed, expect, test } from '../support/test';
 import { unique } from '../support/store';
@@ -305,10 +292,8 @@ test.describe('R-BLK catalog bulk actions', () => {
     });
 
     test('R-BLK-07 Orders: Mark as shipped', async ({ adminPage: page }) => {
-      // Known bug #1269: the grid posts no body to
-      // POST /api/orders/:id/shipments, whose payload schema requires `items`
-      // and `carrier` since the shipping-providers refactor (#929); the
-      // route answers 400 "must have required property 'items'".
+      // #1269: the grid posts no `items` to POST /api/orders/:id/shipments,
+      // which requires them since #929, so the route answers 400.
       test.fail(
         true,
         'order grid: Mark as shipped sends no items, the API answers 400 (#1269)'
