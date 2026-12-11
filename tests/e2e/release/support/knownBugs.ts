@@ -20,12 +20,25 @@ export const KNOWN_BUGS = {
     caughtBy: 'R-SMK-06 (visits /admin/products/new and /admin/widgets)'
   },
   /**
+   * The blog category and post grids wrap the shared `<Status>` cell
+   * (components/admin/Status.tsx, which renders its own <td>) in another
+   * <TableCell>: <td><td>. The HTML parser closes the outer cell, so the
+   * DOM no longer matches React's tree and hydration fails with error #418
+   * (blog/pages/admin/blogCategoryGrid/Grid.tsx and blogPostGrid/Grid.tsx).
+   * Same minified message as nestedButtonHydration: allowing one allows both.
+   */
+  statusCellHydration: {
+    message: /Minified React error #418/,
+    caughtBy: 'R-BLK-20 (opens /admin/blog/categories and /admin/blog/posts)'
+  },
+  /**
    * components/common/form/Editor.tsx seeds its first row with uuidv4() ids
    * inside useState, so the server and the browser make different ids;
    * hydration keeps the server's holder <div id>, and Editor.js cannot find
    * the holder it looks for. No description editor on /admin/categories/new,
    * /admin/pages/new, /admin/blog/posts/new (hidden on /admin/products/new,
-   * where the #418 error makes React re-render on the client). Since 2.2.1.
+   * where the #418 error makes React re-render on the client, but not on
+   * /admin/products/new?duplicate=…, found by R-BLK-01). Since 2.2.1.
    */
   editorHolderMissing: {
     message: /element with ID «c__[0-9a-f-]+» is missing/,
