@@ -1,0 +1,301 @@
+Customer addresses,عناوين العملاء
+categories,الفئات
+products,المنتجات
+customers,العملاء
+customer addresses,عناوين العملاء
+Create and update,إنشاء وتحديث
+Only create,إنشاء فقط
+Only update,تحديث فقط
+Uploading,جارٍ الرفع
+Uploaded,تم الرفع
+Checking,جارٍ التحقق
+Checked,تم التحقق
+Starting,جارٍ البدء
+Importing,جارٍ الاستيراد
+Stopped,متوقف
+Interrupted,منقطع
+Another import is running. Only one import runs at a time.,عملية استيراد أخرى قيد التشغيل. لا يمكن تشغيل أكثر من عملية استيراد في الوقت نفسه.
+There is another unfinished import of this type. Close it first.,توجد عملية استيراد أخرى من هذا النوع لم تكتمل. أغلقها أولًا.
+The file still has errors. Fix them and check again.,ما زال الملف يحتوي على أخطاء. صحّحها وأعد التحقق.
+The import is not in a state where this can be done. The page shows its current state.,لا يمكن تنفيذ هذا الإجراء في الحالة الحالية للاستيراد. تعرض الصفحة حالته الحالية.
+There is no file with errors to download for this import.,لا يوجد ملف يحتوي على أخطاء لتنزيله لهذا الاستيراد.
+This import no longer exists.,لم يعد هذا الاستيراد موجودًا.
+The page could not reach the server. Try again.,تعذّر على الصفحة الوصول إلى الخادم. حاول مرة أخرى.
+by ${name},بواسطة ${name}
+A ${what} import is running. Start this one when it finishes.,عملية استيراد ${what} قيد التشغيل. ابدأ هذه العملية عند انتهائها.
+There is another ${what} import that is not finished. Close it before you resume this one.,توجد عملية استيراد أخرى من نوع ${what} لم تكتمل. أغلقها قبل استئناف هذه العملية.
+Canceling: the import stops after the row it is working on.,جارٍ الإلغاء: يتوقف الاستيراد بعد الصف الذي يعمل عليه.
+"The import has not started yet. If this stays, the store's background process may not be running.",لم يبدأ الاستيراد بعد. إذا استمرت هذه الحالة، فقد لا تكون عملية الخلفية الخاصة بالمتجر قيد التشغيل.
+Slowing down so the store stays fast...,جارٍ التباطؤ للحفاظ على سرعة المتجر...
+This check ran while a ${what} import was running. Check again when it has finished.,أُجري هذا التحقق أثناء تشغيل عملية استيراد ${what}. أعد التحقق بعد انتهائها.
+"The file was checked again when the import was about to start, and new problems were found.",أُعيد التحقق من الملف عند قرب بدء الاستيراد، وتم العثور على مشكلات جديدة.
+"The web addresses (links) of the items you imported are still being set up in the background. For a large file this can take a few minutes. If a page does not open yet, try again later. ${count} of these addresses were missing when the import ended and are being set up now.",عناوين الويب (الروابط) للعناصر التي استوردتها ما زالت تُجهَّز في الخلفية. قد يستغرق ذلك بضع دقائق مع الملفات الكبيرة. إذا لم تفتح صفحة بعد، فحاول لاحقًا. ${count} من هذه الروابط كانت مفقودة عند انتهاء الاستيراد وجارٍ تجهيزها الآن.
+"The web addresses (links) of the items you imported are still being set up in the background. For a large file this can take a few minutes. If a page does not open yet, try again later.",عناوين الويب (الروابط) للعناصر التي استوردتها ما زالت تُجهَّز في الخلفية. قد يستغرق ذلك بضع دقائق مع الملفات الكبيرة. إذا لم تفتح صفحة بعد، فحاول لاحقًا.
+Created ${created} - Updated ${updated} - Failed ${failed} - Skipped ${skipped},تم الإنشاء ${created} - تم التحديث ${updated} - فشل ${failed} - تم التخطي ${skipped}
+"The file is still being uploaded. If the upload stops, it is deleted after 10 minutes.",ما زال الملف يُرفع. إذا توقف الرفع، فسيُحذف الملف بعد 10 دقائق.
+Waiting for the check to start...,في انتظار بدء التحقق...
+Checking the rows against the store...,جارٍ التحقق من الصفوف مقابل بيانات المتجر...
+Reading the rows...,جارٍ قراءة الصفوف...
+You can leave this page. The check continues on the server.,يمكنك مغادرة هذه الصفحة. يستمر التحقق على الخادم.
+The check found ${errors} errors and ${warnings} warnings in ${total} rows.,نتيجة التحقق من الصفوف (عددها: ${total}): عدد الأخطاء ${errors}، وعدد التحذيرات ${warnings}.
+Fix them to continue: the import starts only on a clean file.,صحّحها للمتابعة: لا يبدأ الاستيراد إلا على ملف خالٍ من الأخطاء.
+"All ${total} rows are valid: ${create} to create, ${update} to update, ${warnings} warnings.",جميع الصفوف صالحة (عددها: ${total}): ${create} للإنشاء، و${update} للتحديث، وعدد التحذيرات ${warnings}.
+Starting...,جارٍ البدء...
+Resuming...,جارٍ الاستئناف...
+Checking the file again before the import...,جارٍ إعادة التحقق من الملف قبل الاستيراد...
+"If new problems are found, nothing is written.",إذا وُجدت مشكلات جديدة، فلن يُكتب أي شيء.
+Importing... ${done} of ${total} rows,جارٍ الاستيراد... الصفوف المعالَجة: ${done} من أصل ${total}
+Done.,تم.
+Stopped after ${failed} failed rows (${done} of ${total} rows done).,توقف الاستيراد بعد تعذّر استيراد عدد من الصفوف (${failed}). عدد الصفوف المعالَجة: ${done} من أصل ${total}.
+"Fix the cause, then resume: the failed rows are tried again and the import continues.",عالج السبب ثم استأنف العملية: ستُعاد محاولة استيراد الصفوف التي تعذّر استيرادها، ثم يتابع الاستيراد.
+The import stopped before it finished. ${done} rows were done.,توقف الاستيراد قبل اكتماله. عدد الصفوف المعالَجة: ${done}.
+Resume continues at the last saved row.,يستأنف الاستيراد من آخر صف محفوظ.
+The job could not run.,تعذّر تشغيل المهمة.
+Canceled after ${done} rows.,أُلغي الاستيراد بعد معالجة عدد من الصفوف (${done}).
+Progress,التقدم
+Start import,بدء الاستيراد
+Resume,استئناف
+Check again,تحقق مرة أخرى
+Upload a new file,رفع ملف جديد
+Download file with errors,تنزيل الملف الذي يحتوي على أخطاء
+The page could not reach the server. It shows the last state it knew and will try again.,تعذّر على الصفحة الوصول إلى الخادم. تعرض آخر حالة كانت معروفة وستحاول مرة أخرى.
+Problems,المشكلات
+Problems by type:,المشكلات حسب النوع:
+Severity,الخطورة
+All severities,كل مستويات الخطورة
+Errors,الأخطاء
+Warnings,التحذيرات
+All types,كل الأنواع
+Column,العمود
+Row,الصف
+Problem,المشكلة
+There is no problem to display.,لا توجد مشكلة لعرضها.
+More problems exist than are listed.,توجد مشكلات أكثر مما هو معروض.
+Page ${page} of ${pages},الصفحة ${page} من ${pages}
+The import was deleted.,تم حذف الاستيراد.
+Delete this import?,هل تريد حذف هذا الاستيراد؟
+Cancel this import?,هل تريد إلغاء هذا الاستيراد؟
+The file and the list of problems are deleted. The rows already imported stay in the store.,سيُحذف الملف وقائمة المشكلات. ستبقى الصفوف المستوردة مسبقًا في المتجر.
+The import stops after the row it is working on. The rows already imported stay in the store.,سيتوقف الاستيراد بعد الصف الذي يعمل عليه. ستبقى الصفوف المستوردة مسبقًا في المتجر.
+Keep it,الاحتفاظ به
+Cancel the import,إلغاء الاستيراد
+Import,استيراد
+"An import of this type is running. Upload a new file when it finishes, or cancel it.",عملية استيراد من هذا النوع قيد التشغيل. ارفع ملفًا جديدًا عند انتهائها، أو ألغِها.
+The file is larger than ${max}.,حجم الملف أكبر من ${max}.
+The upload did not finish. Check your connection and try again.,لم يكتمل الرفع. تحقق من اتصالك وحاول مرة أخرى.
+Someone,شخص ما
+"A ${what} import is running (${percent}%). You can upload a new file when it finishes, or cancel it.",عملية استيراد ${what} قيد التشغيل (${percent}%). يمكنك رفع ملف جديد عند انتهائها، أو إلغاؤها.
+"There is an unfinished ${what} import (${file}, ${state}, uploaded by ${name} at ${time}). A new upload replaces it.",توجد عملية استيراد ${what} غير مكتملة (${file}، ${state}، رفعها ${name} في ${time}). سيحل الرفع الجديد محلها.
+A ${what} import was stopped after ${rows} rows. Uploading closes it; the rows already written stay.,توقفت عملية استيراد ${what} بعد معالجة عدد من الصفوف (${rows}). يؤدي رفع ملف جديد إلى إغلاقها، وتبقى الصفوف التي سبق حفظها.
+A ${what} import was interrupted after ${rows} rows. Uploading closes it; the rows already written stay.,انقطعت عملية استيراد ${what} بعد معالجة عدد من الصفوف (${rows}). يؤدي رفع ملف جديد إلى إغلاقها، وتبقى الصفوف التي سبق حفظها.
+Replace the earlier upload?,هل تريد استبدال الملف المرفوع سابقًا؟
+${name} uploaded ${file} at ${time}. Uploading replaces it. Continue?,رفع ${name} الملف ${file} في ${time}. الرفع الجديد يستبدله. هل تريد المتابعة؟
+Close the earlier import?,هل تريد إغلاق الاستيراد السابق؟
+Continue?,هل تريد المتابعة؟
+The file is empty.,الملف فارغ.
+What do you want to import?,ماذا تريد أن تستورد؟
+Open it,فتحه
+If a record already exists,إذا كان السجل موجودًا مسبقًا
+Template,القالب
+Download the ${what} template (CSV),تنزيل قالب ${what} (CSV)
+File,الملف
+Choose a CSV file...,اختر ملف CSV...
+No file chosen,لم يتم اختيار ملف
+Check that image URLs can be reached while validating (slower),التحقق من إمكانية الوصول إلى روابط الصور أثناء التحقق (أبطأ)
+Finishing the upload...,جارٍ إنهاء الرفع...
+The page must stay open until the upload ends.,يجب أن تبقى الصفحة مفتوحة حتى انتهاء الرفع.
+Cancel the upload,إلغاء الرفع
+Upload and validate,الرفع والتحقق
+"Tip: import in this order - categories, products, customers, addresses.",نصيحة: استورد بهذا الترتيب - الفئات، المنتجات، العملاء، العناوين.
+New import,استيراد جديد
+Rows,الصفوف
+"No import yet. Upload a CSV file to import products, categories, customers or customer addresses.",لا توجد عمليات استيراد بعد. ارفع ملف CSV لاستيراد المنتجات أو الفئات أو العملاء أو عناوين العملاء.
+${count} imports could not be deleted. They may have started.,تعذّر حذف ${count} من عمليات الاستيراد. ربما بدأ تشغيلها.
+Delete the selected imports?,هل تريد حذف عمليات الاستيراد المحددة؟
+Their files and lists of problems are deleted. The rows already imported stay in the store.,ستُحذف ملفاتها وقوائم مشكلاتها. ستبقى الصفوف المستوردة مسبقًا في المتجر.
+"""${1}"" is no longer an option of the attribute ""${2}"".",«${1}» لم يعد خيارًا من السمة «${2}».
+"""${1}"" is not an option of the attribute ""${2}"".",«${1}» ليس خيارًا من السمة «${2}».
+"""${1}"" matches ${2} options of the attribute ""${3}"".",«${1}» يطابق ${2} من خيارات السمة «${3}».
+"""${1}"" matches ${2} options of the attribute ""${3}"". Rename them so that each text is unique.",«${1}» يطابق ${2} من خيارات السمة «${3}». أعد تسميتها بحيث يكون كل نص فريدًا.
+(and ${1} more),(العدد الإضافي: ${1})
+(more problems not listed),(توجد مشكلات أخرى غير معروضة)
+"A quote character ("") that opens in row ${1} is never closed. A quote inside a cell must be written twice ("""") and a cell that holds a comma, a quote or a line break must be wrapped in quotes.","علامة الاقتباس ("") التي تُفتح في الصف ${1} لا تُغلق أبدًا. يجب كتابة علامة الاقتباس داخل الخلية مرتين ("""")، ويجب وضع الخلية التي تحتوي على فاصلة أو علامة اقتباس أو فاصل سطر بين علامتي اقتباس."
+"A value of the category ""${1}"" is already used by another record.",القيمة الخاصة بالفئة «${1}» مستخدمة بالفعل في سجل آخر.
+"A value of the customer ""${1}"" is already used by another record.",القيمة الخاصة بالعميل «${1}» مستخدمة بالفعل في سجل آخر.
+"A value of the product ""${1}"" is already used by another record.",القيمة الخاصة بالمنتج «${1}» مستخدمة بالفعل في سجل آخر.
+A variant group has at most ${1} axes.,الحد الأقصى لعدد المحاور في مجموعة المتغيّرات هو ${1}.
+"Column ${1} has no name, so its values are not read.",العمود ${1} ليس له اسم، لذلك لا تُقرأ قيمه.
+"Give either a password or a password_hash, not both.",أدخل إما password أو password_hash، وليس الاثنين معًا.
+"Row ${1} already makes an address of ""${2}"" the default one. The last one in the file wins.",يعيّن الصف ${1} بالفعل عنوانًا افتراضيًا للعميل «${2}». يُعتمد آخر صف يعيّن عنوانًا افتراضيًا لهذا العميل.
+"Row ${1} has ${2} cells but the header has ${3}. A cell that holds a comma, a quote or a line break must be wrapped in quotes.",عدد الخلايا في الصف ${1} هو ${2}، بينما عددها في صف الترويسة هو ${3}. يجب وضع الخلية التي تحتوي على فاصلة أو علامة اقتباس أو فاصل سطر بين علامتي اقتباس.
+Row ${1} has no email. A customer is identified by the e-mail address.,الصف ${1} لا يحتوي على بريد إلكتروني. يتم تحديد العميل بعنوان البريد الإلكتروني.
+Row ${1} has no email. An address belongs to the customer with that e-mail address.,الصف ${1} لا يحتوي على بريد إلكتروني. ينتمي العنوان إلى العميل صاحب عنوان البريد الإلكتروني هذا.
+Row ${1} has no sku. A product is identified by its sku.,الصف ${1} لا يحتوي على SKU. يتم تحديد المنتج بالـ SKU الخاص به.
+Row ${1} has no url_key and no name to make one from.,لا يحتوي الصف ${1} على url_key ولا على اسم يمكن استخدامه لإنشاء url_key.
+Row ${1} is an example row of the template (${2}) and is skipped.,الصف ${1} هو صف مثال في القالب (${2}) ويتم تخطيه.
+Row ${1} is larger than ${2} bytes.,حجم الصف ${1} أكبر من ${2} بايت.
+"Row ${1} is larger than ${2} bytes. A quote character ("") that opens in it is probably never closed. A quote inside a cell must be written twice ("""") and a cell that holds a comma, a quote or a line break must be wrapped in quotes.","حجم الصف ${1} أكبر من ${2} بايت. على الأرجح لن تُغلق علامة الاقتباس ("") التي فُتحت فيه أبدًا. يجب كتابة علامة الاقتباس داخل الخلية مرتين ("""")، ويجب وضع الخلية التي تحتوي على فاصلة أو علامة اقتباس أو فاصل سطر بين علامتي اقتباس."
+"Row ${1} was skipped because its parent ""${2}"" could not be saved.",تم تخطي الصف ${1} بسبب تعذّر حفظ الفئة الأم «${2}».
+"Row ${1} was skipped because the first member of the variant group ""${2}"" could not be saved.",تم تخطي الصف ${1} لأن العضو الأول في مجموعة المتغيّرات «${2}» تعذّر حفظه.
+Stopped after ${1} failed rows.,توقف الاستيراد بعد تعذّر استيراد عدد من الصفوف (${1}).
+"The ${1} ""${2}"" does not exist in the store.",${1} «${2}» غير موجود في المتجر.
+"The ${1} ""${2}"" is already used by another category.",${1} «${2}» مستخدم بالفعل في فئة أخرى.
+"The ${1} ""${2}"" is already used by another customer.",${1} «${2}» مستخدم بالفعل من عميل آخر.
+"The ${1} ""${2}"" is no longer in the store.",${1} «${2}» لم يعد موجودًا في المتجر.
+"The ${1} ""${2}"" matches ${3} records, so it is not clear which is meant.",عدد السجلات المطابقة لـ${1} «${2}» هو ${3}، لذا لا يتضح السجل المقصود.
+"The ${1} ""${2}"" matches ${3} records. Rename them so that the name is unique.",عدد السجلات المطابقة لـ${1} «${2}» هو ${3}. أعد تسميتها بحيث يكون لكل سجل اسم فريد.
+"The address of ""${1}"" could not be saved: ${2}",تعذّر حفظ عنوان «${1}»: ${2}
+"The attribute ""${1}"" has the type ""${2}"", which the import cannot write.",السمة «${1}» من النوع «${2}»، ولا يستطيع الاستيراد الكتابة إليه.
+"The attribute ""${1}"" is no longer in the store.",السمة «${1}» لم تعد موجودة في المتجر.
+"The attribute ""${1}"" is not linked to the attribute group of the product ""${2}"", so its value would be removed.",السمة «${1}» غير مرتبطة بمجموعة سمات المنتج «${2}»، لذلك ستُحذف قيمتها.
+"The attribute ""${1}"" is required for the attribute group of the product ""${2}"" and has no value.",السمة «${1}» مطلوبة لمجموعة سمات المنتج «${2}» ولا تحتوي على قيمة.
+"The axes of the variant group ""${1}"" differ from those of row ${2}. Every row of a group names the same axes.",محاور مجموعة المتغيّرات «${1}» تختلف عن محاور الصف ${2}. يجب أن يحمل كل صف في المجموعة المحاور نفسها.
+"The axis ""${1}"" is listed twice.",المحور «${1}» مدرج مرتين.
+"The axis ""${1}"" of the variant group ""${2}"" is not an attribute of the store.",المحور «${1}» في مجموعة المتغيّرات «${2}» ليس سمة من سمات المتجر.
+"The axis ""${1}"" of the variant group ""${2}"" is not linked to the attribute group of the products.",المحور «${1}» في مجموعة المتغيّرات «${2}» غير مرتبط بمجموعة سمات المنتجات.
+"The axis ""${1}"" of the variant group ""${2}"" must be an attribute of type select.",يجب أن يكون المحور «${1}» في مجموعة المتغيّرات «${2}» سمةً من نوع select.
+"The category ""${1}"" already exists, and this import only creates new ones.",الفئة «${1}» موجودة بالفعل، وهذا الاستيراد ينشئ فئات جديدة فقط.
+"The category ""${1}"" could not be saved: ${2}",تعذّر حفظ الفئة «${1}»: ${2}
+"The category ""${1}"" does not exist, and this import only updates existing ones.",الفئة «${1}» غير موجودة، وهذا الاستيراد يحدّث الفئات الموجودة فقط.
+"The category ""${1}"" is no longer a category of the store.",الفئة «${1}» لم تعد فئة من فئات المتجر.
+"The category ""${1}"" is not a category of the store.",الفئة «${1}» ليست من فئات المتجر.
+"The column ""${1}"" appears more than once (columns ${2}).",العمود «${1}» يظهر أكثر من مرة (الأعمدة ${2}).
+"The column ""${1}"" appears more than once (columns ${2}, and ${3} more).",يظهر العمود «${1}» أكثر من مرة (الأعمدة ${2}، وعدد الأعمدة الإضافية: ${3}).
+"The column ""${1}"" is ignored for ""${2}"", who is already a customer: an import never changes a password.",يُتجاهل العمود «${1}» لـ «${2}»، وهو عميل بالفعل: لا يغيّر الاستيراد كلمة المرور أبدًا.
+"The column ""${1}"" is not a column of the categories file and is ignored.",العمود «${1}» ليس من أعمدة ملف الفئات، ويُتجاهل.
+"The column ""${1}"" is not a column of the customer addresses file and is ignored.",العمود «${1}» ليس من أعمدة ملف عناوين العملاء، ويُتجاهل.
+"The column ""${1}"" is not a column of the customers file and is ignored.",العمود «${1}» ليس من أعمدة ملف العملاء، ويُتجاهل.
+"The column ""${1}"" is not a column of the products file and is ignored.",العمود «${1}» ليس من أعمدة ملف المنتجات، ويُتجاهل.
+"The column ""${1}"" names a custom field that does not exist for categories. Create the definition first.",العمود «${1}» يشير إلى حقل مخصص غير موجود للفئات. أنشئ التعريف أولًا.
+"The column ""${1}"" names a custom field that does not exist for customers. Create the definition first.",العمود «${1}» يشير إلى حقل مخصص غير موجود للعملاء. أنشئ التعريف أولًا.
+"The column ""${1}"" names a custom field that does not exist for products. Create the definition first.",العمود «${1}» يشير إلى حقل مخصص غير موجود للمنتجات. أنشئ التعريف أولًا.
+"The column ""${1}"" names an attribute that does not exist. Create the attribute first.",العمود «${1}» يشير إلى سمة غير موجودة. أنشئ السمة أولًا.
+"The country ""${1}"" is not a country code the store knows (two letters, such as US).",القيمة «${1}» ليست رمز دولة يتعرّف عليه المتجر (حرفان، مثل US).
+"The custom field ""${1}"" is required and ""${2}"" has no value for it.",الحقل المخصص «${1}» مطلوب، و«${2}» لا يحتوي على قيمة له.
+"The customer ""${1}"" already exists, and this import only creates new ones.",العميل «${1}» موجود بالفعل، وعملية الاستيراد هذه مخصّصة لإنشاء عملاء جدد فقط.
+"The customer ""${1}"" could not be saved: ${2}",تعذّر حفظ العميل «${1}»: ${2}
+"The customer ""${1}"" does not exist, and this import only updates existing ones.",العميل «${1}» غير موجود، وهذا الاستيراد يحدّث العملاء الموجودين فقط.
+"The customer ""${1}"" was created, but the custom fields could not be saved: ${2}. Importing the file again completes it.",تم إنشاء العميل «${1}»، لكن تعذّر حفظ الحقول المخصصة: ${2}. استيراد الملف مرة أخرى يُكمل العملية.
+"The customer ""${1}"" was updated, but the custom fields could not be saved: ${2}. Importing the file again completes it.",تم تحديث العميل «${1}»، لكن تعذّر حفظ الحقول المخصصة: ${2}. استيراد الملف مرة أخرى يُكمل العملية.
+"The customer group ""${1}"" is no longer a group of the store.",مجموعة العملاء «${1}» لم تعد مجموعة من مجموعات المتجر.
+"The customer group ""${1}"" is not a group of the store.",مجموعة العملاء «${1}» ليست من مجموعات المتجر.
+"The customer group ""${1}"" matches ${2} groups, so it is not clear which is meant.",عدد مجموعات العملاء المطابقة لـ«${1}» هو ${2}، لذا لا تتضح المجموعة المقصودة.
+"The e-mail ""${1}"" is already used in row ${2} (letter case does not matter). Each customer can appear once in a file.",البريد الإلكتروني «${1}» مستخدم بالفعل في الصف ${2} (حالة الأحرف لا تهم). يمكن أن يظهر كل عميل مرة واحدة في الملف.
+"The e-mail ""${1}"" matches ${2} customers of the store that differ only in letter case, so it is not clear which is meant.",البريد الإلكتروني «${1}» يطابق ${2} من عملاء المتجر يختلفون في حالة الأحرف فقط، لذا لا يتضح المقصود.
+"The event process is not draining: more than ${1} events were waiting for ${2} minutes. Find out why events are not processed, then resume the import.",لا تُعالَج الأحداث المنتظرة في قائمة الانتظار: تجاوز عدد الأحداث التي بقيت قيد الانتظار ${1}، وبلغت مدة انتظارها بالدقائق ${2}. تحقّق من سبب عدم معالجة الأحداث، ثم استأنف الاستيراد.
+"The extra field ""${1}"" is not registered for the country ${2}.",الحقل الإضافي «${1}» غير مسجّل للدولة ${2}.
+The file has a header row but no data rows.,يحتوي الملف على صف ترويسة دون صفوف بيانات.
+The file has more than ${1} data rows. Split it into smaller files.,يتجاوز عدد صفوف البيانات في الملف ${1}. قسّم الملف إلى ملفات أصغر.
+"The file has no ""email"" column. A customer is identified by the e-mail address.",الملف لا يحتوي على عمود «email». يتم تحديد العميل بعنوان البريد الإلكتروني.
+"The file has no ""email"" column. An address belongs to the customer with that e-mail address.",الملف لا يحتوي على عمود «email». ينتمي العنوان إلى العميل صاحب عنوان البريد الإلكتروني هذا.
+"The file has no ""sku"" column. A product is identified by its sku.",الملف لا يحتوي على عمود «sku». يتم تحديد المنتج بالـ SKU الخاص به.
+"The file has no ""url_key"" column. A category is identified by its url_key.",الملف لا يحتوي على عمود «url_key». يتم تحديد الفئة بالـ url_key الخاص بها.
+"The file has problems that were not there when it was checked, so nothing was written. See the problems, then check again.",يحتوي الملف على مشكلات لم تكن موجودة عند التحقق منه، لذلك لم يُكتب أي شيء. اطّلع على المشكلات ثم أعد التحقق.
+The file is empty. It needs a header row and at least one data row.,الملف فارغ. يحتاج إلى صف ترويسة وصف بيانات واحد على الأقل.
+"The file is not valid UTF-8 text. Save it as ""CSV UTF-8 (Comma delimited)"".",الملف ليس نصًا صالحًا بترميز UTF-8. احفظه بصيغة «CSV UTF-8 (Comma delimited)».
+"The file is saved as UTF-16 (""Unicode Text""). Save it as ""CSV UTF-8 (Comma delimited)"" instead.",الملف محفوظ بترميز UTF-16 («Unicode Text»). احفظه بصيغة «CSV UTF-8 (Comma delimited)» بدلًا من ذلك.
+"The header row is a single column that contains a semicolon (;). The file must be comma-separated: save it as ""CSV (Comma delimited)"".",صف الترويسة عمود واحد يحتوي على فاصلة منقوطة (;). يجب أن يكون الملف مفصولًا بفواصل: احفظه بصيغة «CSV (Comma delimited)».
+"The header row is a single column that contains a tab. The file must be comma-separated: save it as ""CSV (Comma delimited)"".",صف الترويسة عمود واحد يحتوي على tab. يجب أن يكون الملف مفصولًا بفواصل: احفظه بصيغة «CSV (Comma delimited)».
+The image address is given twice in this cell and is used once.,عنوان الصورة مكتوب مرتين في هذه الخلية وسيُستخدم مرة واحدة.
+"The image in column ""${1}"" ${2}",الصورة في العمود «${1}» ${2}
+The import stopped because of an error: ${1},توقف الاستيراد بسبب خطأ: ${1}
+The import was interrupted by an error of the database: ${1}. Resume it.,انقطع الاستيراد بسبب خطأ في قاعدة البيانات: ${1}. استأنفه.
+The import worker could not start: ${1},تعذّر بدء عامل الاستيراد: ${1}
+"The members of the stored variant group of ""${1}"" have another package than the one of the file.",أعضاء مجموعة المتغيّرات المحفوظة لـ «${1}» لهم حزمة مختلفة عن حزمة الملف.
+"The members of the variant group ""${1}"" are in different variant groups in the store now. The import never moves a product between groups.",أعضاء مجموعة المتغيّرات «${1}» موجودون الآن في مجموعات متغيّرات مختلفة في المتجر. لا ينقل الاستيراد المنتج بين المجموعات أبدًا.
+"The new category ""${1}"" needs a value in column ""${2}"".",الفئة الجديدة «${1}» تحتاج إلى قيمة في العمود «${2}».
+"The new customer ""${1}"" needs a value in column ""full_name"".",العميل الجديد «${1}» يحتاج إلى قيمة في العمود «full_name».
+"The new product ""${1}"" needs a value in column ""${2}"".",المنتج الجديد «${1}» يحتاج إلى قيمة في العمود «${2}».
+"The old address ""${1}"" is already a redirect of another record.",العنوان القديم «${1}» هو بالفعل إعادة توجيه لسجل آخر.
+"The old address ""${1}"" is already given in row ${2}. A path can redirect from one product only.",العنوان القديم «${1}» مذكور بالفعل في الصف ${2}. يمكن أن يُعيد المسار التوجيه من منتج واحد فقط.
+"The old address ""${1}"" is the address of a page of the store, so the redirect would never be used.",العنوان القديم «${1}» هو عنوان صفحة من صفحات المتجر، لذا لن تُستخدم إعادة التوجيه أبدًا.
+"The parent ""${1}"" is no longer a category of the store.",الفئة الأم «${1}» لم تعد فئة من فئات المتجر.
+"The parent ""${1}"" is not a category of the store or of this file.",الفئة الأم «${1}» ليست فئة من فئات المتجر أو من هذا الملف.
+The parent would make a loop: ${1}. A category cannot be its own ancestor.,الفئة الأم ستُنشئ حلقة: ${1}. لا يمكن أن تكون الفئة سلفًا لنفسها.
+"The password is ""(hidden)"", which is what the file with errors shows instead of a password. Type the password again, or leave the cell empty.",كلمة المرور هي «(hidden)»، وهي القيمة التي يعرضها الملف الذي يحتوي على أخطاء بدلًا من كلمة المرور. اكتب كلمة المرور مرة أخرى، أو اترك الخلية فارغة.
+"The product ""${1}"" ${2}: ${3}. Run the import again to complete it.",المنتج «${1}» ${2}: ${3}. شغّل الاستيراد مرة أخرى لإكماله.
+"The product ""${1}"" already exists, and this import only creates new ones.",المنتج «${1}» موجود بالفعل، وهذا الاستيراد ينشئ منتجات جديدة فقط.
+"The product ""${1}"" changes its attribute group; the values of ${2} are removed because the new group does not contain them.",المنتج «${1}» يغيّر مجموعة سماته؛ ستُحذف قيم ${2} لأن المجموعة الجديدة لا تحتويها.
+"The product ""${1}"" could not be saved: ${2}",تعذّر حفظ المنتج «${1}»: ${2}
+"The product ""${1}"" does not exist, and this import only updates existing ones.",المنتج «${1}» غير موجود، وهذا الاستيراد يحدّث المنتجات الموجودة فقط.
+"The product ""${1}"" has a different ${2} from the first member of the variant group ""${3}"" (row ${4}). All members must have the same.",المنتج «${1}» له ${2} مختلف عن العضو الأول في مجموعة المتغيّرات «${3}» (الصف ${4}). يجب أن يكون لجميع الأعضاء القيمة نفسها.
+"The product ""${1}"" has the same values for the axes (${2}) as ""${3}"" in the variant group ""${4}"". A storefront would show two identical choices.",تتطابق قيم المحاور (${2}) للمنتجين «${1}» و«${3}» في مجموعة المتغيّرات «${4}». سيعرض المتجر خيارين متطابقين.
+"The product ""${1}"" is a member of a stored variant group, so its attribute group cannot change alone. Change it for every member, with the column variant_group.",المنتج «${1}» عضو في مجموعة متغيّرات محفوظة، لذا لا يمكن تغيير مجموعة سماته وحدها. غيّرها لجميع الأعضاء، باستخدام العمود variant_group.
+"The product ""${1}"" is a member of the variant group ""${2}"" and needs a value for its axis ""${3}"".",المنتج «${1}» عضو في مجموعة المتغيّرات «${2}» ويحتاج إلى قيمة لمحوره «${3}».
+"The product ""${1}"" is in another stored variant group than the member in row ${2}. The import never moves a product from one group to another.",ينتمي المنتج «${1}» إلى مجموعة متغيّرات محفوظة تختلف عن المجموعة التي ينتمي إليها المنتج في الصف ${2}. لا ينقل الاستيراد المنتج من مجموعة إلى أخرى أبدًا.
+"The product ""${1}"" is shipped and has no package, and the store has no default package. Write a package.",المنتج «${1}» يُشحن ولا يملك حزمة، ولا توجد حزمة افتراضية في المتجر. أدخل حزمة.
+"The product ""${1}"" is shipped, has no package, and the store has no default package.",المنتج «${1}» يُشحن ولا يملك حزمة، ولا توجد حزمة افتراضية في المتجر.
+"The product ""${1}"" needs no shipping, so its ${2} is not stored.",المنتج «${1}» لا يحتاج إلى شحن، لذلك لا يُحفظ ${2} الخاص به.
+"The rows of the variant group ""${1}"" are not next to each other. Put them together in the file.",صفوف مجموعة المتغيّرات «${1}» غير متجاورة. اجمعها معًا في الملف.
+"The sku ""${1}"" is already used by another product.",الـ SKU «${1}» مستخدم بالفعل من منتج آخر.
+"The sku ""${1}"" is already used in row ${2}. Each product can appear once in a file.",الـ SKU «${1}» مستخدم بالفعل في الصف ${2}. يمكن أن يظهر كل منتج مرة واحدة في الملف.
+"The stored variant group of ""${1}"" belongs to another attribute group than the one of the file.",مجموعة المتغيّرات المحفوظة لـ «${1}» تنتمي إلى مجموعة سمات غير المجموعة الموجودة في الملف.
+"The stored variant group of ""${1}"" has the axes ${2}, and the file says ${3}.",مجموعة المتغيّرات المحفوظة لـ «${1}» لها المحاور ${2}، والملف يذكر ${3}.
+The uploaded file is damaged. Upload it again.,الملف المرفوع تالف. ارفعه مرة أخرى.
+"The url_key ""${1}"" is already used by the product with the sku ""${2}"".",الـ url_key «${1}» مستخدم بالفعل من المنتج ذي الـ SKU «${2}».
+"The url_key ""${1}"" is already used in row ${2}. Each category can appear once in a file.",الـ url_key «${1}» مستخدم بالفعل في الصف ${2}. يمكن أن تظهر كل فئة مرة واحدة في الملف.
+"The url_key ""${1}"" is already used in row ${2}. Each url_key can be used once in a file.",الـ url_key «${1}» مستخدم بالفعل في الصف ${2}. يمكن استخدام كل url_key مرة واحدة في الملف.
+"The url_key ""${1}"" is the address of a page of the store or a language code, so a category cannot use it.",الـ url_key «${1}» هو عنوان صفحة في المتجر أو رمز لغة، لذلك لا يمكن للفئة استخدامه.
+"The url_key ""${1}"" is the address of a page of the store or a language code, so a product cannot use it.",الـ url_key «${1}» هو عنوان صفحة في المتجر أو رمز لغة، لذلك لا يمكن للمنتج استخدامه.
+"The url_key ""${1}"" made from the name is already used in row ${2}. Write a different url_key.",الـ url_key «${1}» المُنشأ من الاسم مستخدم بالفعل في الصف ${2}. اكتب url_key مختلفًا.
+"The url_key cannot be made from the name of the product ""${1}"".",لا يمكن إنشاء url_key من اسم المنتج «${1}».
+"The url_key is blank and cannot be made from the name, because it has no Latin letters or digits. Write a url_key.",الـ url_key فارغ ولا يمكن إنشاؤه من الاسم لأنه لا يحتوي على أحرف لاتينية أو أرقام. اكتب url_key.
+The url_key is blank and the one made from the name would be longer than ${1} characters. Write a url_key.,حقل url_key فارغ، وسيتجاوز عدد أحرف القيمة المُنشأة من الاسم ${1}. أدخل قيمة لحقل url_key.
+"The url_key of the product ""${1}"" is already used by another product.",الـ url_key الخاص بالمنتج «${1}» مستخدم بالفعل من منتج آخر.
+"The value in column ""${1}"" ${2}",القيمة في العمود «${1}» ${2}
+"The value in column ""${1}"" contains a NUL character (U+0000), which cannot be stored.",القيمة في العمود «${1}» تحتوي على حرف NUL (U+0000)، ولا يمكن حفظه.
+"The value in column ""${1}"" is longer than ${2} characters.",يتجاوز عدد أحرف القيمة في العمود «${1}» الحد الأقصى البالغ ${2}.
+"The value in column ""${1}"" is not valid: ${2}",القيمة في العمود «${1}» غير صالحة: ${2}
+"The value in column ""password"" is refused by the password rules of the store: ${1}.",القيمة في عمود «password» مرفوضة وفق قواعد كلمات المرور في المتجر: ${1}.
+"The value in column ""url_key"" must use only lowercase letters, digits and single hyphens, and be 1 to 255 characters (for example classic-tee).",يجب أن تتكوّن قيمة عمود «url_key» من أحرف إنجليزية صغيرة وأرقام وشرطات غير متتالية فقط، وأن يتراوح طولها بين 1 و255 حرفًا (مثال: classic-tee).
+"The value in column ""url_key"" must use only lowercase letters, digits and single hyphens, and be 1 to 255 characters (for example women-shoes).",يجب أن تتكوّن قيمة عمود «url_key» من أحرف إنجليزية صغيرة وأرقام وشرطات غير متتالية فقط، وأن يتراوح طولها بين 1 و255 حرفًا (مثال: women-shoes).
+"The variant group ""${1}"" needs variant_axes: the attributes its products differ by, such as color|size.",مجموعة المتغيّرات «${1}» تحتاج إلى variant_axes: السمات التي تختلف بها منتجاتها، مثل color|size.
+"The variant groups ""${1}"" and ""${2}"" of the file are the same group in the store. Give them one label.",مجموعتا المتغيّرات «${1}» و«${2}» في الملف هما المجموعة نفسها في المتجر. أعطهما تسمية واحدة.
+The worker was stopped before it finished.,توقف العامل قبل أن ينتهي.
+"There is no customer with the e-mail ""${1}"" any more.",لم يعد هناك عميل بالبريد الإلكتروني «${1}».
+"There is no customer with the e-mail ""${1}"". Import the customers first.",لا يوجد عميل بالبريد الإلكتروني «${1}». استورد العملاء أولًا.
+answered with the status ${1} and not with an image.,أجاب بالحالة ${1} وليس بصورة.
+could not be reached (${1}).,تعذّر الوصول إليه (${1}).
+could not be saved in the file storage.,تعذّر حفظه في مخزن الملفات.
+did not answer in time.,لم يستجب في الوقت المحدد.
+"has a field (""${1}"") that must be a list.",يحتوي على حقل («${1}») يجب أن يكون قائمة.
+"has a key that is not a field of the group (""${1}""). The names of the fields are written as the definition has them, with their letter case.",يحتوي على مفتاح ليس حقلًا في المجموعة («${1}»). تُكتب أسماء الحقول كما هي في التعريف، مع حالة الأحرف نفسها.
+has a type that the import cannot read (${1}).,يحتوي على نوع لا يستطيع الاستيراد قراءته (${1}).
+"has an item that is not a document (item ${1}): each one is {""content"": [...]}.","يحتوي على عنصر ليس مستندًا (العنصر ${1}): يجب أن يكون كل عنصر بالشكل {""content"": [...]}."
+has an item that is not valid (item ${1}): it ${2},يحتوي على عنصر غير صالح (العنصر ${1}): ${2}
+is a type of image that this store does not accept (${1}).,هو نوع صورة لا يقبله هذا المتجر (${1}).
+is empty.,فارغ.
+is larger than the ${1} MB that this store accepts for ${2}.,يتجاوز الحد الأقصى للحجم الذي يسمح به المتجر لـ${2}، وهو ${1} ميغابايت.
+"is longer than ${1} characters, which no e-mail address is.",يتجاوز الحد الأقصى لعدد الأحرف في عنوان البريد الإلكتروني، وهو ${1}.
+"is not a bcrypt hash: it starts with $2a$, $2b$ or $2y$, then a cost from 04 to 15, and is 60 characters long.",ليس قيمة تجزئة bcrypt صالحة: يجب أن تبدأ القيمة بـ $2a$ أو $2b$ أو $2y$، يليها معامل تكلفة من 04 إلى 15، وأن يبلغ طولها 60 حرفًا.
+is not an address that can be read: it must start with http:// or https:// and have no user name or password.,ليس عنوانًا صالحًا للقراءة: يجب أن يبدأ بـ http:// أو https:// وألا يحتوي على اسم مستخدم أو كلمة مرور.
+is not an image: the server does not say what it is.,ليس صورة: الخادم لا يذكر نوعها.
+is not an image: the server says it is ${1}.,ليس صورة: الخادم يذكر أنها ${1}.
+is not valid JSON.,ليس JSON صالحًا.
+is redirected more than ${1} times.,يتجاوز عدد مرات إعادة توجيهه ${1}.
+"must be 1, 0, true or false.",يجب أن تكون القيمة 1 أو 0 أو true أو false.
+must be a JSON array: text between [ and ].,يجب أن تكون مصفوفة JSON: نص بين [ و ].
+must be a JSON object: text between { and }.,يجب أن يكون كائن JSON: نص بين { و }.
+"must be a color written #RRGGBB, such as #1A2B3C.",يجب أن يكون لونًا مكتوبًا بالصيغة #RRGGBB، مثل #1A2B3C.
+"must be a date that exists, written YYYY-MM-DD, such as 2026-10-17.",يجب أن يكون تاريخًا موجودًا بالصيغة YYYY-MM-DD، مثل 2026-10-17.
+"must be a number with at most 2 decimals after a point, such as 24 or 24.50: no sign, no comma and no thousands separator.",يجب أن يكون رقمًا بحد أقصى منزلتين عشريتين، مثل 24 أو 24.50: دون إشارة ودون فاصلة ودون فاصل آلاف.
+"must be a number, such as 12 or 3.5: no comma and no thousands separator.",يجب أن يكون رقمًا، مثل 12 أو 3.5: دون فاصلة ودون فاصل آلاف.
+"must be a path that starts with / and has no spaces, ? or #.",يجب أن يكون مسارًا يبدأ بـ / ولا يحتوي على مسافات أو ? أو #.
+must be a whole number from 0 to ${1}.,يجب أن يكون عددًا صحيحًا من 0 إلى ${1}.
+"must be a whole number, such as 12 or -3.",يجب أن يكون عددًا صحيحًا، مثل 12 أو -3.
+"must be a whole number: digits only, no sign, no point and no thousands separator.",يجب أن يكون عددًا صحيحًا: أرقامًا فقط، دون إشارة ودون نقطة ودون فاصل آلاف.
+must be an address that starts with http:// or https:// and has no spaces.,يجب أن يكون عنوانًا يبدأ بـ http:// أو https:// ولا يحتوي على مسافات.
+"must be an address with a scheme, such as https://example.com, and no spaces.",يجب أن يكون عنوانًا يتضمن البروتوكول، مثل https://example.com، ودون مسافات.
+"must be an e-mail address, such as jane@example.com.",يجب أن يكون عنوان بريد إلكتروني، مثل jane@example.com.
+must be below ${1}.,يجب أن يكون أقل من ${1}.
+must hold an object for each entry of the group.,يجب أن يحتوي على كائن لكل إدخال في المجموعة.
+"points to a private or reserved address, which is not allowed.",يشير إلى عنوان خاص أو محجوز، وهذا غير مسموح.
+row: ${1},الصف: ${1}
+"saved, but its redirects were not",تم الحفظ، لكن لم تُحفظ إعادات التوجيه الخاصة به
+"saved, but not put in its variant group",تم الحفظ، لكنه لم يُضف إلى مجموعة المتغيّرات الخاصة به
+"variant_axes is given without a variant_group, so the product is not part of a variant group.",تم تحديد variant_axes دون variant_group، لذلك لا يكون المنتج جزءًا من مجموعة متغيّرات.
+warning: ${1},تحذير: ${1}
+warning: ${1}: ${2},تحذير: ${1}: ${2}
+"${1} of ${2} columns were ignored because this type of file does not use them. If that is not what you expected, check that you chose the right type of file.",تُجاهلت بعض الأعمدة لأن هذا النوع من الملفات لا يستخدمها (عدد الأعمدة المتجاهَلة: ${1} من أصل ${2}). إذا لم تتوقع ذلك، فتحقّق من اختيار نوع الملف الصحيح.
+Error,خطأ
+Warning,تحذير

@@ -1,0 +1,50 @@
+Add a store email,أضف بريدًا إلكترونيًا للمتجر
+Consent,الموافقة
+Consent text,نص الموافقة
+Contact messages,رسائل التواصل
+Customer,العميل
+Delete ${count} messages,حذف الرسائل (${count})
+Fields,الحقول
+From,من
+How can we help?,كيف يمكننا مساعدتك؟
+I agree that my details may be used to respond to my enquiry.,أوافق على استخدام بياناتي للرد على استفساري.
+Inbox,صندوق الوارد
+Mark read,وضع علامة مقروءة
+Mark unread,وضع علامة غير مقروءة
+Message,الرسالة
+Message is required,حقل الرسالة مطلوب
+Messages are sent to ${email} and saved under CMS → Contact messages.,تُرسل الرسائل إلى ${email} وتُحفظ ضمن CMS → رسائل التواصل.
+"Messages will still be saved and visible under CMS → Contact messages, but no notification email will be sent.",ستظل الرسائل محفوظة وظاهرة ضمن CMS → رسائل التواصل، لكن لن يُرسل إشعار بالبريد الإلكتروني.
+New contact form message,رسالة جديدة من نموذج الاتصال
+New contact form message from ${name},رسالة جديدة من ${name} عبر نموذج الاتصال
+New message from ${name} via your contact form.,رسالة جديدة من ${name} عبر نموذج الاتصال لديك.
+Not emailed,لم تُرسل بالبريد الإلكتروني
+Optional supporting copy.,نص داعم اختياري.
+Please accept before sending,يرجى الموافقة قبل الإرسال
+Read,مقروءة
+Reply directly to this email to respond to ${name}.,للردّ على ${name}، أجب مباشرةً عن رسالة البريد الإلكتروني هذه.
+Send message,إرسال الرسالة
+Show consent checkbox,عرض مربع الموافقة
+Show phone field,عرض حقل الهاتف
+Show subject field,عرض حقل الموضوع
+Shown after the message is sent.,يُعرض بعد إرسال الرسالة.
+Someone sent a message through the contact form on your store.,أرسل شخص ما رسالة عبر نموذج الاتصال في متجرك.
+Store email is not set,لم يتم تعيين بريد المتجر الإلكتروني
+Subheading,العنوان الفرعي
+Subject,الموضوع
+Submit,إرسال
+Success message,رسالة النجاح
+Thanks! Your message has been sent.,شكرًا! تم إرسال رسالتك.
+There is no message to display,لا توجد رسالة لعرضها
+Titles,العناوين
+Unread,غير مقروءة
+View customer account,عرض حساب العميل
+What is this about?,ما موضوع الرسالة؟
+Your name,اسمك
+Your phone number,رقم هاتفك
+e.g. Get in touch,مثال: تواصل معنا
+e.g. I agree that my details may be used to respond to my enquiry.,مثال: أوافق على استخدام بياناتي للرد على استفساري.
+e.g. Send message,مثال: إرسال الرسالة
+e.g. Thanks! Your message has been sent.,مثال: شكرًا! تم إرسال رسالتك.
+e.g. We usually reply within one business day.,مثال: نرد عادةً خلال يوم عمل واحد.
+you@example.com,you@example.com
