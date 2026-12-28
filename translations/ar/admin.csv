@@ -30,7 +30,7 @@ No pages found.,لم يتم العثور على صفحات.
 No pages yet.,لا توجد صفحات بعد.
 "No products match ""${query}"".","لا توجد منتجات تطابق ""${query}""."
 No products yet.,لا توجد منتجات بعد.
-Paste a URL or a relative path starting with ,الصق رابطاً أو مساراً نسبياً يبدأ بـ
+Paste a URL or a relative path starting with ,الصق رابطاً أو مساراً نسبياً يبدأ بـ 
 Pick a CMS page to link to.,اختر صفحة لربطها.
 Pick a blog ${kind} to link to.,اختر ${kind} من المدونة للربط.
 Pick a category to link to.,اختر فئة للربط.
@@ -56,18 +56,18 @@ Replace homepage with this page,استبدال الصفحة الرئيسية ب�
 "The homepage will show the widgets of ""${name}"".","ستعرض الصفحة الرئيسية الأدوات الخاصة بـ ""${name}""."
 Checking the homepage…,جارٍ التحقق من الصفحة الرئيسية…
 Something changed since the preview. Please review again.,تغيّر شيء منذ المعاينة. يرجى المراجعة مرة أخرى.
-"These rollout plans change the homepage. Cancel them or wait until they end, then try again.",خطط الإطلاق هذه تغيّر الصفحة الرئيسية. ألغها أو انتظر حتى تنتهي، ثم حاول مرة أخرى.
+"These rollout plans change the homepage. Cancel them or wait until they end, then try again.",خطط الطرح هذه تغيّر الصفحة الرئيسية. ألغها أو انتظر حتى تنتهي، ثم حاول مرة أخرى.
 The homepage has page-specific widget placements. Remove them in the page builder first.,تحتوي الصفحة الرئيسية على مواضع عرض للأدوات مخصصة لصفحات بعينها. احذف مواضع العرض هذه أولاً من منشئ الصفحات.
 active,نشط
 upcoming,قادم
 "The current homepage widgets will be moved to a new disabled landing page named ""${name}"". You can restore it later with this same action.","سيتم نقل أدوات الصفحة الرئيسية الحالية إلى صفحة هبوط جديدة معطّلة باسم ""${name}"". يمكنك استعادتها لاحقاً بالإجراء نفسه."
 ${count} unpublished homepage change(s) by you will be discarded.,سيتم حذف تغييرات الصفحة الرئيسية غير المنشورة التي أجريتها (${count}).
 ${count} unpublished homepage change(s) by ${admins} other admin(s) will be discarded.,سيتم حذف تغييرات الصفحة الرئيسية غير المنشورة (${count}) التي أجراها مسؤولون آخرون (${admins}).
-${count} change(s) left over from cancelled rollout plans will be discarded.,سيتم حذف التغييرات المتبقية من خطط الإطلاق الملغاة (${count}).
-${count} ended rollout plan(s) that changed the homepage will be cancelled so they cannot be re-scheduled.,سيتم إلغاء ${count} من خطط الإطلاق المنتهية التي غيّرت الصفحة الرئيسية حتى لا يمكن إعادة جدولتها.
+${count} change(s) left over from cancelled rollout plans will be discarded.,سيتم حذف التغييرات المتبقية من خطط الطرح الملغاة (${count}).
+${count} ended rollout plan(s) that changed the homepage will be cancelled so they cannot be re-scheduled.,سيتم إلغاء ${count} من خطط الطرح المنتهية التي غيّرت الصفحة الرئيسية حتى لا يمكن إعادة جدولتها.
 "This landing page is not live (unpublished, scheduled, or expired). The homepage does not use its schedule; the copy goes live as soon as you confirm.",صفحة الهبوط هذه غير متاحة حالياً في المتجر (غير منشورة أو مجدولة للنشر أو انتهت مدة نشرها). لا تخضع الصفحة الرئيسية لجدول نشرها، وستظهر النسخة في المتجر فور التأكيد.
 This landing page has ${count} unpublished change(s) in the page builder. Only published content is copied. Publish it first if the editor canvas is what you want.,لدى صفحة الهبوط هذه ${count} من التغييرات غير المنشورة في منشئ الصفحات. يُنسخ المحتوى المنشور فقط. انشرها أولاً إذا كنت تريد ما يظهر في لوحة المحرر.
-A rollout plan is changing this landing page. Only its published content is copied.,هناك خطة إطلاق تغيّر صفحة الهبوط هذه. يُنسخ المحتوى المنشور فقط.
+A rollout plan is changing this landing page. Only its published content is copied.,هناك خطة طرح تغيّر صفحة الهبوط هذه. يُنسخ المحتوى المنشور فقط.
 ${count} widget(s) shown on every landing page are not part of this page and will not be copied.,${count} من الأدوات التي تظهر في كل صفحات الهبوط ليست جزءاً من هذه الصفحة ولن تُنسخ.
 "${count} hidden widget(s) in this page's ""content"" area will not be copied.","لن يتم نسخ ${count} من الأدوات المخفية في منطقة ""content"" بهذه الصفحة."
 ${count} link(s) in this page point at the page itself. They will still point there from the homepage.,${count} من الروابط في هذه الصفحة تشير إلى الصفحة نفسها. ستظل تشير إليها من الصفحة الرئيسية.
@@ -92,7 +92,7 @@ Link target,وجهة الرابط
 Whole country,الدولة كاملة
 ${count} selected,تم اختيار ${count}
 Select provinces,اختر المحافظات
-Used below 640 px. Falls back to the main image.,يُستخدم أسفل 640 بكسل. وفي حال عدم وجوده تُستخدم الصورة الرئيسية.
+Used below 640 px. Falls back to the main image.,يُستخدم عندما يقل عرض الشاشة عن 640 بكسل. وفي حال عدم وجوده تُستخدم الصورة الرئيسية.
 mobile,الجوال
 Webhook ID,معرّف Webhook
 "The ID of a webhook created in the PayPal developer dashboard, pointing at /api/paypal/webhook. Enables server-side payment confirmation.",معرّف Webhook تم إنشاؤه في لوحة مطوّري PayPal ويشير إلى /api/paypal/webhook. يتيح تأكيد الدفع من جهة الخادم.

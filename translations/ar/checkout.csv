@@ -14,7 +14,7 @@ Sub total,المجموع الفرعي
 Discount(${coupon}),الخصم (${coupon})
 Order summary,ملخص الطلب
 Taxes and shipping calculated at checkout,تُحتسب الضرائب والشحن عند الدفع
-Checkout,الدفع
+Checkout,إتمام الشراء
 Change,تغيير
 Payment Method,طريقة الدفع
 Shipping Method,طريقة الشحن
@@ -42,7 +42,7 @@ Enter coupon code,أدخل رمز الكوبون
 Apply,تطبيق
 Your cart is empty!,سلة تسوقك فارغة!
 Inclusive of tax,شامل الضريبة
-Proceed to checkout,المتابعة إلى الدفع
+Proceed to checkout,المتابعة إلى إتمام الشراء
 Your cart,سلة تسوقك
 ${count} items in your cart,عدد العناصر في سلة تسوقك: ${count}
 No payment required,لا يلزم أي دفع

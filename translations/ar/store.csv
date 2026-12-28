@@ -131,7 +131,7 @@ Cream,كريمي
 Create,إنشاء
 Create a new attribute,إنشاء سمة جديدة
 Create a new group,إنشاء مجموعة جديدة
-Create a new package,إنشاء حزمة جديدة
+Create a new package,إنشاء عبوة جديدة
 Create shipment,إنشاء شحنة
 Created,تاريخ الإنشاء
 Custom URL,رابط مخصص
@@ -167,7 +167,7 @@ Drag to reorder,اسحب لإعادة الترتيب
 Duplicate,تكرار
 Edit custom field,تعديل الحقل المخصص
 Edit field settings,تعديل إعدادات الحقل
-Edit package,تعديل الحزمة
+Edit package,تعديل العبوة
 Edit tracking info,تعديل معلومات التتبع
 Editing ${name},تعديل ${name}
 Email a shipment confirmation,إرسال تأكيد الشحنة بالبريد الإلكتروني
@@ -564,7 +564,7 @@ ${total} items,عدد العناصر: ${total}
 + Add Rate,+ إضافة سعر
 + Add placement,+ إضافة موضع
 + Attach Provider,+ ربط مزود
-+ New package,+ حزمة جديدة
++ New package,+ عبوة جديدة
 +${count} more,+${count} أخرى
 ", +${count} more",، +${count} أخرى
 ", last updated",، آخر تحديث
@@ -575,8 +575,8 @@ ${total} items,عدد العناصر: ${total}
 1 op total,عملية واحدة إجمالاً
 1 pending op,عملية معلّقة واحدة
 1 pending op on,عملية معلّقة واحدة في
-A package is required for shippable products,الحزمة مطلوبة للمنتجات القابلة للشحن
-A rollout plan saves your current edits as a snapshot and applies them automatically during a scheduled window.,تحفظ خطة النشر تعديلاتك الحالية كلقطة وتطبقها تلقائياً خلال فترة مجدولة.
+A package is required for shippable products,العبوة مطلوبة للمنتجات القابلة للشحن
+A rollout plan saves your current edits as a snapshot and applies them automatically during a scheduled window.,تحفظ خطة الطرح تعديلاتك الحالية كلقطة وتطبقها تلقائياً خلال فترة مجدولة.
 Action,الإجراء
 Actions,الإجراءات
 Add,إضافة
@@ -625,8 +625,8 @@ Buy X get Y,اشترِ X واحصل على Y
 CMS,CMS
 Calculation type,نوع الحساب
 Can not change the attribute group of a product that is already in a variant group.,لا يمكن تغيير مجموعة السمات لمنتج موجود بالفعل في مجموعة متغيّرات.
-Cancel rollout,إلغاء النشر
-Cancel rollout plan?,هل تريد إلغاء خطة النشر؟
+Cancel rollout,إلغاء الطرح
+Cancel rollout plan?,هل تريد إلغاء خطة الطرح؟
 Canvas device width,عرض الجهاز في منطقة التحرير
 Capture,تحصيل
 Capture Payment,تحصيل الدفعة
@@ -732,13 +732,13 @@ Delete ${count} widgets,حذف ${count} من الأدوات
 Delete container widget?,حذف أداة الحاوية؟
 Delete image,حذف الصورة
 "Delete package ""${name}""?","حذف العبوة ""${name}""؟"
-Delete this,حذف هذا
+Delete this,حذف أداة
 Delete this widget? This will be saved as a pending change you can publish or discard.,حذف هذه الأداة؟ سيُحفظ هذا كتغيير معلّق يمكنك نشره أو التخلّص منه.
 Delete widget?,حذف الأداة؟
 Delete zone,حذف المنطقة
 "Delete zone ""${name}""?","حذف المنطقة ""${name}""؟"
 Deleted ${name},تم حذف ${name}
-Deleting this,جارٍ حذف هذا
+Deleting this,حذف حاوية
 Deleting this container will also hide,حذف هذه الحاوية سيُخفي أيضًا
 Description is required,الوصف مطلوب
 Desktop,سطح المكتب
@@ -987,7 +987,7 @@ Payment Setting,إعداد الدفع
 Payment mode,وضع الدفع
 Payment setting saved,تم حفظ إعداد الدفع
 PayPal Payment,دفع PayPal
-Pending start time,وقت البدء المعلّق
+Pending start time,بانتظار وقت البدء
 Percentage discount to entire order,خصم نسبي على الطلب بالكامل
 Percentage discount to specific products,خصم نسبي على منتجات محددة
 Phone,الهاتف
@@ -1244,7 +1244,7 @@ Zone removed,تم حذف المنطقة
 Zone updated,تم تحديث المنطقة
 Zones served,المناطق المشمولة
 and ${count} more,و${count} أخرى
-container will also hide,الحاوية ستختفي أيضًا
+container will also hide,سيُخفي أيضًا
 current page,الصفحة الحالية
 e.g. Small Box,مثال: صندوق صغير
 e.g. Summer Sale 2026,مثال: تخفيضات الصيف 2026
@@ -1262,7 +1262,7 @@ subtotal,المجموع الفرعي
 to a storefront route's,إلى مسار في المتجر
 to make it appear here.,لتظهر هنا.
 weight,الوزن
-widget? This will be saved as a pending change you can publish or discard.,الأداة؟ سيُحفظ هذا كتغيير معلّق يمكنك نشره أو حذفه.
+widget? This will be saved as a pending change you can publish or discard.,؟ سيُحفظ هذا كتغيير معلّق يمكنك نشره أو التخلّص منه.
 will be removed and the live storefront will stop applying its edits. The underlying changeset and its pending content edits are preserved.,ستُحذف وسيتوقف تطبيق تعديلاتها في النسخة المنشورة من المتجر. ستبقى مجموعة التغييرات الأساسية وتعديلات المحتوى المعلّقة محفوظة.
 — None —,— لا شيء —
 Cash On Delivery,الدفع عند الاستلام
@@ -1331,7 +1331,7 @@ Content position,موضع المحتوى
 Where the overlay text sits on the image.,مكان نص التراكب فوق الصورة.
 Tint,التظليل
 A scrim behind the overlay text for legibility. Dark / gradient flip the text to white automatically.,طبقة تظليل خلف نص التراكب لتحسين الوضوح. يتحول النص إلى الأبيض تلقائيًا مع الخلفية الداكنة أو المتدرجة.
-Tint opacity,شفافية التظليل
+Tint opacity,عتامة التظليل
 Call to actions,دعوات لاتخاذ إجراء
 Remove primary CTA,حذف زر الإجراء الأساسي
 + Add a primary CTA,+ إضافة زر إجراء أساسي
@@ -1369,7 +1369,7 @@ M,M
 L,L
 Tiles,البلاطات
 Add tile,إضافة بلاطة
-Hero · ,البلاطة الرئيسية ·
+Hero · ,البلاطة الرئيسية · 
 Used when no image is set.,يُستخدم عند عدم تحديد صورة.
 Small label above the heading.,تسمية صغيرة فوق العنوان.
 THE SUMMER EDIT,مختارات الصيف
@@ -1433,8 +1433,8 @@ Outer spacing around the row. Scales down on mobile.,المسافة الخارج
 Solid,متصل
 Dashed,متقطع
 Already expired,منتهي الصلاحية بالفعل
-Expires in ${days}d ${hours}h,ينتهي خلال ${days} يوم و${hours} ساعة
-Expires in ${hours}h ${minutes}m,ينتهي خلال ${hours} ساعة و${minutes} دقيقة
+Expires in ${days}d ${hours}h,ينتهي خلال ${days} ي و ${hours} س
+Expires in ${hours}h ${minutes}m,ينتهي خلال ${hours} س و ${minutes} د
 Offer,العرض
 "Urgency line. Optional. E.g. ""Limited · Ends Sunday"".",نص اختياري يحثّ على اغتنام العرض قبل انتهائه. مثال: «عرض محدود · ينتهي يوم الأحد».
 Limited · Ends Sunday,محدود · ينتهي يوم الأحد
@@ -1513,7 +1513,7 @@ Secondary button,الزر الثانوي
 Overrides,التجاوزات
 Leaves slide-specific anchor; falls back to the slideshow's default.,يُستخدم موضع المحتوى المحدد للشريحة، أو الموضع الافتراضي لعرض الشرائح إذا لم يُحدَّد موضع خاص بها.
 Overlay tint,تظليل التراكب
-Overlay opacity,شفافية التراكب
+Overlay opacity,عتامة التراكب
 Make whole slide clickable,جعل الشريحة كاملة قابلة للنقر
 Behavior,السلوك
 Transition,الانتقال
@@ -1531,7 +1531,7 @@ Aspect ratio,نسبة العرض إلى الارتفاع
 Default content position,موضع المحتوى الافتراضي
 Per-slide overrides win.,تجاوزات كل شريحة لها الأولوية.
 Default overlay tint,تظليل التراكب الافتراضي
-Default overlay opacity,شفافية التراكب الافتراضية
+Default overlay opacity,عتامة التراكب الافتراضية
 Slides (${count}),الشرائح (${count})
 No slides yet.,لا توجد شرائح بعد.
 Add your first slide,أضف أول شريحة
@@ -1575,7 +1575,7 @@ Title,العنوان
 e.g. Free shipping,مثال: شحن مجاني
 Optional supporting line below the title.,سطر داعم اختياري أسفل العنوان.
 Icon,الأيقونة
-Optional. SVG or raster image. Hidden when icons are turned off globally.,اختياري. صورة SVG أو نقطية. تُخفى عند إيقاف الأيقونات عامًا.
+Optional. SVG or raster image. Hidden when icons are turned off globally.,اختياري. صورة SVG أو نقطية. تُخفى عند إيقاف الأيقونات على مستوى الموقع.
 Optional. Makes the whole cell clickable.,اختياري. يجعل الخلية كاملة قابلة للنقر.
 "Auto matches the item count, capped at 4.",تلقائي يطابق عدد العناصر، بحد أقصى 4.
 3,3
