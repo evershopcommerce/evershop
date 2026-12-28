@@ -1433,8 +1433,8 @@ Outer spacing around the row. Scales down on mobile.,المسافة الخارج
 Solid,متصل
 Dashed,متقطع
 Already expired,منتهي الصلاحية بالفعل
-Expires in ${days}d ${hours}h,ينتهي خلال ${days} ي و ${hours} س
-Expires in ${hours}h ${minutes}m,ينتهي خلال ${hours} س و ${minutes} د
+Expires in ${days}d ${hours}h,ينتهي خلال ${days} يوم و${hours} ساعة
+Expires in ${hours}h ${minutes}m,ينتهي خلال ${hours} ساعة و${minutes} دقيقة
 Offer,العرض
 "Urgency line. Optional. E.g. ""Limited · Ends Sunday"".",نص اختياري يحثّ على اغتنام العرض قبل انتهائه. مثال: «عرض محدود · ينتهي يوم الأحد».
 Limited · Ends Sunday,محدود · ينتهي يوم الأحد
