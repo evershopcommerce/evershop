@@ -189,6 +189,40 @@ async function saveOrderItems(
   return savedItems;
 }
 
+/**
+ * Lock the stock of the cart's products until the order is committed, and
+ * check that it still covers the cart. The cart's own check (the `qty` field)
+ * read the stock without a lock, before this transaction, so checkouts at the
+ * same moment all pass it; the trigger that takes the stock when the order
+ * items are saved does not check it. The rows are locked in the order of the
+ * product id, so carts that share products cannot deadlock.
+ */
+async function lockAndCheckStock(cart: Cart, connection: PoolClient) {
+  const qtyByProduct = new Map<number, number>();
+  cart.getItems().forEach((item) => {
+    const { product_id: productId, qty } = item.export();
+    if (productId) {
+      const id = Number(productId);
+      qtyByProduct.set(id, (qtyByProduct.get(id) ?? 0) + Number(qty));
+    }
+  });
+  if (qtyByProduct.size === 0) {
+    return;
+  }
+  const { rows } = await connection.query(
+    `SELECT product_inventory_product_id AS product_id, qty
+       FROM product_inventory
+      WHERE product_inventory_product_id = ANY($1::int[])
+        AND manage_stock = TRUE
+      ORDER BY product_inventory_product_id
+        FOR UPDATE`,
+    [[...qtyByProduct.keys()]]
+  );
+  if (rows.some((row) => row.qty < (qtyByProduct.get(row.product_id) ?? 0))) {
+    throw new Error('We do not have enough stock');
+  }
+}
+
 async function createOrderFunc<T extends CreateOrderResult>(cart: Cart) {
   // Start creating order
   const connection = await getConnection(pool);
@@ -202,6 +236,10 @@ async function createOrderFunc<T extends CreateOrderResult>(cart: Cart) {
         `Order validation failed: ${validateResult.errors.join('\r\n-- ')}`
       );
     }
+
+    // Checkouts of the same product wait here for each other
+    await lockAndCheckStock(cart, connection);
+
     // Save order to DB
     const order = await hookable(saveOrder<T>, { cart })(cart, connection);
 
