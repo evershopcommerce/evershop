@@ -190,30 +190,53 @@ export function addDefaultMiddlewareFuncs(app) {
   app.use((request, response, next) => {
     const routes = getRoutes();
     const method = request.method.toUpperCase();
-    const requestPath =
-      request.localePath ?? request.originalUrl.split('?')[0];
-    const matchedRoutes = routes.filter((r) => {
-      const regexp = pathToRegexp(r.path, []);
-      const match = regexp.exec(requestPath);
-      if (match && r.method.includes(method)) {
-        return true;
-      } else {
-        return false;
+    const originalPath = request.originalUrl.split('?')[0];
+    const requestPath = request.localePath ?? originalPath;
+    const matchedRoutes = routes.flatMap((route) => {
+      if (!route.method.includes(method)) {
+        return [];
       }
+      const keys: { name: string | number }[] = [];
+      const match = pathToRegexp(route.path, keys).exec(requestPath);
+      return match ? [{ route, keys, match }] : [];
     });
     if (matchedRoutes.length > 1) {
       warning(
         `Multiple routes matched for ${requestPath}. Please check your routes: ${matchedRoutes
-          .map((r) => r.id)
-          .join(', ')}. Route ${matchedRoutes[0].id} will be used.`
+          .map(({ route }) => route.id)
+          .join(', ')}. Route ${matchedRoutes[0].route.id} will be used.`
       );
     }
-    if (matchedRoutes.length) {
-      request.currentRoute = matchedRoutes[0];
-      next();
-    } else {
-      next();
+    if (!matchedRoutes.length) {
+      return next();
     }
+
+    const { route, keys, match } = matchedRoutes[0];
+    request.currentRoute = route;
+    // Express sees the prefixed URL and resets request.params on each layer.
+    // Pass the canonical match to Handler.middleware just like a URL rewrite.
+    if (
+      requestPath !== originalPath &&
+      !route.isAdmin &&
+      !route.isApi &&
+      keys.length
+    ) {
+      request.locals ??= {};
+      try {
+        request.locals.customParams = Object.fromEntries(
+          keys.map(({ name }, index) => {
+            const value = match[index + 1];
+            return [name, value && decodeURIComponent(value)];
+          })
+        );
+      } catch (err) {
+        if (err instanceof URIError) {
+          return response.sendStatus(400);
+        }
+        throw err;
+      }
+    }
+    next();
   });
   const sessionMiddleware = (request, response, next) => {
     const { currentRoute } = request;
