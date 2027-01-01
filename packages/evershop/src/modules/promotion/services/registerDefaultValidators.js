@@ -41,19 +41,16 @@ export function registerDefaultValidators() {
       if (coupon.max_uses_time_per_customer) {
         const customerId = cart.getData('customer_id');
         if (customerId) {
-          const flag = await select()
-            .from('customer_coupon_use')
+          // Like set_coupon_used_time, count a use when the order is placed.
+          const usage = await select()
+            .from('order')
+            .select('COUNT(*)', 'used_time')
             .where('customer_id', '=', customerId)
-            .andWhere('coupon', '=', coupon.coupon)
-            .andWhere(
-              'used_time',
-              '>=',
-              parseInt(coupon.max_uses_time_per_customer, 10)
-            )
-            .execute(pool);
-          if (flag) {
-            return false;
-          }
+            .and('coupon', '=', coupon.coupon)
+            .load(pool);
+          return (
+            Number(usage.used_time) < Number(coupon.max_uses_time_per_customer)
+          );
         }
       }
 
